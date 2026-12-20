@@ -1,0 +1,1170 @@
+{
+  "iPhone 11": {
+    "slug": "iphone-11",
+    "defaultColor": "white",
+    "colors": [
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-11/white.webp"
+      },
+      {
+        "key": "purple",
+        "slug": "purple",
+        "name": "Tím (Purple)",
+        "short": "Tím",
+        "hex": "#D1CDDA",
+        "src": "images/colors/iphone-11/purple.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-11/yellow.webp"
+      },
+      {
+        "key": "green",
+        "slug": "green",
+        "name": "Xanh Lá (Green)",
+        "short": "Xanh Lá",
+        "hex": "#ADE0CD",
+        "src": "images/colors/iphone-11/green.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-11/black.webp"
+      },
+      {
+        "key": "red",
+        "slug": "red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-11/red.webp"
+      }
+    ]
+  },
+  "iPhone 11 Pro": {
+    "slug": "iphone-11-pro",
+    "defaultColor": "spacegrey",
+    "colors": [
+      {
+        "key": "spacegrey",
+        "slug": "spacegrey",
+        "name": "Xám Không Gian (Space Gray)",
+        "short": "Xám Space Gray",
+        "hex": "#535150",
+        "src": "images/colors/iphone-11-pro/spacegrey.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-11-pro/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-11-pro/gold.webp"
+      },
+      {
+        "key": "midnightgreen",
+        "slug": "midnightgreen",
+        "name": "Xanh Bóng Đêm (Midnight Green)",
+        "short": "Xanh Midnight Green",
+        "hex": "#4E5851",
+        "src": "images/colors/iphone-11-pro/midnightgreen.webp"
+      }
+    ]
+  },
+  "iPhone 11 Pro Max": {
+    "slug": "iphone-11-pro-max",
+    "defaultColor": "midnightgreen",
+    "colors": [
+      {
+        "key": "midnightgreen",
+        "slug": "midnightgreen",
+        "name": "Xanh Bóng Đêm (Midnight Green)",
+        "short": "Xanh Midnight Green",
+        "hex": "#4E5851",
+        "src": "images/colors/iphone-11-pro-max/midnightgreen.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-11-pro-max/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-11-pro-max/gold.webp"
+      },
+      {
+        "key": "spacegrey",
+        "slug": "spacegrey",
+        "name": "Xám Không Gian (Space Gray)",
+        "short": "Xám Space Gray",
+        "hex": "#535150",
+        "src": "images/colors/iphone-11-pro-max/spacegrey.webp"
+      }
+    ]
+  },
+  "iPhone 12": {
+    "slug": "iphone-12",
+    "defaultColor": "purple",
+    "colors": [
+      {
+        "key": "purple",
+        "slug": "purple",
+        "name": "Tím (Purple)",
+        "short": "Tím",
+        "hex": "#D1CDDA",
+        "src": "images/colors/iphone-12/purple.webp"
+      },
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-12/white.webp"
+      },
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-12/blue.webp"
+      },
+      {
+        "key": "green",
+        "slug": "green",
+        "name": "Xanh Lá (Green)",
+        "short": "Xanh Lá",
+        "hex": "#ADE0CD",
+        "src": "images/colors/iphone-12/green.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-12/black.webp"
+      },
+      {
+        "key": "red",
+        "slug": "red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-12/red.webp"
+      }
+    ]
+  },
+  "iPhone 12 Pro": {
+    "slug": "iphone-12-pro",
+    "defaultColor": "gold",
+    "colors": [
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-12-pro/gold.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-12-pro/silver.webp"
+      },
+      {
+        "key": "pacific_blue",
+        "slug": "pacific-blue",
+        "name": "Xanh Đại Dương (Pacific Blue)",
+        "short": "Xanh Pacific Blue",
+        "hex": "#2D4E5C",
+        "src": "images/colors/iphone-12-pro/pacific-blue.webp"
+      },
+      {
+        "key": "graphite",
+        "slug": "graphite",
+        "name": "Xám Than Chì (Graphite)",
+        "short": "Xám Graphite",
+        "hex": "#4C4A48",
+        "src": "images/colors/iphone-12-pro/graphite.webp"
+      }
+    ]
+  },
+  "iPhone 12 Pro Max": {
+    "slug": "iphone-12-pro-max",
+    "defaultColor": "pacific-blue",
+    "colors": [
+      {
+        "key": "pacific_blue",
+        "slug": "pacific-blue",
+        "name": "Xanh Đại Dương (Pacific Blue)",
+        "short": "Xanh Pacific Blue",
+        "hex": "#2D4E5C",
+        "src": "images/colors/iphone-12-pro-max/pacific-blue.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-12-pro-max/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-12-pro-max/gold.webp"
+      },
+      {
+        "key": "graphite",
+        "slug": "graphite",
+        "name": "Xám Than Chì (Graphite)",
+        "short": "Xám Graphite",
+        "hex": "#4C4A48",
+        "src": "images/colors/iphone-12-pro-max/graphite.webp"
+      }
+    ]
+  },
+  "iPhone 13": {
+    "slug": "iphone-13",
+    "defaultColor": "pink",
+    "colors": [
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-13/pink.webp"
+      },
+      {
+        "key": "starlight",
+        "slug": "starlight",
+        "name": "Trắng Ánh Sao (Starlight)",
+        "short": "Trắng Starlight",
+        "hex": "#F0ECE3",
+        "src": "images/colors/iphone-13/starlight.webp"
+      },
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-13/blue.webp"
+      },
+      {
+        "key": "green",
+        "slug": "green",
+        "name": "Xanh Lá (Green)",
+        "short": "Xanh Lá",
+        "hex": "#ADE0CD",
+        "src": "images/colors/iphone-13/green.webp"
+      },
+      {
+        "key": "midnight",
+        "slug": "midnight",
+        "name": "Đen Đêm (Midnight)",
+        "short": "Đen Midnight",
+        "hex": "#1D2327",
+        "src": "images/colors/iphone-13/midnight.webp"
+      },
+      {
+        "key": "product_red",
+        "slug": "product-red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-13/product-red.webp"
+      }
+    ]
+  },
+  "iPhone 13 Pro": {
+    "slug": "iphone-13-pro",
+    "defaultColor": "sierra-blue",
+    "colors": [
+      {
+        "key": "sierra_blue",
+        "slug": "sierra-blue",
+        "name": "Xanh Sierra Blue",
+        "short": "Xanh Sierra Blue",
+        "hex": "#9BB5CE",
+        "src": "images/colors/iphone-13-pro/sierra-blue.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-13-pro/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-13-pro/gold.webp"
+      },
+      {
+        "key": "alpine_green",
+        "slug": "alpine-green",
+        "name": "Xanh Rừng Thông (Alpine Green)",
+        "short": "Xanh Alpine Green",
+        "hex": "#576856",
+        "src": "images/colors/iphone-13-pro/alpine-green.webp"
+      },
+      {
+        "key": "graphite",
+        "slug": "graphite",
+        "name": "Xám Than Chì (Graphite)",
+        "short": "Xám Graphite",
+        "hex": "#4C4A48",
+        "src": "images/colors/iphone-13-pro/graphite.webp"
+      }
+    ]
+  },
+  "iPhone 13 Pro Max": {
+    "slug": "iphone-13-pro-max",
+    "defaultColor": "sierra-blue",
+    "colors": [
+      {
+        "key": "sierra_blue",
+        "slug": "sierra-blue",
+        "name": "Xanh Sierra Blue",
+        "short": "Xanh Sierra Blue",
+        "hex": "#9BB5CE",
+        "src": "images/colors/iphone-13-pro-max/sierra-blue.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-13-pro-max/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-13-pro-max/gold.webp"
+      },
+      {
+        "key": "alpine_green",
+        "slug": "alpine-green",
+        "name": "Xanh Rừng Thông (Alpine Green)",
+        "short": "Xanh Alpine Green",
+        "hex": "#576856",
+        "src": "images/colors/iphone-13-pro-max/alpine-green.webp"
+      },
+      {
+        "key": "graphite",
+        "slug": "graphite",
+        "name": "Xám Than Chì (Graphite)",
+        "short": "Xám Graphite",
+        "hex": "#4C4A48",
+        "src": "images/colors/iphone-13-pro-max/graphite.webp"
+      }
+    ]
+  },
+  "iPhone 14": {
+    "slug": "iphone-14",
+    "defaultColor": "blue",
+    "colors": [
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-14/blue.webp"
+      },
+      {
+        "key": "starlight",
+        "slug": "starlight",
+        "name": "Trắng Ánh Sao (Starlight)",
+        "short": "Trắng Starlight",
+        "hex": "#F0ECE3",
+        "src": "images/colors/iphone-14/starlight.webp"
+      },
+      {
+        "key": "purple",
+        "slug": "purple",
+        "name": "Tím (Purple)",
+        "short": "Tím",
+        "hex": "#D1CDDA",
+        "src": "images/colors/iphone-14/purple.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-14/yellow.webp"
+      },
+      {
+        "key": "midnight",
+        "slug": "midnight",
+        "name": "Đen Đêm (Midnight)",
+        "short": "Đen Midnight",
+        "hex": "#1D2327",
+        "src": "images/colors/iphone-14/midnight.webp"
+      },
+      {
+        "key": "red",
+        "slug": "red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-14/red.webp"
+      }
+    ]
+  },
+  "iPhone 14 Plus": {
+    "slug": "iphone-14-plus",
+    "defaultColor": "blue",
+    "colors": [
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-14-plus/blue.webp"
+      },
+      {
+        "key": "starlight",
+        "slug": "starlight",
+        "name": "Trắng Ánh Sao (Starlight)",
+        "short": "Trắng Starlight",
+        "hex": "#F0ECE3",
+        "src": "images/colors/iphone-14-plus/starlight.webp"
+      },
+      {
+        "key": "purple",
+        "slug": "purple",
+        "name": "Tím (Purple)",
+        "short": "Tím",
+        "hex": "#D1CDDA",
+        "src": "images/colors/iphone-14-plus/purple.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-14-plus/yellow.webp"
+      },
+      {
+        "key": "midnight",
+        "slug": "midnight",
+        "name": "Đen Đêm (Midnight)",
+        "short": "Đen Midnight",
+        "hex": "#1D2327",
+        "src": "images/colors/iphone-14-plus/midnight.webp"
+      },
+      {
+        "key": "red",
+        "slug": "red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-14-plus/red.webp"
+      }
+    ]
+  },
+  "iPhone 14 Pro": {
+    "slug": "iphone-14-pro",
+    "defaultColor": "deep-purple",
+    "colors": [
+      {
+        "key": "deep_purple",
+        "slug": "deep-purple",
+        "name": "Tím Deep Purple",
+        "short": "Tím Deep Purple",
+        "hex": "#594F63",
+        "src": "images/colors/iphone-14-pro/deep-purple.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-14-pro/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-14-pro/gold.webp"
+      },
+      {
+        "key": "space_black",
+        "slug": "space-black",
+        "name": "Đen Không Gian (Space Black)",
+        "short": "Đen Space Black",
+        "hex": "#333230",
+        "src": "images/colors/iphone-14-pro/space-black.webp"
+      }
+    ]
+  },
+  "iPhone 14 Pro Max": {
+    "slug": "iphone-14-pro-max",
+    "defaultColor": "deep-purple",
+    "colors": [
+      {
+        "key": "deep_purple",
+        "slug": "deep-purple",
+        "name": "Tím Deep Purple",
+        "short": "Tím Deep Purple",
+        "hex": "#594F63",
+        "src": "images/colors/iphone-14-pro-max/deep-purple.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-14-pro-max/silver.webp"
+      },
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-14-pro-max/gold.webp"
+      },
+      {
+        "key": "space_black",
+        "slug": "space-black",
+        "name": "Đen Không Gian (Space Black)",
+        "short": "Đen Space Black",
+        "hex": "#333230",
+        "src": "images/colors/iphone-14-pro-max/space-black.webp"
+      }
+    ]
+  },
+  "iPhone 15": {
+    "slug": "iphone-15",
+    "defaultColor": "pink",
+    "colors": [
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-15/pink.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-15/yellow.webp"
+      },
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-15/blue.webp"
+      },
+      {
+        "key": "green",
+        "slug": "green",
+        "name": "Xanh Lá (Green)",
+        "short": "Xanh Lá",
+        "hex": "#ADE0CD",
+        "src": "images/colors/iphone-15/green.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-15/black.webp"
+      }
+    ]
+  },
+  "iPhone 15 Plus": {
+    "slug": "iphone-15-plus",
+    "defaultColor": "green",
+    "colors": [
+      {
+        "key": "green",
+        "slug": "green",
+        "name": "Xanh Lá (Green)",
+        "short": "Xanh Lá",
+        "hex": "#ADE0CD",
+        "src": "images/colors/iphone-15-plus/green.webp"
+      },
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-15-plus/pink.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-15-plus/yellow.webp"
+      },
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-15-plus/blue.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-15-plus/black.webp"
+      }
+    ]
+  },
+  "iPhone 15 Pro": {
+    "slug": "iphone-15-pro",
+    "defaultColor": "natural-titanium",
+    "colors": [
+      {
+        "key": "natural_titanium",
+        "slug": "natural-titanium",
+        "name": "Titan Tự Nhiên",
+        "short": "Titan tự nhiên",
+        "hex": "#BEB8AE",
+        "src": "images/colors/iphone-15-pro/natural-titanium.webp"
+      },
+      {
+        "key": "white_titanium",
+        "slug": "white-titanium",
+        "name": "Titan Trắng",
+        "short": "Titan Trắng",
+        "hex": "#F2F1ED",
+        "src": "images/colors/iphone-15-pro/white-titanium.webp"
+      },
+      {
+        "key": "blue_titanium",
+        "slug": "blue-titanium",
+        "name": "Titan Xanh",
+        "short": "Titan Xanh",
+        "hex": "#3D4552",
+        "src": "images/colors/iphone-15-pro/blue-titanium.webp"
+      },
+      {
+        "key": "black_titanium",
+        "slug": "black-titanium",
+        "name": "Titan Đen",
+        "short": "Titan Đen",
+        "hex": "#3C3B37",
+        "src": "images/colors/iphone-15-pro/black-titanium.webp"
+      }
+    ]
+  },
+  "iPhone 15 Pro Max": {
+    "slug": "iphone-15-pro-max",
+    "defaultColor": "natural-titanium",
+    "colors": [
+      {
+        "key": "natural_titanium",
+        "slug": "natural-titanium",
+        "name": "Titan Tự Nhiên",
+        "short": "Titan tự nhiên",
+        "hex": "#BEB8AE",
+        "src": "images/colors/iphone-15-pro-max/natural-titanium.webp"
+      },
+      {
+        "key": "white_titanium",
+        "slug": "white-titanium",
+        "name": "Titan Trắng",
+        "short": "Titan Trắng",
+        "hex": "#F2F1ED",
+        "src": "images/colors/iphone-15-pro-max/white-titanium.webp"
+      },
+      {
+        "key": "blue_titanium",
+        "slug": "blue-titanium",
+        "name": "Titan Xanh",
+        "short": "Titan Xanh",
+        "hex": "#3D4552",
+        "src": "images/colors/iphone-15-pro-max/blue-titanium.webp"
+      },
+      {
+        "key": "black_titanium",
+        "slug": "black-titanium",
+        "name": "Titan Đen",
+        "short": "Titan Đen",
+        "hex": "#3C3B37",
+        "src": "images/colors/iphone-15-pro-max/black-titanium.webp"
+      }
+    ]
+  },
+  "iPhone 16": {
+    "slug": "iphone-16",
+    "defaultColor": "ultramarine",
+    "colors": [
+      {
+        "key": "ultramarine",
+        "slug": "ultramarine",
+        "name": "Xanh Lưu Ly (Ultramarine)",
+        "short": "Xanh Lưu Ly",
+        "hex": "#6C7CE5",
+        "src": "images/colors/iphone-16/ultramarine.webp"
+      },
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-16/pink.webp"
+      },
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-16/white.webp"
+      },
+      {
+        "key": "teal",
+        "slug": "teal",
+        "name": "Xanh Mòng Két (Teal)",
+        "short": "Xanh Mòng Két",
+        "hex": "#B0D4D2",
+        "src": "images/colors/iphone-16/teal.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-16/black.webp"
+      }
+    ]
+  },
+  "iPhone 16 Plus": {
+    "slug": "iphone-16-plus",
+    "defaultColor": "ultramarine",
+    "colors": [
+      {
+        "key": "ultramarine",
+        "slug": "ultramarine",
+        "name": "Xanh Lưu Ly (Ultramarine)",
+        "short": "Xanh Lưu Ly",
+        "hex": "#6C7CE5",
+        "src": "images/colors/iphone-16-plus/ultramarine.webp"
+      },
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-16-plus/pink.webp"
+      },
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-16-plus/white.webp"
+      },
+      {
+        "key": "teal",
+        "slug": "teal",
+        "name": "Xanh Mòng Két (Teal)",
+        "short": "Xanh Mòng Két",
+        "hex": "#B0D4D2",
+        "src": "images/colors/iphone-16-plus/teal.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-16-plus/black.webp"
+      }
+    ]
+  },
+  "iPhone 16 Pro": {
+    "slug": "iphone-16-pro",
+    "defaultColor": "natural-titanium",
+    "colors": [
+      {
+        "key": "natural_titanium",
+        "slug": "natural-titanium",
+        "name": "Titan Tự Nhiên",
+        "short": "Titan tự nhiên",
+        "hex": "#BEB8AE",
+        "src": "images/colors/iphone-16-pro/natural-titanium.webp"
+      },
+      {
+        "key": "desert_titanium",
+        "slug": "desert-titanium",
+        "name": "Titan Sa Mạc",
+        "short": "Titan sa mạc",
+        "hex": "#C5B4A0",
+        "src": "images/colors/iphone-16-pro/desert-titanium.webp"
+      },
+      {
+        "key": "white_titanium",
+        "slug": "white-titanium",
+        "name": "Titan Trắng",
+        "short": "Titan Trắng",
+        "hex": "#F2F1ED",
+        "src": "images/colors/iphone-16-pro/white-titanium.webp"
+      },
+      {
+        "key": "black_titanium",
+        "slug": "black-titanium",
+        "name": "Titan Đen",
+        "short": "Titan Đen",
+        "hex": "#3C3B37",
+        "src": "images/colors/iphone-16-pro/black-titanium.webp"
+      }
+    ]
+  },
+  "iPhone 16 Pro Max": {
+    "slug": "iphone-16-pro-max",
+    "defaultColor": "desert-titanium",
+    "colors": [
+      {
+        "key": "desert_titanium",
+        "slug": "desert-titanium",
+        "name": "Titan Sa Mạc",
+        "short": "Titan sa mạc",
+        "hex": "#C5B4A0",
+        "src": "images/colors/iphone-16-pro-max/desert-titanium.webp"
+      },
+      {
+        "key": "white_titanium",
+        "slug": "white-titanium",
+        "name": "Titan Trắng",
+        "short": "Titan Trắng",
+        "hex": "#F2F1ED",
+        "src": "images/colors/iphone-16-pro-max/white-titanium.webp"
+      },
+      {
+        "key": "natural_titanium",
+        "slug": "natural-titanium",
+        "name": "Titan Tự Nhiên",
+        "short": "Titan tự nhiên",
+        "hex": "#BEB8AE",
+        "src": "images/colors/iphone-16-pro-max/natural-titanium.webp"
+      },
+      {
+        "key": "black_titanium",
+        "slug": "black-titanium",
+        "name": "Titan Đen",
+        "short": "Titan Đen",
+        "hex": "#3C3B37",
+        "src": "images/colors/iphone-16-pro-max/black-titanium.webp"
+      }
+    ]
+  },
+  "iPhone 16e": {
+    "slug": "iphone-16e",
+    "defaultColor": "white",
+    "colors": [
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-16e/white.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-16e/black.webp"
+      }
+    ]
+  },
+  "iPhone 17": {
+    "slug": "iphone-17",
+    "defaultColor": "mist-blue",
+    "colors": [
+      {
+        "key": "mist_blue",
+        "slug": "mist-blue",
+        "name": "Xanh Băng (Mist Blue)",
+        "short": "Xanh Băng",
+        "hex": "#BDD2E4",
+        "src": "images/colors/iphone-17/mist-blue.webp"
+      },
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-17/white.webp"
+      },
+      {
+        "key": "lavender",
+        "slug": "lavender",
+        "name": "Tím Oải Hương (Lavender)",
+        "short": "Tím Lavender",
+        "hex": "#D8CFE6",
+        "src": "images/colors/iphone-17/lavender.webp"
+      },
+      {
+        "key": "sage",
+        "slug": "sage",
+        "name": "Xanh Xô Thơm (Sage)",
+        "short": "Xanh Sage",
+        "hex": "#B6C5B2",
+        "src": "images/colors/iphone-17/sage.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-17/black.webp"
+      }
+    ]
+  },
+  "iPhone 17 Pro": {
+    "slug": "iphone-17-pro",
+    "defaultColor": "cosmic-orange",
+    "colors": [
+      {
+        "key": "cosmic_orange",
+        "slug": "cosmic-orange",
+        "name": "Cam Vũ Trụ (Cosmic Orange)",
+        "short": "Cam Vũ Trụ",
+        "hex": "#E37338",
+        "src": "images/colors/iphone-17-pro/cosmic-orange.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-17-pro/silver.webp"
+      },
+      {
+        "key": "deep_blue",
+        "slug": "deep-blue",
+        "name": "Xanh Đậm (Deep Blue)",
+        "short": "Xanh Deep Blue",
+        "hex": "#293A52",
+        "src": "images/colors/iphone-17-pro/deep-blue.webp"
+      }
+    ]
+  },
+  "iPhone 17 Pro Max": {
+    "slug": "iphone-17-pro-max",
+    "defaultColor": "cosmic-orange",
+    "colors": [
+      {
+        "key": "cosmic_orange",
+        "slug": "cosmic-orange",
+        "name": "Cam Vũ Trụ (Cosmic Orange)",
+        "short": "Cam Vũ Trụ",
+        "hex": "#E37338",
+        "src": "images/colors/iphone-17-pro-max/cosmic-orange.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-17-pro-max/silver.webp"
+      },
+      {
+        "key": "deep_blue",
+        "slug": "deep-blue",
+        "name": "Xanh Đậm (Deep Blue)",
+        "short": "Xanh Deep Blue",
+        "hex": "#293A52",
+        "src": "images/colors/iphone-17-pro-max/deep-blue.webp"
+      }
+    ]
+  },
+  "iPhone 17e": {
+    "slug": "iphone-17e",
+    "defaultColor": "white",
+    "colors": [
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-17e/white.webp"
+      },
+      {
+        "key": "pink",
+        "slug": "pink",
+        "name": "Hồng (Pink)",
+        "short": "Hồng",
+        "hex": "#FADDD7",
+        "src": "images/colors/iphone-17e/pink.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-17e/black.webp"
+      }
+    ]
+  },
+  "iPhone XR": {
+    "slug": "iphone-xr",
+    "defaultColor": "red",
+    "colors": [
+      {
+        "key": "red",
+        "slug": "red",
+        "name": "Đỏ (Product Red)",
+        "short": "Đỏ",
+        "hex": "#BA0C2F",
+        "src": "images/colors/iphone-xr/red.webp"
+      },
+      {
+        "key": "coral",
+        "slug": "coral",
+        "name": "Cam San Hô (Coral)",
+        "short": "Cam Coral",
+        "hex": "#FF6E5A",
+        "src": "images/colors/iphone-xr/coral.webp"
+      },
+      {
+        "key": "white",
+        "slug": "white",
+        "name": "Trắng (White)",
+        "short": "Trắng",
+        "hex": "#F5F5F7",
+        "src": "images/colors/iphone-xr/white.webp"
+      },
+      {
+        "key": "yellow",
+        "slug": "yellow",
+        "name": "Vàng (Yellow)",
+        "short": "Vàng",
+        "hex": "#F9E479",
+        "src": "images/colors/iphone-xr/yellow.webp"
+      },
+      {
+        "key": "blue",
+        "slug": "blue",
+        "name": "Xanh Dương (Blue)",
+        "short": "Xanh Dương",
+        "hex": "#276787",
+        "src": "images/colors/iphone-xr/blue.webp"
+      },
+      {
+        "key": "black",
+        "slug": "black",
+        "name": "Đen (Black)",
+        "short": "Đen",
+        "hex": "#2B2D2F",
+        "src": "images/colors/iphone-xr/black.webp"
+      }
+    ]
+  },
+  "iPhone Xs": {
+    "slug": "iphone-xs",
+    "defaultColor": "gold",
+    "colors": [
+      {
+        "key": "gold",
+        "slug": "gold",
+        "name": "Vàng Gold",
+        "short": "Vàng Gold",
+        "hex": "#F4E8CE",
+        "src": "images/colors/iphone-xs/gold.webp"
+      },
+      {
+        "key": "silver",
+        "slug": "silver",
+        "name": "Bạc (Silver)",
+        "short": "Bạc",
+        "hex": "#EBEBE3",
+        "src": "images/colors/iphone-xs/silver.webp"
+      },
+      {
+        "key": "spacegray",
+        "slug": "spacegray",
+        "name": "Xám Không Gian (Space Gray)",
+        "short": "Xám Space Gray",
+        "hex": "#535150",
+        "src": "images/colors/iphone-xs/spacegray.webp"
+      }
+    ]
+  }
+}

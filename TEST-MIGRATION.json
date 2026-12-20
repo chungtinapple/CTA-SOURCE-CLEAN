@@ -1,0 +1,41 @@
+{
+  "changes": [
+    {
+      "file": "tests/catalog-ui-rc3a.py",
+      "before": "385150295036c7196966a9b7644e29b3ae7cf92e8d3f21babfde450283dacc46",
+      "after": "a3f3fc059d171efce62c12a91c3bf38ef7c164cf0dc4794139608bf6d1831788",
+      "reason": "Owner E1/E2 design explicitly replaces tiny hero and desktop dropdown with large campaign hero and visible navigation. IDs retained; only view assertions/7 real menu links migrated. Business assertions unchanged."
+    },
+    {
+      "file": "tests/rebuild-rc3a.py",
+      "before": "67b8467c9c38ffbe0695f20c4e65afe5572249c288008236a573219f64df084a",
+      "after": "3aa8cb86edb71e73021b4afa92c2f9a1ba08d06a69e93fedd031e16e8225fd61",
+      "reason": "Added new premium CSS/JS/shared template to preservation hash set; existing checks and IDs unchanged."
+    },
+    {
+      "file": "tests/rebuild-rc3b.py",
+      "before": "2c5c71b8596cea44661b105fc8852c3abaaa9a6ee91a7d13cff2dd591c0fef05",
+      "after": "c9aa43ec47320a1b340957a1f803e472d5ec0db9ca9be5f8766c6242e1258d5a",
+      "reason": "Added new premium CSS/JS/shared template to preservation hash set; existing checks and IDs unchanged."
+    }
+  ],
+  "noBusinessAssertionRemoved": true,
+  "catalogMappings": [
+    {
+      "id": "RC3A-VIEW-{360,390,412}-product-in-first-screen",
+      "old": "First product within first screen",
+      "new": "Campaign title in first screen; two real CTA; catalog navigation exists",
+      "basis": "Owner requires large campaign hero and explicit warranty/Zalo CTA, not a compact model ad."
+    },
+    {
+      "id": "RC3A-MENU-{1366,1440,1920}-desktop-open/escape",
+      "old": "Dropdown open/escape",
+      "new": "Visible seven-link desktop nav; focus survives Escape; hidden mobile drawer inert"
+    },
+    {
+      "id": "RC3A-SHARED-mobile-links",
+      "old": "Exactly 5 links",
+      "new": "Exactly 7 real approved-scope links"
+    }
+  ]
+}

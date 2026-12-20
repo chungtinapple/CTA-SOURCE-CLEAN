@@ -1,0 +1,94 @@
+{
+  "_huongDan": "Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.",
+  "PRICE_WARN_HOURS": 24,
+  "PRICE_MAX_AGE_HOURS": 48,
+  "SPREAD": 200000,
+  "MIN_TRADE_VALUE": 500000,
+  "TRADE_IN_SUBSIDY": 300000,
+  "REGION_DELTAS": {
+    "vna": 0,
+    "lla_esim14Plus": -500000,
+    "lla_default": -200000,
+    "other": -200000
+  },
+  "DEDUCTION_RATES": {
+    "MAX_TOTAL_DEDUCTION_PCT": 0.6,
+    "BATTERY": {
+      "bat_85_plus": 0,
+      "bat_80_84": 0.03,
+      "bat_under80": 0.06
+    },
+    "APPEARANCE": {
+      "app_99": 0,
+      "app_light": 0.04,
+      "app_heavy": 0.1
+    },
+    "PARTS": {
+      "part_zin": 0,
+      "part_rep": 0.05,
+      "part_unknown": 0.12,
+      "part_severe": 0.2,
+      "part_inspect_null": null
+    },
+    "SELF_CHECKS": {
+      "chk_faceid": 0.15,
+      "chk_truetone": 0.02,
+      "chk_speaker": 0.03,
+      "chk_mic": 0.03,
+      "chk_camera": 0.08,
+      "chk_charge": 0.03,
+      "chk_buttons": 0.02,
+      "chk_network": 0.05,
+      "chk_touch": 0.11,
+      "chk_body": 0.03
+    }
+  },
+  "OVERLAP_RULES": [
+    {
+      "group": "parts",
+      "optionId": "part_severe",
+      "checkIds": [
+        "chk_faceid",
+        "chk_camera"
+      ],
+      "noteText": "Đã tính ở mục Linh kiện"
+    },
+    {
+      "group": "appearance",
+      "optionId": "app_heavy",
+      "checkIds": [
+        "chk_body",
+        "chk_touch"
+      ],
+      "noteText": "Đã tính ở mục Ngoại hình"
+    }
+  ],
+  "TECHCOMBANK_INSTALLMENT": {
+    "IS_PARTNER": false,
+    "TENORS": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "MIN_AMOUNT": 3000000,
+    "FEE_MODE": "UNKNOWN",
+    "FEE_PCT_BY_TENOR_SPEC": {
+      "3": null,
+      "6": null,
+      "9": null,
+      "12": null
+    },
+    "HOTLINE": ""
+  },
+  "LOCAL_AREA_LABEL": "Khu vực được cửa hàng xác nhận",
+  "LOCAL_DELIVERY_LABEL": "Giao/nhận theo lịch và phí được xác nhận",
+  "LOCAL_FEE": 0,
+  "LOCAL_NOTE": "Hẹn giờ và địa điểm giao/nhận qua Zalo",
+  "REMOTE_RECEIVE_NOTE": "",
+  "SHIP_FEE_DEFAULT": 45000,
+  "STOCK_REGION": "VN/A",
+  "GUARANTEE_LINE": "Điều kiện được xác nhận riêng theo chiếc máy",
+  "WARRANTY_TEXT": "Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt",
+  "WARRANTY_TEXT_NEW": "Đối chiếu tình trạng bảo hành Apple của chiếc thực tế"
+}

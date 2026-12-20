@@ -1,0 +1,692 @@
+{
+  "scope": "Synthetic original RC3-B migration fixtures; no live data",
+  "states": {
+    "COMMITTED": {
+      "clock": 1796144400000,
+      "data": {
+        "accessKey": "945b8aa786b606c120ad4692d5ed5d1d2342b624da663be0343b940241d7f74e",
+        "priceVersion": "P-e08227e552cd1e69",
+        "unitId": "TEST-UNIT-1",
+        "expectedPrice": 21200000,
+        "expectedTotal": 21200000,
+        "delivery": "STORE",
+        "customerName": "KHÁCH KIỂM THỬ KHÔNG GỬI THẬT",
+        "customerPhone": "0900000000",
+        "privacyConsent": true
+      },
+      "key": "e50e6fe4-f62c-440c-a5b2-3fba66cf6f6f",
+      "reply": {
+        "schemaVersion": 2,
+        "status": "SAVED",
+        "requestId": "e50e6fe4-f62c-440c-a5b2-3fba66cf6f6f",
+        "serverTime": "2026-12-01T17:00:00.000Z",
+        "data": {
+          "id": "DH-BE944822D95A4E60AFE34B764A596964",
+          "createdAt": "2026-12-01T17:00:00.000Z",
+          "unitId": "TEST-UNIT-1",
+          "productId": "up_15pm_256",
+          "productName": "iPhone 15 Pro Max 256GB (99%)",
+          "status": "RESERVED",
+          "paymentStatus": "UNPAID",
+          "price": 21200000,
+          "fee": 0,
+          "tradeCredit": 0,
+          "subsidy": 0,
+          "total": 21200000,
+          "received": 0,
+          "eligibleReceived": 0,
+          "needsResolution": false,
+          "refunded": 0,
+          "netReceived": 0,
+          "unallocatedReceived": null,
+          "unresolvedBalance": null,
+          "returnRefundTarget": null,
+          "returnRefunded": null,
+          "returnRefundDue": null,
+          "refundDue": null,
+          "legacyReturnReview": false,
+          "remaining": 21200000,
+          "depositRemaining": 2000000,
+          "canRequestPayment": true,
+          "closureReviewRequired": false,
+          "holdUntil": "2026-12-01T17:30:00.000Z",
+          "revision": 1,
+          "acceptedRevision": 1,
+          "priceVersion": "P-e08227e552cd1e69",
+          "delivery": "STORE",
+          "unitSnapshot": {
+            "id": "TEST-UNIT-1",
+            "productId": "up_15pm_256",
+            "productName": "iPhone 15 Pro Max 256GB (99%)",
+            "color": "Titan tự nhiên",
+            "storage": "256GB",
+            "battery": "94%",
+            "condition": "Dữ liệu kiểm thử, không phải tồn thật",
+            "repairs": "",
+            "accessories": "",
+            "photos": [],
+            "photoAssets": [],
+            "photoKind": "ILLUSTRATION",
+            "checked": true,
+            "batteryVerified": true,
+            "colorVerified": true,
+            "conditionVerified": true,
+            "updatedAt": "2026-12-01T17:00:00.000Z",
+            "status": "READY",
+            "price": 21200000,
+            "priceVersion": "P-e08227e552cd1e69",
+            "warrantyPolicy": "Chính sách thử, không công bố"
+          },
+          "policyVersion": "LOCAL-TEST-ONLY",
+          "tracking": "",
+          "warrantyId": "",
+          "offerNote": ""
+        },
+        "code": ""
+      },
+      "db": {
+        "sheets": {
+          "Leads": [
+            [
+              "id",
+              "createdAt",
+              "customerName",
+              "phone",
+              "model",
+              "storage",
+              "status",
+              "firstContactAt",
+              "owner",
+              "data"
+            ]
+          ],
+          "Báo_Giá": [
+            [
+              "id",
+              "createdAt",
+              "leadId",
+              "priceVersion",
+              "ruleVersion",
+              "kind",
+              "finalMin",
+              "finalMax",
+              "expiresAt",
+              "data"
+            ]
+          ],
+          "Kho_Chiếc": [
+            [
+              "id",
+              "productId",
+              "color",
+              "storage",
+              "battery",
+              "status",
+              "orderId",
+              "holdUntil",
+              "location",
+              "cost",
+              "data"
+            ],
+            [
+              "TEST-UNIT-1",
+              "up_15pm_256",
+              "Titan tự nhiên",
+              "256GB",
+              "94%",
+              "RESERVED",
+              "DH-BE944822D95A4E60AFE34B764A596964",
+              "2026-12-01T17:30:00.000Z",
+              "",
+              "17000000",
+              "{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"RESERVED\",\"orderId\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ]
+          ],
+          "Đơn_Hàng": [
+            [
+              "id",
+              "createdAt",
+              "unitId",
+              "productId",
+              "status",
+              "paymentStatus",
+              "total",
+              "received",
+              "holdUntil",
+              "data"
+            ],
+            [
+              "DH-BE944822D95A4E60AFE34B764A596964",
+              "2026-12-01T17:00:00.000Z",
+              "TEST-UNIT-1",
+              "up_15pm_256",
+              "RESERVED",
+              "UNPAID",
+              "21200000",
+              "0",
+              "2026-12-01T17:30:00.000Z",
+              "{\"id\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"unitId\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"unitSnapshot\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoAssets\":[],\"photoKind\":\"ILLUSTRATION\",\"checked\":true,\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"status\":\"READY\",\"price\":21200000,\"priceVersion\":\"P-e08227e552cd1e69\",\"warrantyPolicy\":\"Chính sách thử, không công bố\"},\"tokenHash\":\"afe916bf3812090648e9fa281537bf5588eab9cc2c3676a9338da5c62a046523\",\"status\":\"RESERVED\",\"paymentStatus\":\"UNPAID\",\"price\":21200000,\"fee\":0,\"total\":21200000,\"tradeCredit\":0,\"subsidy\":0,\"received\":0,\"refunded\":0,\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\",\"revision\":1,\"acceptedRevision\":1,\"paymentLedgerVersion\":2,\"eligibleReceived\":0,\"needsResolution\":false,\"depositTarget\":2000000,\"depositRevision\":1,\"delivery\":\"STORE\",\"address\":\"\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"bankVersion\":\"TEST-ONLY-V1\",\"phone\":\"0900000000\",\"customerName\":\"KHÁCH KIỂM THỬ KHÔNG GỬI THẬT\"}"
+            ]
+          ],
+          "Thanh_Toán": [
+            [
+              "id",
+              "createdAt",
+              "orderId",
+              "kind",
+              "amount",
+              "status",
+              "bankRef",
+              "confirmedBy",
+              "receivedAt",
+              "data"
+            ]
+          ],
+          "Bảo_Hành": [
+            [
+              "id",
+              "orderId",
+              "unitId",
+              "createdAt",
+              "expiresAt",
+              "status",
+              "data"
+            ]
+          ],
+          "Bảng_Giá": [
+            [
+              "id",
+              "createdAt",
+              "state",
+              "hash",
+              "ruleVersion",
+              "data"
+            ],
+            [
+              "P-e08227e552cd1e69",
+              "2026-12-01T17:00:00.000Z",
+              "READY",
+              "e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280",
+              "R-02baf0584130eea1",
+              "{\"id\":\"P-e08227e552cd1e69\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"READY\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"ruleVersion\":\"R-02baf0584130eea1\",\"bundle\":{\"schemaVersion\":2,\"prices\":{\"updatedAt\":\"2026-12-01T16:00:00.000Z\",\"tradeIn\":{\"iPhone SE (2020/2022)\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"64GB\",\"prices\":{\"64GB\":1800000,\"128GB\":2200000,\"256GB\":2600000,\"512GB\":null,\"1TB\":null}},\"iPhone Xs\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":2400000,\"128GB\":null,\"256GB\":2800000,\"512GB\":3000000,\"1TB\":null}},\"iPhone XR\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":2500000,\"128GB\":2900000,\"256GB\":3200000,\"512GB\":null,\"1TB\":null}},\"iPhone 11\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 11 Pro\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":4300000,\"128GB\":null,\"256GB\":4900000,\"512GB\":5300000,\"1TB\":null}},\"iPhone 11 Pro Max\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":5100000,\"128GB\":null,\"256GB\":5800000,\"512GB\":6200000,\"1TB\":null}},\"iPhone 12 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 12\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":4300000,\"128GB\":4800000,\"256GB\":5200000,\"512GB\":null,\"1TB\":null}},\"iPhone 12 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":6100000,\"256GB\":6600000,\"512GB\":7000000,\"1TB\":null}},\"iPhone 12 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":7500000,\"256GB\":8200000,\"512GB\":8700000,\"1TB\":null}},\"iPhone 13 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":4800000,\"256GB\":5400000,\"512GB\":5900000,\"1TB\":null}},\"iPhone 13\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":5800000,\"256GB\":6400000,\"512GB\":6900000,\"1TB\":null}},\"iPhone 13 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7900000,\"256GB\":8600000,\"512GB\":9100000,\"1TB\":9600000}},\"iPhone 13 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":9200000,\"256GB\":10000000,\"512GB\":10600000,\"1TB\":11200000}},\"iPhone 14\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7200000,\"256GB\":7900000,\"512GB\":8400000,\"1TB\":null}},\"iPhone 14 Plus\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":8200000,\"256GB\":9000000,\"512GB\":9600000,\"1TB\":null}},\"iPhone 14 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":9600000,\"256GB\":10500000,\"512GB\":11200000,\"1TB\":11800000}},\"iPhone 14 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":14800000}},\"iPhone 15\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":10800000,\"256GB\":11700000,\"512GB\":12400000,\"1TB\":null}},\"iPhone 15 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":null}},\"iPhone 15 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14200000,\"256GB\":15000000,\"512GB\":16200000,\"1TB\":17200000}},\"iPhone 15 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":17000000,\"512GB\":18800000,\"1TB\":20000000}},\"iPhone 16e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":11200000,\"256GB\":12300000,\"512GB\":13500000,\"1TB\":null}},\"iPhone 16\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14500000,\"256GB\":15600000,\"512GB\":16800000,\"1TB\":null}},\"iPhone 16 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":16000000,\"256GB\":17200000,\"512GB\":18500000,\"1TB\":null}},\"iPhone 16 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":17800000,\"256GB\":19200000,\"512GB\":20800000,\"1TB\":22200000}},\"iPhone 16 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":21500000,\"512GB\":23500000,\"1TB\":25000000}},\"iPhone 17e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":13500000,\"256GB\":14800000,\"512GB\":16200000,\"1TB\":null}},\"iPhone Air\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":20800000,\"512GB\":22400000,\"1TB\":24200000}},\"iPhone 17\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":18800000,\"512GB\":20200000,\"1TB\":null}},\"iPhone 17 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":23800000,\"512GB\":25800000,\"1TB\":27800000}},\"iPhone 17 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":25900000,\"512GB\":29800000,\"1TB\":32000000}}},\"catalog\":{\"up_13pm_256\":{\"price\":12900000,\"available\":true},\"up_14pro_128\":{\"price\":12500000,\"available\":true},\"up_14pm_256\":{\"price\":16200000,\"available\":true},\"up_15pm_256\":{\"price\":21200000,\"available\":true},\"up_16pro_128\":{\"price\":21500000,\"available\":true},\"up_16pm_256\":{\"price\":25900000,\"available\":true},\"up_16pm_256_new\":{\"price\":28500000,\"available\":true},\"up_17_256\":{\"price\":22900000,\"available\":true},\"up_17pro_256\":{\"price\":28900000,\"available\":true},\"up_17pm_256\":{\"price\":33500000,\"available\":true}}},\"products\":{\"_huongDanThemMay\":[\"1. Thêm 1 mục vào mảng 'products' bên dưới: {\\\"id\\\": \\\"up_16_128\\\", \\\"name\\\": \\\"iPhone 16 128GB (99%)\\\", \\\"color\\\": \\\"Xanh Lưu Ly\\\", \\\"battery\\\": \\\"Pin 98%+\\\", \\\"cond\\\": \\\"Lướt đẹp 99%\\\", \\\"oldPrice\\\": null, \\\"tag\\\": \\\"Mới về\\\", \\\"group\\\": \\\"used\\\"}.\",\"2. Chọn 'group': \\\"new\\\" (chỉ hiện ở khu MÁY MỚI) hoặc \\\"used\\\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.\",\"3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \\\"up_16_128\\\": { \\\"price\\\": 17900000, \\\"available\\\": true }.\",\"4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).\",\"5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\\\"products-data\\\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server.\"],\"products\":[{\"id\":\"up_13pm_256\",\"name\":\"iPhone 13 Pro Max 256GB (99%)\",\"color\":\"Xanh Sierra Blue\",\"battery\":\"Pin 88%+\",\"cond\":\"Zin keng 99% • Pin 88%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_14pro_128\",\"name\":\"iPhone 14 Pro 128GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 90%+\",\"cond\":\"Zin 99% • Pin 90%+\",\"oldPrice\":13500000,\"tag\":\"Bán chạy\",\"group\":\"used\"},{\"id\":\"up_14pm_256\",\"name\":\"iPhone 14 Pro Max 256GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 89%+\",\"cond\":\"Zin 99% • Pin 89%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_15pm_256\",\"name\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"battery\":\"Pin 94%+\",\"cond\":\"Lướt đẹp 99% • Pin 94%+\",\"oldPrice\":22500000,\"tag\":\"Đề xuất\",\"group\":\"used\"},{\"id\":\"up_16pro_128\",\"name\":\"iPhone 16 Pro 128GB (Lướt 99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 99%\",\"cond\":\"Còn BH Apple • Pin 99%\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"used\"},{\"id\":\"up_16pm_256\",\"name\":\"iPhone 16 Pro Max 256GB (99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 98%+\",\"cond\":\"Lướt keng • Pin 98%+\",\"oldPrice\":27200000,\"tag\":\"Hot\",\"group\":\"used\"},{\"id\":\"up_16pm_256_new\",\"name\":\"iPhone 16 Pro Max 256GB (New)\",\"color\":\"Titan sa mạc\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Giá tốt\",\"group\":\"new\"},{\"id\":\"up_17_256\",\"name\":\"iPhone 17 256GB (New)\",\"color\":\"Xanh Băng\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"new\"},{\"id\":\"up_17pro_256\",\"name\":\"iPhone 17 Pro 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Bán chạy\",\"group\":\"new\"},{\"id\":\"up_17pm_256\",\"name\":\"iPhone 17 Pro Max 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Flagship\",\"group\":\"new\"}]},\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"},\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\"}}"
+            ]
+          ],
+          "Quy_Tắc": [
+            [
+              "id",
+              "createdAt",
+              "hash",
+              "data"
+            ],
+            [
+              "R-02baf0584130eea1",
+              "2026-12-01T17:00:00.000Z",
+              "02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8",
+              "{\"id\":\"R-02baf0584130eea1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"hash\":\"02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8\",\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"}}"
+            ]
+          ],
+          "Bị_Chặn": [
+            [
+              "id",
+              "createdAt",
+              "reason",
+              "subjectHash",
+              "data"
+            ]
+          ],
+          "Nhật_Ký_Hệ_Thống": [
+            [
+              "id",
+              "createdAt",
+              "event",
+              "entityId",
+              "actor",
+              "data"
+            ],
+            [
+              "LOG-4E7F8C8DC559459BAEA8BFA54C285287",
+              "2026-12-01T17:00:00.000Z",
+              "price.stage",
+              "P-e08227e552cd1e69",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-4E7F8C8DC559459BAEA8BFA54C285287\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.stage\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-F707721DCEF54A029F937FD2368767B4",
+              "2026-12-01T17:00:00.000Z",
+              "price.activate",
+              "P-e08227e552cd1e69",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-F707721DCEF54A029F937FD2368767B4\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.activate\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-FD0BF65D791942018D00FE32BC8158B9",
+              "2026-12-01T17:00:00.000Z",
+              "config.save",
+              "operating",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-FD0BF65D791942018D00FE32BC8158B9\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"config.save\",\"entityId\":\"operating\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-5220D376BE5744E4992E928F5A2BD269",
+              "2026-12-01T17:00:00.000Z",
+              "stock.save",
+              "TEST-UNIT-1",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-5220D376BE5744E4992E928F5A2BD269\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"stock.save\",\"entityId\":\"TEST-UNIT-1\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-6DC8E39281C24CD7A7CF5DBC7D58CCF2",
+              "2026-12-01T17:00:00.000Z",
+              "ORDER_RESERVED",
+              "DH-BE944822D95A4E60AFE34B764A596964",
+              "PUBLIC",
+              "{\"id\":\"LOG-6DC8E39281C24CD7A7CF5DBC7D58CCF2\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"ORDER_RESERVED\",\"entityId\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"actor\":\"PUBLIC\"}"
+            ]
+          ],
+          "Yêu_Cầu_Xử_Lý": [
+            [
+              "id",
+              "createdAt",
+              "state",
+              "hash",
+              "actor",
+              "data"
+            ],
+            [
+              "admin:4d731d47-cc69-4f43-8312-1d33340401e9",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "ccb7e1691df5d82fda803a9894f454489926b494533eded82de8d4a0af1d535e",
+              "owner@example.invalid",
+              "{\"id\":\"admin:4d731d47-cc69-4f43-8312-1d33340401e9\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"ccb7e1691df5d82fda803a9894f454489926b494533eded82de8d4a0af1d535e\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Bảng_Giá\",\"data\":{\"id\":\"P-e08227e552cd1e69\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"READY\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"ruleVersion\":\"R-02baf0584130eea1\",\"bundle\":{\"schemaVersion\":2,\"prices\":{\"updatedAt\":\"2026-12-01T16:00:00.000Z\",\"tradeIn\":{\"iPhone SE (2020/2022)\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"64GB\",\"prices\":{\"64GB\":1800000,\"128GB\":2200000,\"256GB\":2600000,\"512GB\":null,\"1TB\":null}},\"iPhone Xs\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":2400000,\"128GB\":null,\"256GB\":2800000,\"512GB\":3000000,\"1TB\":null}},\"iPhone XR\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":2500000,\"128GB\":2900000,\"256GB\":3200000,\"512GB\":null,\"1TB\":null}},\"iPhone 11\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 11 Pro\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":4300000,\"128GB\":null,\"256GB\":4900000,\"512GB\":5300000,\"1TB\":null}},\"iPhone 11 Pro Max\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":5100000,\"128GB\":null,\"256GB\":5800000,\"512GB\":6200000,\"1TB\":null}},\"iPhone 12 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 12\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":4300000,\"128GB\":4800000,\"256GB\":5200000,\"512GB\":null,\"1TB\":null}},\"iPhone 12 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":6100000,\"256GB\":6600000,\"512GB\":7000000,\"1TB\":null}},\"iPhone 12 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":7500000,\"256GB\":8200000,\"512GB\":8700000,\"1TB\":null}},\"iPhone 13 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":4800000,\"256GB\":5400000,\"512GB\":5900000,\"1TB\":null}},\"iPhone 13\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":5800000,\"256GB\":6400000,\"512GB\":6900000,\"1TB\":null}},\"iPhone 13 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7900000,\"256GB\":8600000,\"512GB\":9100000,\"1TB\":9600000}},\"iPhone 13 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":9200000,\"256GB\":10000000,\"512GB\":10600000,\"1TB\":11200000}},\"iPhone 14\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7200000,\"256GB\":7900000,\"512GB\":8400000,\"1TB\":null}},\"iPhone 14 Plus\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":8200000,\"256GB\":9000000,\"512GB\":9600000,\"1TB\":null}},\"iPhone 14 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":9600000,\"256GB\":10500000,\"512GB\":11200000,\"1TB\":11800000}},\"iPhone 14 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":14800000}},\"iPhone 15\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":10800000,\"256GB\":11700000,\"512GB\":12400000,\"1TB\":null}},\"iPhone 15 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":null}},\"iPhone 15 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14200000,\"256GB\":15000000,\"512GB\":16200000,\"1TB\":17200000}},\"iPhone 15 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":17000000,\"512GB\":18800000,\"1TB\":20000000}},\"iPhone 16e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":11200000,\"256GB\":12300000,\"512GB\":13500000,\"1TB\":null}},\"iPhone 16\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14500000,\"256GB\":15600000,\"512GB\":16800000,\"1TB\":null}},\"iPhone 16 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":16000000,\"256GB\":17200000,\"512GB\":18500000,\"1TB\":null}},\"iPhone 16 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":17800000,\"256GB\":19200000,\"512GB\":20800000,\"1TB\":22200000}},\"iPhone 16 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":21500000,\"512GB\":23500000,\"1TB\":25000000}},\"iPhone 17e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":13500000,\"256GB\":14800000,\"512GB\":16200000,\"1TB\":null}},\"iPhone Air\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":20800000,\"512GB\":22400000,\"1TB\":24200000}},\"iPhone 17\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":18800000,\"512GB\":20200000,\"1TB\":null}},\"iPhone 17 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":23800000,\"512GB\":25800000,\"1TB\":27800000}},\"iPhone 17 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":25900000,\"512GB\":29800000,\"1TB\":32000000}}},\"catalog\":{\"up_13pm_256\":{\"price\":12900000,\"available\":true},\"up_14pro_128\":{\"price\":12500000,\"available\":true},\"up_14pm_256\":{\"price\":16200000,\"available\":true},\"up_15pm_256\":{\"price\":21200000,\"available\":true},\"up_16pro_128\":{\"price\":21500000,\"available\":true},\"up_16pm_256\":{\"price\":25900000,\"available\":true},\"up_16pm_256_new\":{\"price\":28500000,\"available\":true},\"up_17_256\":{\"price\":22900000,\"available\":true},\"up_17pro_256\":{\"price\":28900000,\"available\":true},\"up_17pm_256\":{\"price\":33500000,\"available\":true}}},\"products\":{\"_huongDanThemMay\":[\"1. Thêm 1 mục vào mảng 'products' bên dưới: {\\\"id\\\": \\\"up_16_128\\\", \\\"name\\\": \\\"iPhone 16 128GB (99%)\\\", \\\"color\\\": \\\"Xanh Lưu Ly\\\", \\\"battery\\\": \\\"Pin 98%+\\\", \\\"cond\\\": \\\"Lướt đẹp 99%\\\", \\\"oldPrice\\\": null, \\\"tag\\\": \\\"Mới về\\\", \\\"group\\\": \\\"used\\\"}.\",\"2. Chọn 'group': \\\"new\\\" (chỉ hiện ở khu MÁY MỚI) hoặc \\\"used\\\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.\",\"3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \\\"up_16_128\\\": { \\\"price\\\": 17900000, \\\"available\\\": true }.\",\"4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).\",\"5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\\\"products-data\\\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server.\"],\"products\":[{\"id\":\"up_13pm_256\",\"name\":\"iPhone 13 Pro Max 256GB (99%)\",\"color\":\"Xanh Sierra Blue\",\"battery\":\"Pin 88%+\",\"cond\":\"Zin keng 99% • Pin 88%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_14pro_128\",\"name\":\"iPhone 14 Pro 128GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 90%+\",\"cond\":\"Zin 99% • Pin 90%+\",\"oldPrice\":13500000,\"tag\":\"Bán chạy\",\"group\":\"used\"},{\"id\":\"up_14pm_256\",\"name\":\"iPhone 14 Pro Max 256GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 89%+\",\"cond\":\"Zin 99% • Pin 89%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_15pm_256\",\"name\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"battery\":\"Pin 94%+\",\"cond\":\"Lướt đẹp 99% • Pin 94%+\",\"oldPrice\":22500000,\"tag\":\"Đề xuất\",\"group\":\"used\"},{\"id\":\"up_16pro_128\",\"name\":\"iPhone 16 Pro 128GB (Lướt 99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 99%\",\"cond\":\"Còn BH Apple • Pin 99%\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"used\"},{\"id\":\"up_16pm_256\",\"name\":\"iPhone 16 Pro Max 256GB (99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 98%+\",\"cond\":\"Lướt keng • Pin 98%+\",\"oldPrice\":27200000,\"tag\":\"Hot\",\"group\":\"used\"},{\"id\":\"up_16pm_256_new\",\"name\":\"iPhone 16 Pro Max 256GB (New)\",\"color\":\"Titan sa mạc\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Giá tốt\",\"group\":\"new\"},{\"id\":\"up_17_256\",\"name\":\"iPhone 17 256GB (New)\",\"color\":\"Xanh Băng\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"new\"},{\"id\":\"up_17pro_256\",\"name\":\"iPhone 17 Pro 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Bán chạy\",\"group\":\"new\"},{\"id\":\"up_17pm_256\",\"name\":\"iPhone 17 Pro Max 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Flagship\",\"group\":\"new\"}]},\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"},\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\"}}},{\"table\":\"Quy_Tắc\",\"data\":{\"id\":\"R-02baf0584130eea1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"hash\":\"02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8\",\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"}}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-4E7F8C8DC559459BAEA8BFA54C285287\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.stage\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:9f2b28e7-de67-4fab-a6b7-43bd4df0f120",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "39f25623c085e30094b8e19b6bf884de1c7b37f80f05ca9880a520789cc8be8e",
+              "owner@example.invalid",
+              "{\"id\":\"admin:9f2b28e7-de67-4fab-a6b7-43bd4df0f120\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"39f25623c085e30094b8e19b6bf884de1c7b37f80f05ca9880a520789cc8be8e\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Cấu_Hình\",\"data\":{\"id\":\"activePrice\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"version\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-F707721DCEF54A029F937FD2368767B4\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.activate\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:2f9b0723-0c1e-4ac7-8a70-47ab5f75839d",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "d7ebddaf796e1b827b799d89c4ff935ae08b200e93dc0e7e1adb38f254adc0fc",
+              "owner@example.invalid",
+              "{\"id\":\"admin:2f9b0723-0c1e-4ac7-8a70-47ab5f75839d\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"d7ebddaf796e1b827b799d89c4ff935ae08b200e93dc0e7e1adb38f254adc0fc\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Cấu_Hình\",\"data\":{\"id\":\"operating\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-FD0BF65D791942018D00FE32BC8158B9\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"config.save\",\"entityId\":\"operating\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"operating\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:b318cc02-d9c0-4d50-ac55-c826f27bd64b",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "0bbba3b52d009bc63bd54029ffe3ce435b2e200e5b3a4de132f1f9291ff2f60f",
+              "owner@example.invalid",
+              "{\"id\":\"admin:b318cc02-d9c0-4d50-ac55-c826f27bd64b\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"0bbba3b52d009bc63bd54029ffe3ce435b2e200e5b3a4de132f1f9291ff2f60f\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Kho_Chiếc\",\"data\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"READY\",\"orderId\":\"\",\"holdUntil\":\"\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-5220D376BE5744E4992E928F5A2BD269\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"stock.save\",\"entityId\":\"TEST-UNIT-1\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"TEST-UNIT-1\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "e50e6fe4-f62c-440c-a5b2-3fba66cf6f6f",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "75fa380596dbfc57c051a3b89d55757234d1b58a24f377b09d32a63b94c317bc",
+              "PUBLIC",
+              "{\"id\":\"e50e6fe4-f62c-440c-a5b2-3fba66cf6f6f\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"75fa380596dbfc57c051a3b89d55757234d1b58a24f377b09d32a63b94c317bc\",\"actor\":\"PUBLIC\",\"writes\":[{\"table\":\"Kho_Chiếc\",\"data\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"RESERVED\",\"orderId\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}},{\"table\":\"Đơn_Hàng\",\"data\":{\"id\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"unitId\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"unitSnapshot\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoAssets\":[],\"photoKind\":\"ILLUSTRATION\",\"checked\":true,\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"status\":\"READY\",\"price\":21200000,\"priceVersion\":\"P-e08227e552cd1e69\",\"warrantyPolicy\":\"Chính sách thử, không công bố\"},\"tokenHash\":\"afe916bf3812090648e9fa281537bf5588eab9cc2c3676a9338da5c62a046523\",\"status\":\"RESERVED\",\"paymentStatus\":\"UNPAID\",\"price\":21200000,\"fee\":0,\"total\":21200000,\"tradeCredit\":0,\"subsidy\":0,\"received\":0,\"refunded\":0,\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\",\"revision\":1,\"acceptedRevision\":1,\"paymentLedgerVersion\":2,\"eligibleReceived\":0,\"needsResolution\":false,\"depositTarget\":2000000,\"depositRevision\":1,\"delivery\":\"STORE\",\"address\":\"\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"bankVersion\":\"TEST-ONLY-V1\",\"phone\":\"0900000000\",\"customerName\":\"KHÁCH KIỂM THỬ KHÔNG GỬI THẬT\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-6DC8E39281C24CD7A7CF5DBC7D58CCF2\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"ORDER_RESERVED\",\"entityId\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"actor\":\"PUBLIC\"}}],\"result\":{\"id\":\"DH-BE944822D95A4E60AFE34B764A596964\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"unitId\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"status\":\"RESERVED\",\"paymentStatus\":\"UNPAID\",\"price\":21200000,\"fee\":0,\"tradeCredit\":0,\"subsidy\":0,\"total\":21200000,\"received\":0,\"eligibleReceived\":0,\"needsResolution\":false,\"refunded\":0,\"netReceived\":0,\"unallocatedReceived\":null,\"unresolvedBalance\":null,\"returnRefundTarget\":null,\"returnRefunded\":null,\"returnRefundDue\":null,\"refundDue\":null,\"legacyReturnReview\":false,\"remaining\":21200000,\"depositRemaining\":2000000,\"canRequestPayment\":true,\"closureReviewRequired\":false,\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"revision\":1,\"acceptedRevision\":1,\"priceVersion\":\"P-e08227e552cd1e69\",\"delivery\":\"STORE\",\"unitSnapshot\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoAssets\":[],\"photoKind\":\"ILLUSTRATION\",\"checked\":true,\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"status\":\"READY\",\"price\":21200000,\"priceVersion\":\"P-e08227e552cd1e69\",\"warrantyPolicy\":\"Chính sách thử, không công bố\"},\"policyVersion\":\"LOCAL-TEST-ONLY\",\"tracking\":\"\",\"warrantyId\":\"\",\"offerNote\":\"\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ]
+          ],
+          "Cấu_Hình": [
+            [
+              "id",
+              "updatedAt",
+              "data"
+            ],
+            [
+              "operating",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"operating\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}}"
+            ],
+            [
+              "brand",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"brand\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"brand\":\"CHUNG TÍN APPLE\",\"hotline\":\"0000000000\",\"hotlineDisplay\":\"0000 000 000\",\"phoneInternational\":\"+84000000000\",\"zalo\":\"0000000000\",\"zaloUrl\":\"https://zalo.example.invalid/0000000000\",\"currency\":\"VND\",\"timeZone\":\"Asia/Ho_Chi_Minh\",\"bank\":{\"name\":\"TECHCOMBANK\",\"code\":\"TCB\",\"bin\":\"000000\",\"account\":\"00000000000\",\"holder\":\"CTA DEMO ONLY\",\"version\":\"TEST-ONLY-V1\"}}}"
+            ],
+            [
+              "activePrice",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"activePrice\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"version\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"}"
+            ]
+          ],
+          "Tổng_Quan": [
+            [
+              "id",
+              "updatedAt",
+              "value",
+              "data"
+            ]
+          ]
+        },
+        "properties": {
+          "CT_OWNER_EMAIL": "owner@example.invalid",
+          "CT_SHEET_ID": "LOCAL_SHEET"
+        },
+        "cache": {
+          "admin:860e50265c6761e4ea048588909fc63c6c39b59492b0b800161eed2b875ad884": {
+            "value": "owner@example.invalid",
+            "until": 1796146200000
+          },
+          "ct-rate:new-global": {
+            "value": "1",
+            "until": 1796145000000
+          },
+          "ct-rate:phone:86f3abfffd2f714a6d611429f82fac9264e8036b0fb490320bfe3e56c494a0e0": {
+            "value": "1",
+            "until": 1796148000000
+          }
+        }
+      }
+    },
+    "PREPARED": {
+      "clock": 1796144400000,
+      "data": {
+        "accessKey": "020a48b5d14fdc11a6c579107a9e273a14a17e53c4f35d857a4602090a7f3b3e",
+        "priceVersion": "P-e08227e552cd1e69",
+        "unitId": "TEST-UNIT-1",
+        "expectedPrice": 21200000,
+        "expectedTotal": 21200000,
+        "delivery": "STORE",
+        "customerName": "KHÁCH KIỂM THỬ KHÔNG GỬI THẬT",
+        "customerPhone": "0900000000",
+        "privacyConsent": true
+      },
+      "key": "1ed8c34e-aa30-45bc-b01f-b3c4817760c5",
+      "reply": {
+        "schemaVersion": 2,
+        "status": "PENDING",
+        "requestId": "1ed8c34e-aa30-45bc-b01f-b3c4817760c5",
+        "serverTime": "2026-12-01T17:00:00.000Z",
+        "data": null,
+        "code": "SYSTEM_ERROR"
+      },
+      "db": {
+        "sheets": {
+          "Leads": [
+            [
+              "id",
+              "createdAt",
+              "customerName",
+              "phone",
+              "model",
+              "storage",
+              "status",
+              "firstContactAt",
+              "owner",
+              "data"
+            ]
+          ],
+          "Báo_Giá": [
+            [
+              "id",
+              "createdAt",
+              "leadId",
+              "priceVersion",
+              "ruleVersion",
+              "kind",
+              "finalMin",
+              "finalMax",
+              "expiresAt",
+              "data"
+            ]
+          ],
+          "Kho_Chiếc": [
+            [
+              "id",
+              "productId",
+              "color",
+              "storage",
+              "battery",
+              "status",
+              "orderId",
+              "holdUntil",
+              "location",
+              "cost",
+              "data"
+            ],
+            [
+              "TEST-UNIT-1",
+              "up_15pm_256",
+              "Titan tự nhiên",
+              "256GB",
+              "94%",
+              "RESERVED",
+              "DH-4A2550BD204941219AAE9405C97C17A1",
+              "2026-12-01T17:30:00.000Z",
+              "",
+              "17000000",
+              "{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"RESERVED\",\"orderId\":\"DH-4A2550BD204941219AAE9405C97C17A1\",\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ]
+          ],
+          "Đơn_Hàng": [
+            [
+              "id",
+              "createdAt",
+              "unitId",
+              "productId",
+              "status",
+              "paymentStatus",
+              "total",
+              "received",
+              "holdUntil",
+              "data"
+            ]
+          ],
+          "Thanh_Toán": [
+            [
+              "id",
+              "createdAt",
+              "orderId",
+              "kind",
+              "amount",
+              "status",
+              "bankRef",
+              "confirmedBy",
+              "receivedAt",
+              "data"
+            ]
+          ],
+          "Bảo_Hành": [
+            [
+              "id",
+              "orderId",
+              "unitId",
+              "createdAt",
+              "expiresAt",
+              "status",
+              "data"
+            ]
+          ],
+          "Bảng_Giá": [
+            [
+              "id",
+              "createdAt",
+              "state",
+              "hash",
+              "ruleVersion",
+              "data"
+            ],
+            [
+              "P-e08227e552cd1e69",
+              "2026-12-01T17:00:00.000Z",
+              "READY",
+              "e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280",
+              "R-02baf0584130eea1",
+              "{\"id\":\"P-e08227e552cd1e69\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"READY\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"ruleVersion\":\"R-02baf0584130eea1\",\"bundle\":{\"schemaVersion\":2,\"prices\":{\"updatedAt\":\"2026-12-01T16:00:00.000Z\",\"tradeIn\":{\"iPhone SE (2020/2022)\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"64GB\",\"prices\":{\"64GB\":1800000,\"128GB\":2200000,\"256GB\":2600000,\"512GB\":null,\"1TB\":null}},\"iPhone Xs\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":2400000,\"128GB\":null,\"256GB\":2800000,\"512GB\":3000000,\"1TB\":null}},\"iPhone XR\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":2500000,\"128GB\":2900000,\"256GB\":3200000,\"512GB\":null,\"1TB\":null}},\"iPhone 11\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 11 Pro\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":4300000,\"128GB\":null,\"256GB\":4900000,\"512GB\":5300000,\"1TB\":null}},\"iPhone 11 Pro Max\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":5100000,\"128GB\":null,\"256GB\":5800000,\"512GB\":6200000,\"1TB\":null}},\"iPhone 12 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 12\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":4300000,\"128GB\":4800000,\"256GB\":5200000,\"512GB\":null,\"1TB\":null}},\"iPhone 12 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":6100000,\"256GB\":6600000,\"512GB\":7000000,\"1TB\":null}},\"iPhone 12 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":7500000,\"256GB\":8200000,\"512GB\":8700000,\"1TB\":null}},\"iPhone 13 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":4800000,\"256GB\":5400000,\"512GB\":5900000,\"1TB\":null}},\"iPhone 13\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":5800000,\"256GB\":6400000,\"512GB\":6900000,\"1TB\":null}},\"iPhone 13 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7900000,\"256GB\":8600000,\"512GB\":9100000,\"1TB\":9600000}},\"iPhone 13 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":9200000,\"256GB\":10000000,\"512GB\":10600000,\"1TB\":11200000}},\"iPhone 14\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7200000,\"256GB\":7900000,\"512GB\":8400000,\"1TB\":null}},\"iPhone 14 Plus\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":8200000,\"256GB\":9000000,\"512GB\":9600000,\"1TB\":null}},\"iPhone 14 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":9600000,\"256GB\":10500000,\"512GB\":11200000,\"1TB\":11800000}},\"iPhone 14 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":14800000}},\"iPhone 15\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":10800000,\"256GB\":11700000,\"512GB\":12400000,\"1TB\":null}},\"iPhone 15 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":null}},\"iPhone 15 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14200000,\"256GB\":15000000,\"512GB\":16200000,\"1TB\":17200000}},\"iPhone 15 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":17000000,\"512GB\":18800000,\"1TB\":20000000}},\"iPhone 16e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":11200000,\"256GB\":12300000,\"512GB\":13500000,\"1TB\":null}},\"iPhone 16\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14500000,\"256GB\":15600000,\"512GB\":16800000,\"1TB\":null}},\"iPhone 16 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":16000000,\"256GB\":17200000,\"512GB\":18500000,\"1TB\":null}},\"iPhone 16 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":17800000,\"256GB\":19200000,\"512GB\":20800000,\"1TB\":22200000}},\"iPhone 16 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":21500000,\"512GB\":23500000,\"1TB\":25000000}},\"iPhone 17e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":13500000,\"256GB\":14800000,\"512GB\":16200000,\"1TB\":null}},\"iPhone Air\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":20800000,\"512GB\":22400000,\"1TB\":24200000}},\"iPhone 17\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":18800000,\"512GB\":20200000,\"1TB\":null}},\"iPhone 17 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":23800000,\"512GB\":25800000,\"1TB\":27800000}},\"iPhone 17 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":25900000,\"512GB\":29800000,\"1TB\":32000000}}},\"catalog\":{\"up_13pm_256\":{\"price\":12900000,\"available\":true},\"up_14pro_128\":{\"price\":12500000,\"available\":true},\"up_14pm_256\":{\"price\":16200000,\"available\":true},\"up_15pm_256\":{\"price\":21200000,\"available\":true},\"up_16pro_128\":{\"price\":21500000,\"available\":true},\"up_16pm_256\":{\"price\":25900000,\"available\":true},\"up_16pm_256_new\":{\"price\":28500000,\"available\":true},\"up_17_256\":{\"price\":22900000,\"available\":true},\"up_17pro_256\":{\"price\":28900000,\"available\":true},\"up_17pm_256\":{\"price\":33500000,\"available\":true}}},\"products\":{\"_huongDanThemMay\":[\"1. Thêm 1 mục vào mảng 'products' bên dưới: {\\\"id\\\": \\\"up_16_128\\\", \\\"name\\\": \\\"iPhone 16 128GB (99%)\\\", \\\"color\\\": \\\"Xanh Lưu Ly\\\", \\\"battery\\\": \\\"Pin 98%+\\\", \\\"cond\\\": \\\"Lướt đẹp 99%\\\", \\\"oldPrice\\\": null, \\\"tag\\\": \\\"Mới về\\\", \\\"group\\\": \\\"used\\\"}.\",\"2. Chọn 'group': \\\"new\\\" (chỉ hiện ở khu MÁY MỚI) hoặc \\\"used\\\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.\",\"3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \\\"up_16_128\\\": { \\\"price\\\": 17900000, \\\"available\\\": true }.\",\"4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).\",\"5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\\\"products-data\\\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server.\"],\"products\":[{\"id\":\"up_13pm_256\",\"name\":\"iPhone 13 Pro Max 256GB (99%)\",\"color\":\"Xanh Sierra Blue\",\"battery\":\"Pin 88%+\",\"cond\":\"Zin keng 99% • Pin 88%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_14pro_128\",\"name\":\"iPhone 14 Pro 128GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 90%+\",\"cond\":\"Zin 99% • Pin 90%+\",\"oldPrice\":13500000,\"tag\":\"Bán chạy\",\"group\":\"used\"},{\"id\":\"up_14pm_256\",\"name\":\"iPhone 14 Pro Max 256GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 89%+\",\"cond\":\"Zin 99% • Pin 89%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_15pm_256\",\"name\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"battery\":\"Pin 94%+\",\"cond\":\"Lướt đẹp 99% • Pin 94%+\",\"oldPrice\":22500000,\"tag\":\"Đề xuất\",\"group\":\"used\"},{\"id\":\"up_16pro_128\",\"name\":\"iPhone 16 Pro 128GB (Lướt 99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 99%\",\"cond\":\"Còn BH Apple • Pin 99%\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"used\"},{\"id\":\"up_16pm_256\",\"name\":\"iPhone 16 Pro Max 256GB (99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 98%+\",\"cond\":\"Lướt keng • Pin 98%+\",\"oldPrice\":27200000,\"tag\":\"Hot\",\"group\":\"used\"},{\"id\":\"up_16pm_256_new\",\"name\":\"iPhone 16 Pro Max 256GB (New)\",\"color\":\"Titan sa mạc\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Giá tốt\",\"group\":\"new\"},{\"id\":\"up_17_256\",\"name\":\"iPhone 17 256GB (New)\",\"color\":\"Xanh Băng\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"new\"},{\"id\":\"up_17pro_256\",\"name\":\"iPhone 17 Pro 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Bán chạy\",\"group\":\"new\"},{\"id\":\"up_17pm_256\",\"name\":\"iPhone 17 Pro Max 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Flagship\",\"group\":\"new\"}]},\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"},\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\"}}"
+            ]
+          ],
+          "Quy_Tắc": [
+            [
+              "id",
+              "createdAt",
+              "hash",
+              "data"
+            ],
+            [
+              "R-02baf0584130eea1",
+              "2026-12-01T17:00:00.000Z",
+              "02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8",
+              "{\"id\":\"R-02baf0584130eea1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"hash\":\"02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8\",\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"}}"
+            ]
+          ],
+          "Bị_Chặn": [
+            [
+              "id",
+              "createdAt",
+              "reason",
+              "subjectHash",
+              "data"
+            ]
+          ],
+          "Nhật_Ký_Hệ_Thống": [
+            [
+              "id",
+              "createdAt",
+              "event",
+              "entityId",
+              "actor",
+              "data"
+            ],
+            [
+              "LOG-8CC31DD901C04F7A817927247BACFCD4",
+              "2026-12-01T17:00:00.000Z",
+              "price.stage",
+              "P-e08227e552cd1e69",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-8CC31DD901C04F7A817927247BACFCD4\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.stage\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-81A366C58EEF4B46A75D89DB1F13074A",
+              "2026-12-01T17:00:00.000Z",
+              "price.activate",
+              "P-e08227e552cd1e69",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-81A366C58EEF4B46A75D89DB1F13074A\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.activate\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-F90820CF5EDA416A8C2316D477DE6751",
+              "2026-12-01T17:00:00.000Z",
+              "config.save",
+              "operating",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-F90820CF5EDA416A8C2316D477DE6751\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"config.save\",\"entityId\":\"operating\",\"actor\":\"owner@example.invalid\"}"
+            ],
+            [
+              "LOG-6037F7A6CF9045A4935566EC6E9C524B",
+              "2026-12-01T17:00:00.000Z",
+              "stock.save",
+              "TEST-UNIT-1",
+              "owner@example.invalid",
+              "{\"id\":\"LOG-6037F7A6CF9045A4935566EC6E9C524B\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"stock.save\",\"entityId\":\"TEST-UNIT-1\",\"actor\":\"owner@example.invalid\"}"
+            ]
+          ],
+          "Yêu_Cầu_Xử_Lý": [
+            [
+              "id",
+              "createdAt",
+              "state",
+              "hash",
+              "actor",
+              "data"
+            ],
+            [
+              "admin:b43151a5-7dc4-49a9-a7a4-ab57f6e6512d",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "ea56518bb0b311d98708c6999b733f4000163d4321ef284ea29bdfb81cd0c8a9",
+              "owner@example.invalid",
+              "{\"id\":\"admin:b43151a5-7dc4-49a9-a7a4-ab57f6e6512d\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"ea56518bb0b311d98708c6999b733f4000163d4321ef284ea29bdfb81cd0c8a9\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Bảng_Giá\",\"data\":{\"id\":\"P-e08227e552cd1e69\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"READY\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"ruleVersion\":\"R-02baf0584130eea1\",\"bundle\":{\"schemaVersion\":2,\"prices\":{\"updatedAt\":\"2026-12-01T16:00:00.000Z\",\"tradeIn\":{\"iPhone SE (2020/2022)\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"64GB\",\"prices\":{\"64GB\":1800000,\"128GB\":2200000,\"256GB\":2600000,\"512GB\":null,\"1TB\":null}},\"iPhone Xs\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":2400000,\"128GB\":null,\"256GB\":2800000,\"512GB\":3000000,\"1TB\":null}},\"iPhone XR\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":2500000,\"128GB\":2900000,\"256GB\":3200000,\"512GB\":null,\"1TB\":null}},\"iPhone 11\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 11 Pro\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":4300000,\"128GB\":null,\"256GB\":4900000,\"512GB\":5300000,\"1TB\":null}},\"iPhone 11 Pro Max\":{\"tier\":1,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":5100000,\"128GB\":null,\"256GB\":5800000,\"512GB\":6200000,\"1TB\":null}},\"iPhone 12 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":3500000,\"128GB\":4000000,\"256GB\":4400000,\"512GB\":null,\"1TB\":null}},\"iPhone 12\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":4300000,\"128GB\":4800000,\"256GB\":5200000,\"512GB\":null,\"1TB\":null}},\"iPhone 12 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":6100000,\"256GB\":6600000,\"512GB\":7000000,\"1TB\":null}},\"iPhone 12 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":7500000,\"256GB\":8200000,\"512GB\":8700000,\"1TB\":null}},\"iPhone 13 mini\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":4800000,\"256GB\":5400000,\"512GB\":5900000,\"1TB\":null}},\"iPhone 13\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":5800000,\"256GB\":6400000,\"512GB\":6900000,\"1TB\":null}},\"iPhone 13 Pro\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7900000,\"256GB\":8600000,\"512GB\":9100000,\"1TB\":9600000}},\"iPhone 13 Pro Max\":{\"tier\":2,\"esim14Plus\":false,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":9200000,\"256GB\":10000000,\"512GB\":10600000,\"1TB\":11200000}},\"iPhone 14\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":7200000,\"256GB\":7900000,\"512GB\":8400000,\"1TB\":null}},\"iPhone 14 Plus\":{\"tier\":2,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":8200000,\"256GB\":9000000,\"512GB\":9600000,\"1TB\":null}},\"iPhone 14 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":9600000,\"256GB\":10500000,\"512GB\":11200000,\"1TB\":11800000}},\"iPhone 14 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":14800000}},\"iPhone 15\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":10800000,\"256GB\":11700000,\"512GB\":12400000,\"1TB\":null}},\"iPhone 15 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":12200000,\"256GB\":13200000,\"512GB\":14000000,\"1TB\":null}},\"iPhone 15 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14200000,\"256GB\":15000000,\"512GB\":16200000,\"1TB\":17200000}},\"iPhone 15 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":17000000,\"512GB\":18800000,\"1TB\":20000000}},\"iPhone 16e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":11200000,\"256GB\":12300000,\"512GB\":13500000,\"1TB\":null}},\"iPhone 16\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":14500000,\"256GB\":15600000,\"512GB\":16800000,\"1TB\":null}},\"iPhone 16 Plus\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":16000000,\"256GB\":17200000,\"512GB\":18500000,\"1TB\":null}},\"iPhone 16 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":17800000,\"256GB\":19200000,\"512GB\":20800000,\"1TB\":22200000}},\"iPhone 16 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":21500000,\"512GB\":23500000,\"1TB\":25000000}},\"iPhone 17e\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"128GB\",\"prices\":{\"64GB\":null,\"128GB\":13500000,\"256GB\":14800000,\"512GB\":16200000,\"1TB\":null}},\"iPhone Air\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":20800000,\"512GB\":22400000,\"1TB\":24200000}},\"iPhone 17\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":18800000,\"512GB\":20200000,\"1TB\":null}},\"iPhone 17 Pro\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":23800000,\"512GB\":25800000,\"1TB\":27800000}},\"iPhone 17 Pro Max\":{\"tier\":3,\"esim14Plus\":true,\"pop\":\"256GB\",\"prices\":{\"64GB\":null,\"128GB\":null,\"256GB\":25900000,\"512GB\":29800000,\"1TB\":32000000}}},\"catalog\":{\"up_13pm_256\":{\"price\":12900000,\"available\":true},\"up_14pro_128\":{\"price\":12500000,\"available\":true},\"up_14pm_256\":{\"price\":16200000,\"available\":true},\"up_15pm_256\":{\"price\":21200000,\"available\":true},\"up_16pro_128\":{\"price\":21500000,\"available\":true},\"up_16pm_256\":{\"price\":25900000,\"available\":true},\"up_16pm_256_new\":{\"price\":28500000,\"available\":true},\"up_17_256\":{\"price\":22900000,\"available\":true},\"up_17pro_256\":{\"price\":28900000,\"available\":true},\"up_17pm_256\":{\"price\":33500000,\"available\":true}}},\"products\":{\"_huongDanThemMay\":[\"1. Thêm 1 mục vào mảng 'products' bên dưới: {\\\"id\\\": \\\"up_16_128\\\", \\\"name\\\": \\\"iPhone 16 128GB (99%)\\\", \\\"color\\\": \\\"Xanh Lưu Ly\\\", \\\"battery\\\": \\\"Pin 98%+\\\", \\\"cond\\\": \\\"Lướt đẹp 99%\\\", \\\"oldPrice\\\": null, \\\"tag\\\": \\\"Mới về\\\", \\\"group\\\": \\\"used\\\"}.\",\"2. Chọn 'group': \\\"new\\\" (chỉ hiện ở khu MÁY MỚI) hoặc \\\"used\\\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.\",\"3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \\\"up_16_128\\\": { \\\"price\\\": 17900000, \\\"available\\\": true }.\",\"4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).\",\"5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\\\"products-data\\\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server.\"],\"products\":[{\"id\":\"up_13pm_256\",\"name\":\"iPhone 13 Pro Max 256GB (99%)\",\"color\":\"Xanh Sierra Blue\",\"battery\":\"Pin 88%+\",\"cond\":\"Zin keng 99% • Pin 88%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_14pro_128\",\"name\":\"iPhone 14 Pro 128GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 90%+\",\"cond\":\"Zin 99% • Pin 90%+\",\"oldPrice\":13500000,\"tag\":\"Bán chạy\",\"group\":\"used\"},{\"id\":\"up_14pm_256\",\"name\":\"iPhone 14 Pro Max 256GB (99%)\",\"color\":\"Tím Deep Purple\",\"battery\":\"Pin 89%+\",\"cond\":\"Zin 99% • Pin 89%+\",\"oldPrice\":null,\"tag\":\"Sẵn hàng\",\"group\":\"used\"},{\"id\":\"up_15pm_256\",\"name\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"battery\":\"Pin 94%+\",\"cond\":\"Lướt đẹp 99% • Pin 94%+\",\"oldPrice\":22500000,\"tag\":\"Đề xuất\",\"group\":\"used\"},{\"id\":\"up_16pro_128\",\"name\":\"iPhone 16 Pro 128GB (Lướt 99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 99%\",\"cond\":\"Còn BH Apple • Pin 99%\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"used\"},{\"id\":\"up_16pm_256\",\"name\":\"iPhone 16 Pro Max 256GB (99%)\",\"color\":\"Titan sa mạc\",\"battery\":\"Pin 98%+\",\"cond\":\"Lướt keng • Pin 98%+\",\"oldPrice\":27200000,\"tag\":\"Hot\",\"group\":\"used\"},{\"id\":\"up_16pm_256_new\",\"name\":\"iPhone 16 Pro Max 256GB (New)\",\"color\":\"Titan sa mạc\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Giá tốt\",\"group\":\"new\"},{\"id\":\"up_17_256\",\"name\":\"iPhone 17 256GB (New)\",\"color\":\"Xanh Băng\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Mới về\",\"group\":\"new\"},{\"id\":\"up_17pro_256\",\"name\":\"iPhone 17 Pro 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Bán chạy\",\"group\":\"new\"},{\"id\":\"up_17pm_256\",\"name\":\"iPhone 17 Pro Max 256GB (New)\",\"color\":\"Cam Vũ Trụ\",\"battery\":\"100% (Mới)\",\"cond\":\"Mới nguyên seal\",\"oldPrice\":null,\"tag\":\"Flagship\",\"group\":\"new\"}]},\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"},\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\"}}},{\"table\":\"Quy_Tắc\",\"data\":{\"id\":\"R-02baf0584130eea1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"hash\":\"02baf0584130eea123d9a348813477548a5b7c4fb0d1dcb2f83f9b138eced4f8\",\"rules\":{\"_huongDan\":\"Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.\",\"PRICE_WARN_HOURS\":24,\"PRICE_MAX_AGE_HOURS\":48,\"SPREAD\":200000,\"MIN_TRADE_VALUE\":500000,\"TRADE_IN_SUBSIDY\":300000,\"REGION_DELTAS\":{\"vna\":0,\"lla_esim14Plus\":-500000,\"lla_default\":-200000,\"other\":-200000},\"DEDUCTION_RATES\":{\"MAX_TOTAL_DEDUCTION_PCT\":0.6,\"BATTERY\":{\"bat_85_plus\":0,\"bat_80_84\":0.03,\"bat_under80\":0.06},\"APPEARANCE\":{\"app_99\":0,\"app_light\":0.04,\"app_heavy\":0.1},\"PARTS\":{\"part_zin\":0,\"part_rep\":0.05,\"part_unknown\":0.12,\"part_severe\":0.2,\"part_inspect_null\":null},\"SELF_CHECKS\":{\"chk_faceid\":0.15,\"chk_truetone\":0.02,\"chk_speaker\":0.03,\"chk_mic\":0.03,\"chk_camera\":0.08,\"chk_charge\":0.03,\"chk_buttons\":0.02,\"chk_network\":0.05,\"chk_touch\":0.11,\"chk_body\":0.03}},\"OVERLAP_RULES\":[{\"group\":\"parts\",\"optionId\":\"part_severe\",\"checkIds\":[\"chk_faceid\",\"chk_camera\"],\"noteText\":\"Đã tính ở mục Linh kiện\"},{\"group\":\"appearance\",\"optionId\":\"app_heavy\",\"checkIds\":[\"chk_body\",\"chk_touch\"],\"noteText\":\"Đã tính ở mục Ngoại hình\"}],\"TECHCOMBANK_INSTALLMENT\":{\"IS_PARTNER\":false,\"TENORS\":[3,6,9,12],\"MIN_AMOUNT\":3000000,\"FEE_MODE\":\"UNKNOWN\",\"FEE_PCT_BY_TENOR_SPEC\":{\"3\":null,\"6\":null,\"9\":null,\"12\":null},\"HOTLINE\":\"\"},\"LOCAL_AREA_LABEL\":\"Khu vực được cửa hàng xác nhận\",\"LOCAL_DELIVERY_LABEL\":\"Giao/nhận theo lịch và phí được xác nhận\",\"LOCAL_FEE\":0,\"LOCAL_NOTE\":\"Hẹn giờ và địa điểm giao/nhận qua Zalo\",\"REMOTE_RECEIVE_NOTE\":\"\",\"SHIP_FEE_DEFAULT\":45000,\"STOCK_REGION\":\"VN/A\",\"GUARANTEE_LINE\":\"Điều kiện được xác nhận riêng theo chiếc máy\",\"WARRANTY_TEXT\":\"Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt\",\"WARRANTY_TEXT_NEW\":\"Đối chiếu tình trạng bảo hành Apple của chiếc thực tế\"}}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-8CC31DD901C04F7A817927247BACFCD4\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.stage\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:d62fc1e0-033d-4e23-a0cd-c5e78ce4f470",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "932aba62245f70c85592d19ef6fea996c53a4e8fc97879600f53c952703f654e",
+              "owner@example.invalid",
+              "{\"id\":\"admin:d62fc1e0-033d-4e23-a0cd-c5e78ce4f470\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"932aba62245f70c85592d19ef6fea996c53a4e8fc97879600f53c952703f654e\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Cấu_Hình\",\"data\":{\"id\":\"activePrice\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"version\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-81A366C58EEF4B46A75D89DB1F13074A\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"price.activate\",\"entityId\":\"P-e08227e552cd1e69\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:460cbeeb-64ab-4848-be03-3ff1dad0011c",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "a97239d695e65119a2d8ad85b267694ccb756356648f0537bf6ca6f7dadf6dfc",
+              "owner@example.invalid",
+              "{\"id\":\"admin:460cbeeb-64ab-4848-be03-3ff1dad0011c\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"a97239d695e65119a2d8ad85b267694ccb756356648f0537bf6ca6f7dadf6dfc\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Cấu_Hình\",\"data\":{\"id\":\"operating\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-F90820CF5EDA416A8C2316D477DE6751\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"config.save\",\"entityId\":\"operating\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"operating\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "admin:c5eeb1f5-587f-49fe-b632-1922e1fcfff1",
+              "2026-12-01T17:00:00.000Z",
+              "COMMITTED",
+              "c8078962737a1ed281f8184f4a188857f13e0860805b4d645002d61df5787c92",
+              "owner@example.invalid",
+              "{\"id\":\"admin:c5eeb1f5-587f-49fe-b632-1922e1fcfff1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"COMMITTED\",\"hash\":\"c8078962737a1ed281f8184f4a188857f13e0860805b4d645002d61df5787c92\",\"actor\":\"owner@example.invalid\",\"writes\":[{\"table\":\"Kho_Chiếc\",\"data\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"READY\",\"orderId\":\"\",\"holdUntil\":\"\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-6037F7A6CF9045A4935566EC6E9C524B\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"stock.save\",\"entityId\":\"TEST-UNIT-1\",\"actor\":\"owner@example.invalid\"}}],\"result\":{\"id\":\"TEST-UNIT-1\"},\"completedAt\":\"2026-12-01T17:00:00.000Z\"}"
+            ],
+            [
+              "1ed8c34e-aa30-45bc-b01f-b3c4817760c5",
+              "2026-12-01T17:00:00.000Z",
+              "PREPARED",
+              "d29057eac1f7c521f2ee6ee47127d797a1b5751dab0026375e88dad7f010ab0a",
+              "PUBLIC",
+              "{\"id\":\"1ed8c34e-aa30-45bc-b01f-b3c4817760c5\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"state\":\"PREPARED\",\"hash\":\"d29057eac1f7c521f2ee6ee47127d797a1b5751dab0026375e88dad7f010ab0a\",\"actor\":\"PUBLIC\",\"writes\":[{\"table\":\"Kho_Chiếc\",\"data\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoKind\":\"ILLUSTRATION\",\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"checked\":true,\"status\":\"RESERVED\",\"orderId\":\"DH-4A2550BD204941219AAE9405C97C17A1\",\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"cost\":17000000,\"location\":\"\",\"imei\":\"000000000000000\",\"warrantyPolicy\":\"Chính sách thử, không công bố\",\"checkedBy\":\"owner@example.invalid\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"createdAt\":\"2026-12-01T17:00:00.000Z\"}},{\"table\":\"Đơn_Hàng\",\"data\":{\"id\":\"DH-4A2550BD204941219AAE9405C97C17A1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"unitId\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"unitSnapshot\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoAssets\":[],\"photoKind\":\"ILLUSTRATION\",\"checked\":true,\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"status\":\"READY\",\"price\":21200000,\"priceVersion\":\"P-e08227e552cd1e69\",\"warrantyPolicy\":\"Chính sách thử, không công bố\"},\"tokenHash\":\"ed0e78e09be1a5bc847ce27a98c5751abe298da04ccf291b3bce82ebd3feb396\",\"status\":\"RESERVED\",\"paymentStatus\":\"UNPAID\",\"price\":21200000,\"fee\":0,\"total\":21200000,\"tradeCredit\":0,\"subsidy\":0,\"received\":0,\"refunded\":0,\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"priceVersion\":\"P-e08227e552cd1e69\",\"ruleVersion\":\"R-02baf0584130eea1\",\"revision\":1,\"acceptedRevision\":1,\"paymentLedgerVersion\":2,\"eligibleReceived\":0,\"needsResolution\":false,\"depositTarget\":2000000,\"depositRevision\":1,\"delivery\":\"STORE\",\"address\":\"\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"bankVersion\":\"TEST-ONLY-V1\",\"phone\":\"0900000000\",\"customerName\":\"KHÁCH KIỂM THỬ KHÔNG GỬI THẬT\"}},{\"table\":\"Nhật_Ký_Hệ_Thống\",\"data\":{\"id\":\"LOG-F4A4704142234108A02DFE364189897F\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"event\":\"ORDER_RESERVED\",\"entityId\":\"DH-4A2550BD204941219AAE9405C97C17A1\",\"actor\":\"PUBLIC\"}}],\"result\":{\"id\":\"DH-4A2550BD204941219AAE9405C97C17A1\",\"createdAt\":\"2026-12-01T17:00:00.000Z\",\"unitId\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"status\":\"RESERVED\",\"paymentStatus\":\"UNPAID\",\"price\":21200000,\"fee\":0,\"tradeCredit\":0,\"subsidy\":0,\"total\":21200000,\"received\":0,\"eligibleReceived\":0,\"needsResolution\":false,\"refunded\":0,\"netReceived\":0,\"unallocatedReceived\":null,\"unresolvedBalance\":null,\"returnRefundTarget\":null,\"returnRefunded\":null,\"returnRefundDue\":null,\"refundDue\":null,\"legacyReturnReview\":false,\"remaining\":21200000,\"depositRemaining\":2000000,\"canRequestPayment\":true,\"closureReviewRequired\":false,\"holdUntil\":\"2026-12-01T17:30:00.000Z\",\"revision\":1,\"acceptedRevision\":1,\"priceVersion\":\"P-e08227e552cd1e69\",\"delivery\":\"STORE\",\"unitSnapshot\":{\"id\":\"TEST-UNIT-1\",\"productId\":\"up_15pm_256\",\"productName\":\"iPhone 15 Pro Max 256GB (99%)\",\"color\":\"Titan tự nhiên\",\"storage\":\"256GB\",\"battery\":\"94%\",\"condition\":\"Dữ liệu kiểm thử, không phải tồn thật\",\"repairs\":\"\",\"accessories\":\"\",\"photos\":[],\"photoAssets\":[],\"photoKind\":\"ILLUSTRATION\",\"checked\":true,\"batteryVerified\":true,\"colorVerified\":true,\"conditionVerified\":true,\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"status\":\"READY\",\"price\":21200000,\"priceVersion\":\"P-e08227e552cd1e69\",\"warrantyPolicy\":\"Chính sách thử, không công bố\"},\"policyVersion\":\"LOCAL-TEST-ONLY\",\"tracking\":\"\",\"warrantyId\":\"\",\"offerNote\":\"\"}}"
+            ]
+          ],
+          "Cấu_Hình": [
+            [
+              "id",
+              "updatedAt",
+              "data"
+            ],
+            [
+              "operating",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"operating\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"leads\":true,\"orders\":true,\"payments\":true,\"policiesApproved\":true,\"liveAcceptance\":true,\"holdMinutes\":30,\"depositVnd\":2000000,\"storePickup\":true,\"deliveryFeeVnd\":45000,\"quoteHoldHours\":null,\"bankVerifiedHash\":\"4faef1675c085ec3de7e88060baf3d903258b3b0023d25acff8c9430b2a93e11\",\"policyVersion\":\"LOCAL-TEST-ONLY\",\"maxRows\":5000}}"
+            ],
+            [
+              "brand",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"brand\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"value\":{\"brand\":\"CHUNG TÍN APPLE\",\"hotline\":\"0000000000\",\"hotlineDisplay\":\"0000 000 000\",\"phoneInternational\":\"+84000000000\",\"zalo\":\"0000000000\",\"zaloUrl\":\"https://zalo.example.invalid/0000000000\",\"currency\":\"VND\",\"timeZone\":\"Asia/Ho_Chi_Minh\",\"bank\":{\"name\":\"TECHCOMBANK\",\"code\":\"TCB\",\"bin\":\"000000\",\"account\":\"00000000000\",\"holder\":\"CTA DEMO ONLY\",\"version\":\"TEST-ONLY-V1\"}}}"
+            ],
+            [
+              "activePrice",
+              "2026-12-01T17:00:00.000Z",
+              "{\"id\":\"activePrice\",\"updatedAt\":\"2026-12-01T17:00:00.000Z\",\"version\":\"P-e08227e552cd1e69\",\"hash\":\"e08227e552cd1e696d7b3106532e59dd9186ca4e94db472cb74012b206be4280\"}"
+            ]
+          ],
+          "Tổng_Quan": [
+            [
+              "id",
+              "updatedAt",
+              "value",
+              "data"
+            ]
+          ]
+        },
+        "properties": {
+          "CT_OWNER_EMAIL": "owner@example.invalid",
+          "CT_SHEET_ID": "LOCAL_SHEET"
+        },
+        "cache": {
+          "admin:860e50265c6761e4ea048588909fc63c6c39b59492b0b800161eed2b875ad884": {
+            "value": "owner@example.invalid",
+            "until": 1796146200000
+          },
+          "ct-rate:new-global": {
+            "value": "1",
+            "until": 1796145000000
+          },
+          "ct-rate:phone:86f3abfffd2f714a6d611429f82fac9264e8036b0fb490320bfe3e56c494a0e0": {
+            "value": "1",
+            "until": 1796148000000
+          }
+        }
+      }
+    }
+  }
+}

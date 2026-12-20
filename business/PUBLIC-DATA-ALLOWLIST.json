@@ -1,0 +1,121 @@
+{
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "status": "DESIGN_SPEC_NOT_DEPLOYED",
+  "default": "DENY",
+  "exportEnabled": false,
+  "allowWildcards": false,
+  "unknownFields": "DROP_AND_AUDIT",
+  "sourceDocument": "BUSINESS-MASTER-PROFILE.json",
+  "contexts": {
+    "PUBLIC_SITE": {
+      "requires": [
+        "OWNER_PUBLICATION_APPROVAL",
+        "LEGAL_CLEARANCE",
+        "TECHNICAL_INTEGRATION",
+        "LIVE_ACCEPTANCE"
+      ],
+      "fields": [
+        "brand.name",
+        "brand.logoConcept",
+        "brand.palette",
+        "brand.typography",
+        "brand.slogan",
+        "contact.hotline",
+        "contact.zalo",
+        "contact.zaloUrl",
+        "contact.tiktok"
+      ],
+      "fieldConditions": {
+        "brand.logoConcept": "final reference review",
+        "brand.palette": "E01-COLOR recorded; publication/implementation/live gates still required",
+        "brand.typography": "Inter selected; Playfair NOT selected",
+        "brand.slogan": "E01-SLOGAN recorded; selective placement after publication gate",
+        "contact.tiktok": "owner/account check"
+      }
+    },
+    "PUBLIC_POLICIES": {
+      "requires": [
+        "POLICY_APPROVED",
+        "CAPABILITY_CONFIRMED",
+        "LEGAL_IDENTITY_CONFIRMED",
+        "TECHNICAL_INTEGRATION"
+      ],
+      "fields": [],
+      "note": "Chưa có nội dung ACTIVE/địa chỉ pháp lý; không lấy địa chỉ nơi ở thay."
+    },
+    "VALID_ORDER_PAYMENT": {
+      "requires": [
+        "AUTHENTICATED_ORDER",
+        "VALID_BACKEND_OBLIGATION",
+        "PAYMENTS_ENABLED",
+        "BANK_APP_ACCEPTANCE",
+        "NOT_EXPIRED"
+      ],
+      "fields": [
+        "bank.name",
+        "bank.bin",
+        "bank.account",
+        "bank.beneficiary",
+        "bank.currency"
+      ],
+      "note": "Không field ngân hàng ở public homepage/footer; số tiền/tham chiếu lấy backend, không profile."
+    }
+  },
+  "neverPublicPrefixes": [
+    "owner.",
+    "finance.",
+    "supplier.",
+    "funding.",
+    "internal."
+  ],
+  "neverPublicFields": [
+    "owner.internalReferenceArea",
+    "owner.roomAddress",
+    "owner.coordinates",
+    "owner.classTimetable",
+    "finance.startupCapitalApproxVND",
+    "finance.reconciledCashVND",
+    "supplier.holdEstimateVND",
+    "bank.liveAcceptance",
+    "finance.ownerEstimatedCapitalRangeVND",
+    "finance.desiredReserveVND",
+    "finance.familyLoanReceivedVND",
+    "supplier.referenceCandidates",
+    "owner.motorcycleModel",
+    "brand.designReference",
+    "brand.designReferenceSha256"
+  ],
+  "neverPublicClasses": [
+    "IMEI_FULL",
+    "SERIAL_PRIVATE",
+    "COST",
+    "PROFIT",
+    "CUSTOMER_LIABILITIES",
+    "TOKENS",
+    "PASSWORDS",
+    "INTERNAL_DRIVE_URL",
+    "BACKUPS",
+    "SYSTEM_SECRETS",
+    "MOCKUP_REFERENCE_WITH_UNAPPROVED_CLAIMS",
+    "OWNER_VERBATIM_PRIVATE"
+  ],
+  "noWholeProfileExport": true,
+  "noProductionFileCreated": true,
+  "publicationGateRecordIds": [
+    "FA-01",
+    "FA-02",
+    "FA-03",
+    "FA-04",
+    "FA-05",
+    "FA-06",
+    "FA-07",
+    "FA-08",
+    "FA-09",
+    "FA-10",
+    "FA-11",
+    "FA-12",
+    "FA-13",
+    "FA-14"
+  ],
+  "publicationGateRecordMeaning": "Owner direction source IDs, NOT satisfied publication gates"
+}

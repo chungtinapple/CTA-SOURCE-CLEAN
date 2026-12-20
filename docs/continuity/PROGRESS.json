@@ -1,0 +1,188 @@
+{
+  "line": "AI-PRO-INDEPENDENT",
+  "scope": "R02B historical development copy",
+  "gate": "WAITING_OWNER",
+  "developmentAuthorized": false,
+  "tasks": [
+    {
+      "id": "AUTO-01",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-02"
+    },
+    {
+      "id": "AUTO-02",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-03"
+    },
+    {
+      "id": "AUTO-03",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-04"
+    },
+    {
+      "id": "AUTO-04",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-05"
+    },
+    {
+      "id": "AUTO-05",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-06"
+    },
+    {
+      "id": "AUTO-06",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "AUTO-07"
+    },
+    {
+      "id": "AUTO-07",
+      "phase": "INIT",
+      "status": "VERIFIED_SCOPED",
+      "next": "GATE-INIT"
+    },
+    {
+      "id": "GATE-INIT",
+      "phase": "INIT",
+      "status": "WAITING_OWNER",
+      "next": "S01"
+    },
+    {
+      "id": "S01",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S02"
+    },
+    {
+      "id": "S02",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S03"
+    },
+    {
+      "id": "S03",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S04"
+    },
+    {
+      "id": "S04",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S05-MOCK"
+    },
+    {
+      "id": "S05-MOCK",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S05"
+    },
+    {
+      "id": "S05",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S06"
+    },
+    {
+      "id": "S06",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "S07"
+    },
+    {
+      "id": "S07",
+      "phase": "RC3-E Đợt 2",
+      "status": "BLOCKED",
+      "next": "NV08"
+    },
+    {
+      "id": "NV08",
+      "phase": "RC3-E Đợt 2",
+      "status": "TODO",
+      "next": "AUDIT-3"
+    },
+    {
+      "id": "AUDIT-3",
+      "phase": "RC3-E Đợt 3",
+      "status": "TODO",
+      "next": "RC3E-FIX"
+    },
+    {
+      "id": "RC3E-FIX",
+      "phase": "RC3-E Đợt 3",
+      "status": "TODO",
+      "next": "RC3E-ACCEPT"
+    },
+    {
+      "id": "RC3E-ACCEPT",
+      "phase": "RC3-E Đợt 3",
+      "status": "TODO",
+      "next": "RC4-A"
+    },
+    {
+      "id": "RC4-A",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "RC4-B"
+    },
+    {
+      "id": "RC4-B",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "RC4-C"
+    },
+    {
+      "id": "RC4-C",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "RC4-D"
+    },
+    {
+      "id": "RC4-D",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "RC4-E"
+    },
+    {
+      "id": "RC4-E",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "RC4-F"
+    },
+    {
+      "id": "RC4-F",
+      "phase": "RC4",
+      "status": "TODO",
+      "next": "FINAL-BUILD"
+    },
+    {
+      "id": "FINAL-BUILD",
+      "phase": "FINAL",
+      "status": "TODO",
+      "next": "LIVE-ACCEPTANCE"
+    },
+    {
+      "id": "LIVE-ACCEPTANCE",
+      "phase": "FINAL",
+      "status": "TODO",
+      "next": "FINAL"
+    },
+    {
+      "id": "FINAL",
+      "phase": "FINAL",
+      "status": "TODO",
+      "next": "ACTIVATION"
+    },
+    {
+      "id": "ACTIVATION",
+      "phase": "FINAL",
+      "status": "TODO",
+      "next": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "INSTALLED_BINARY_PREFLIGHT_PASS_BROWSER_ACCEPTANCE_PENDING",
+  "faces": {
+    "inter.woff2": {
+      "familyNames": [
+        "Inter Variable"
+      ],
+      "italic": false,
+      "axes": {
+        "opsz": [
+          14.0,
+          32.0
+        ],
+        "wght": [
+          100.0,
+          900.0
+        ]
+      },
+      "glyphsChecked": 245,
+      "bytes": 352240,
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "licenseSha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    }
+  },
+  "files": {
+    "inter.woff2": {
+      "bytes": 352240,
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    "INTER-OFL.txt": {
+      "bytes": 4380,
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    }
+  },
+  "previousCssSha256": "509c7166a897a9e275fe654f401a38f59ce29a43ad34617158ee2647bd64dbaf",
+  "installedCssSha256": "f226124f528bf5e33064f569de4fd1e60f18c8ba37b77868610fc2edc3b51d37",
+  "commercialActivation": false
+}

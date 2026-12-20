@@ -1,0 +1,718 @@
+{
+  "schema": "APPROVED_SELECTIONS_ONLY_NOT_PRODUCTION_CONFIG",
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "status": "OWNER_DIRECTIONS_AND_PRINCIPLES_RECORDED_NOT_ACTIVE",
+  "activation": {
+    "leads": false,
+    "orders": false,
+    "payments": false,
+    "COD": false,
+    "policiesApproved": false,
+    "liveAcceptance": false,
+    "commercialActivation": false
+  },
+  "policyEffective": false,
+  "approvedForPublication": false,
+  "approvedForImplementation": false,
+  "selectedRecords": {
+    "E03-PRODUCT": {
+      "decisionId": "E03-PRODUCT",
+      "value": {
+        "condition": "USED",
+        "prioritySaleRangeVND": [
+          10000000,
+          30000000
+        ],
+        "catalogRestriction": false
+      },
+      "sourceRecordIds": [
+        "OA-A01"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Đúng chiếc/nguồn/chứng từ; không xóa sản phẩm ngoài phân khúc.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E03-SOURCES": {
+      "decisionId": "E03-SOURCES",
+      "value": {
+        "candidates": [
+          "Thiên Minh — chưa xác định chủ thể cụ thể",
+          "Người bán iPhone cũ trên Facebook — chưa xác minh quyền sở hữu"
+        ],
+        "approvedSuppliers": [],
+        "creditTerms": null
+      },
+      "sourceRecordIds": [
+        "OA-A02"
+      ],
+      "status": "PENDING_SUPPLIER",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Xác minh chủ thể/nguồn/chiếc/chứng từ/bao test/BH/hoàn/giữ; không liên hệ thay.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E04-POSITION": {
+      "decisionId": "E04-POSITION",
+      "value": {
+        "position": "COMPETITIVE_PRICE",
+        "lowestMarketClaim": false
+      },
+      "sourceRecordIds": [
+        "OA-A03"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "So sánh tương đương; không giảm dưới hòa vốn tự động.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E04-TARGET": {
+      "decisionId": "E04-TARGET",
+      "value": {
+        "amountVND": 500000,
+        "metricDefinition": "CONTRIBUTION_AFTER_DIRECT_COSTS_AND_WARRANTY_ALLOWANCE",
+        "metricStatus": "OWNER_CONFIRMED",
+        "actualProfitVND": null
+      },
+      "sourceRecordIds": [
+        "OA-A04",
+        "FA-06"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chi phí, dự phòng phù hợp và thuế thực tế còn cần căn cứ; mục tiêu không là tiền lãi thực nhận.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-06"
+    },
+    "E05-CAPITAL": {
+      "decisionId": "E05-CAPITAL",
+      "value": {
+        "historicalApproxVND": 15000000,
+        "ownerEstimateRangeVND": [
+          15000000,
+          20000000
+        ],
+        "reconciledCashVND": null
+      },
+      "sourceRecordIds": [
+        "OA-A05"
+      ],
+      "status": "PENDING_FINANCIAL_EVIDENCE",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Đối soát snapshot; không lấy20m/17.5m làm cash thật.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E05-RESERVE": {
+      "decisionId": "E05-RESERVE",
+      "value": {
+        "desiredVND": 2000000,
+        "safeRequiredVND": null,
+        "adequacyApproved": false,
+        "obligationBasedReviewBeforeEachTrade": true,
+        "preserveSignedFreeCash": true
+      },
+      "sourceRecordIds": [
+        "OA-A06",
+        "FA-11"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-11"
+    },
+    "E05-FAMILY": {
+      "decisionId": "E05-FAMILY",
+      "value": {
+        "preference": "ASK_FAMILY_IF_NEEDED",
+        "agreedVND": null,
+        "receivedVND": null,
+        "terms": null,
+        "recognizeOnlyConfirmedAndReceived": true,
+        "separateDebtRecords": true
+      },
+      "sourceRecordIds": [
+        "OA-A07",
+        "FA-11"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-11"
+    },
+    "E06-CUSTOMER-ADVANCE": {
+      "decisionId": "E06-CUSTOMER-ADVANCE",
+      "value": {
+        "customerRangeVND": [
+          200000,
+          300000
+        ],
+        "supplierHoldEstimateRangeVND": [
+          200000,
+          300000
+        ],
+        "legalNature": "ADVANCE_APPLIED_TO_PRICE",
+        "exactRule": "P02_CONDITIONAL_RULE",
+        "autoForfeit": false,
+        "twoLedgers": true,
+        "preferredVND": 200000,
+        "exceptionVND": 300000,
+        "exceptionRequiresEvidenceAndPriorNotice": true,
+        "holdExpiryRule": "MIN_SOURCE_HOLD_QUOTE_VALIDITY_CONFIRMED_APPOINTMENT",
+        "noCapitalGapFunding": true
+      },
+      "sourceRecordIds": [
+        "OA-A08",
+        "FA-07",
+        "FA-08"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Xác minh đúng chiếc/quyền giữ/hạn giá/lịch; chưa đặt thời hạn cố định hoặc ngưỡng giá máy.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-07"
+    },
+    "E08-CANCEL-RESALE": {
+      "decisionId": "E08-CANCEL-RESALE",
+      "value": {
+        "direction": "CONTROLLED_RESALE_AFTER_CANCELLATION",
+        "refundWaitsForResale": false,
+        "refundBeforeHandoverIncludesProcured": true,
+        "autoForfeit": false,
+        "termsAndLegalReviewRequired": true
+      },
+      "sourceRecordIds": [
+        "OA-A09",
+        "FA-08"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Hoàn thiện điều khoản, kiểm pháp lý và năng lực hoàn trước áp dụng; không đánh dấu toàn bộ PA-A cũ đã duyệt.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-08"
+    },
+    "E07-TERM": {
+      "decisionId": "E07-TERM",
+      "value": {
+        "termMonths": 6,
+        "termDays": null,
+        "capabilityState": "OWNER_SELECTED_TERM_6_MONTHS — PENDING_CAPABILITY",
+        "scopeApproved": false,
+        "exclusionsApproved": false,
+        "perComponentPrincipleAccepted": true
+      },
+      "sourceRecordIds": [
+        "OA-A10",
+        "FA-09"
+      ],
+      "status": "OWNER_APPROVED_PARTIAL_SCOPE_PENDING_CAPABILITY",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-09"
+    },
+    "E07-CAPABILITY": {
+      "decisionId": "E07-CAPABILITY",
+      "value": {
+        "repairPartner": null,
+        "supplierWarranty": null
+      },
+      "sourceRecordIds": [
+        "OA-A11"
+      ],
+      "status": "PENDING_SUPPLIER",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Tìm và kiểm năng lực/giá/thời gian/đổi hoàn; owner không gửi giấy tờ cho AI.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E08-EARLY-FAULT": {
+      "decisionId": "E08-EARLY-FAULT",
+      "value": {
+        "earlyFaultDays": 7,
+        "startRule": null,
+        "capabilityPending": true
+      },
+      "sourceRecordIds": [
+        "OA-A12",
+        "FA-09"
+      ],
+      "status": "OWNER_APPROVED_PARTIAL_SCOPE_PENDING_CAPABILITY",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-09"
+    },
+    "E08-VOLUNTARY": {
+      "decisionId": "E08-VOLUNTARY",
+      "value": {
+        "direction": "CASE_BY_CASE_VOLUNTARY_EXCHANGE",
+        "equalExchange": false,
+        "unconditionalRefund": false,
+        "deductionRule": null,
+        "inspectValueAgreeDifference": true
+      },
+      "sourceRecordIds": [
+        "OA-A13",
+        "FA-12"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-12"
+    },
+    "E08-TRADEIN": {
+      "decisionId": "E08-TRADEIN",
+      "value": {
+        "inLaunchScope": true,
+        "activation": false,
+        "partner": null,
+        "operatingModel": null,
+        "priorityModel": "CONFIRMED_OUTLET_OR_PARTNER",
+        "selfPurchaseSubjectToCapitalAndStockRisk": true
+      },
+      "sourceRecordIds": [
+        "OA-A14",
+        "FA-12"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-12"
+    },
+    "E09-VEHICLE": {
+      "decisionId": "E09-VEHICLE",
+      "value": {
+        "model": "Honda Future",
+        "year": null,
+        "actualConsumption": null
+      },
+      "sourceRecordIds": [
+        "OA-A15"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Chỉ ghi model; chi phí/đời xe thực tế chưa biết.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E09-AREA": {
+      "decisionId": "E09-AREA",
+      "value": {
+        "internalArea": "KHU VUC THU NGHIEM",
+        "room": null,
+        "coordinates": null,
+        "serviceIntent": [
+          "TP.HCM",
+          "khu vực Bình Dương trước đây"
+        ],
+        "instantCitywide": false
+      },
+      "sourceRecordIds": [
+        "OA-A16"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Định tuyến từng đơn; không công bố nơi ở thành cửa hàng/trụ sở.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E10-FREE": {
+      "decisionId": "E10-FREE",
+      "value": {
+        "distanceKmStrictLessThan": 10,
+        "customerFeeVND": 0,
+        "publicOrigin": null,
+        "active": false
+      },
+      "sourceRecordIds": [
+        "OA-A17",
+        "FA-10"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-10"
+    },
+    "E10-REFERENCE": {
+      "decisionId": "E10-REFERENCE",
+      "value": {
+        "fromKmInclusive": 10,
+        "reference": "GrabExpress manual quote at confirmation",
+        "exactly10KmRule": "REFERENCE_QUOTE",
+        "feeAtExactly10Km": null,
+        "quoteActualVND": null,
+        "publicOrigin": null,
+        "routeMethod": "ACTUAL_ROAD_ROUTE",
+        "shopSelfDeliveryIsGrab": false,
+        "postConsentSurcharge": false
+      },
+      "sourceRecordIds": [
+        "OA-A18",
+        "FA-10"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-10"
+    },
+    "E09-PAY-AFTER-CHECK": {
+      "decisionId": "E09-PAY-AFTER-CHECK",
+      "value": {
+        "methods": [
+          "CASH",
+          "BANK_TRANSFER"
+        ],
+        "sequence": "INSPECT_ACCEPT_PAY_RECONCILE_HANDOVER",
+        "bankUnchanged": true
+      },
+      "sourceRecordIds": [
+        "OA-A19"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "E-C24 cần tách chuẩn bị/vận chuyển/kiểm khỏi fulfill; không PAID giả.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E11-CARRIERS": {
+      "decisionId": "E11-CARRIERS",
+      "value": {
+        "preferred": [
+          "VNPost",
+          "Viettel Post"
+        ],
+        "approvedServices": []
+      },
+      "sourceRecordIds": [
+        "OA-A20"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Xác minh đúng gói/tuyến/iPhone/pin/giá trị/chứng từ.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E11-COD-FEE": {
+      "decisionId": "E11-COD-FEE",
+      "value": {
+        "codFeePayer": "CUSTOMER_PRE_DISCLOSED",
+        "codEnabled": false,
+        "codLimitVND": null,
+        "fullCODApproved": false,
+        "conditions": [
+          "capital",
+          "carrier",
+          "compensation",
+          "returns"
+        ]
+      },
+      "sourceRecordIds": [
+        "OA-A21",
+        "FA-13"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-13"
+    },
+    "E03-BARE": {
+      "decisionId": "E03-BARE",
+      "value": {
+        "defaultIncluded": [
+          "PHONE_ONLY"
+        ],
+        "accessoriesDefault": [],
+        "perUnitExceptions": true,
+        "deleteAccessoryCatalog": false
+      },
+      "sourceRecordIds": [
+        "OA-A22"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Công bố đúng bộ nhận; ảnh không gây hiểu nhầm.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E12-FLEX": {
+      "decisionId": "E12-FLEX",
+      "value": {
+        "mode": "D_FLEXIBLE_APPOINTMENT",
+        "presence": null,
+        "personalSchedulePublic": false
+      },
+      "sourceRecordIds": [
+        "OA-A23"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Chỉ hiển thị trạng thái được xác nhận còn hạn; không trực tiếp24/7.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E12-FOLLOWUP": {
+      "decisionId": "E12-FOLLOWUP",
+      "value": {
+        "minDays": 7,
+        "maxDays": 10,
+        "autoBulkSend": false,
+        "marketingConsentSeparate": true
+      },
+      "sourceRecordIds": [
+        "OA-A24"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Nhắc việc trong CRM; gửi phù hợp ngữ cảnh/quyền, không ép đánh giá.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E13-CHANNELS": {
+      "decisionId": "E13-CHANNELS",
+      "value": {
+        "direction": "MULTICHANNEL_WHERE_PERMITTED",
+        "tiktok": "@cta-demo",
+        "facebook": null,
+        "createAccounts": false
+      },
+      "sourceRecordIds": [
+        "OA-A25"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Kiểm quy định từng kênh; một chiếc/một nguồn giá/trạng thái.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E13-BUDGET": {
+      "decisionId": "E13-BUDGET",
+      "value": {
+        "approvedBudgetVND": null,
+        "researchScenariosVND": [
+          0,
+          300000,
+          500000,
+          1000000
+        ]
+      },
+      "sourceRecordIds": [
+        "OA-A26",
+        "FA-13"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-13"
+    },
+    "E13-CONTENT": {
+      "decisionId": "E13-CONTENT",
+      "value": {
+        "content": [
+          "FACE",
+          "PRODUCT",
+          "CONSULTATION",
+          "LIVESTREAM"
+        ],
+        "identity": "FRIENDLY_TRUTHFUL",
+        "publishNow": false,
+        "organicPriority": true
+      },
+      "sourceRecordIds": [
+        "OA-A27",
+        "FA-13"
+      ],
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false,
+      "latestDecisionRef": "FA-13"
+    },
+    "E14-LEGAL": {
+      "decisionId": "E14-LEGAL",
+      "value": {
+        "registrationDate": null,
+        "sendPersonalDocumentsToAI": false,
+        "exemptionClaim": false
+      },
+      "sourceRecordIds": [
+        "OA-A28"
+      ],
+      "status": "PENDING_LEGAL_VERIFICATION",
+      "informationClass": "OWNER_PROVIDED_FACT",
+      "conditions": "Chủ shop tự làm qua cơ quan/kênh chính thức; AI chỉ checklist.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E15-ECOMMERCE": {
+      "decisionId": "E15-ECOMMERCE",
+      "value": {
+        "scope": "FULL_ECOMMERCE_AND_ONE_MAN_BUSINESS",
+        "growthHorizonMonths": [
+          3,
+          6
+        ],
+        "automaticActivation": false,
+        "salesPromise": null
+      },
+      "sourceRecordIds": [
+        "OA-A29"
+      ],
+      "status": "APPROVED_WITH_CONDITIONS",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Bảo toàn mua/thu cũ/trả/tra cứu; đủ gate từng tính năng; không hạ cấp về danh thiếp.",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E01-COLOR": {
+      "decisionId": "E01-COLOR",
+      "sourceRecordIds": [
+        "FA-01"
+      ],
+      "value": {
+        "palette": {
+          "ink": "#18191B",
+          "burgundy": "#74283D",
+          "champagne": "#C7B38B",
+          "ivory": "#F7F4EE"
+        },
+        "champagneRole": "SECONDARY_ACCENT",
+        "globalLogoRecolorAllowed": false
+      },
+      "status": "OWNER_APPROVED_DESIGN_DIRECTION",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Nghiệm thu ứng dụng/tương phản; quyền công bố riêng.",
+      "latestDecisionRef": "FA-01",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E01-TYPE": {
+      "decisionId": "E01-TYPE",
+      "sourceRecordIds": [
+        "FA-02"
+      ],
+      "value": {
+        "primary": "Inter",
+        "uses": [
+          "content",
+          "prices",
+          "forms",
+          "UI"
+        ],
+        "preserveLogoOutlines": true,
+        "headlineCandidate": "Playfair Display",
+        "headlineCandidateStatus": "RESEARCH_AND_PROPOSAL_ALLOWED_NOT_FINAL_APPROVED"
+      },
+      "status": "OWNER_APPROVED_DESIGN_DIRECTION",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Kiểm dấu tiếng Việt và trình chủ shop duyệt font tiêu đề trước khi chốt.",
+      "latestDecisionRef": "FA-02",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E01-SLOGAN": {
+      "decisionId": "E01-SLOGAN",
+      "sourceRecordIds": [
+        "FA-03"
+      ],
+      "value": {
+        "text": "Rõ từng chiếc. Tín từng lời.",
+        "usage": "SELECTIVE_NOT_EVERYWHERE"
+      },
+      "status": "OWNER_APPROVED_DESIGN_DIRECTION",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Không thêm vào mọi favicon/khung nhỏ; công bố thương mại là bước riêng.",
+      "latestDecisionRef": "FA-03",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E01-STYLE": {
+      "decisionId": "E01-STYLE",
+      "sourceRecordIds": [
+        "FA-04"
+      ],
+      "value": {
+        "name": "CT PREMIUM COMMERCE",
+        "style": "LUXURY MINIMAL × MODERN COMMERCE",
+        "reference": "design/CT-PREMIUM-COMMERCE-APPROVED-REFERENCE.webp",
+        "referenceSha256": "002f5e2a32e2d0d094dc2cf46721930f3f1f0fe53bc240fda3e547e549a753fa"
+      },
+      "status": "OWNER_APPROVED_DESIGN_DIRECTION",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Chưa triển khai website; giữ logo01 từ Brand Kit.",
+      "latestDecisionRef": "FA-04",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "E02": {
+      "decisionId": "E02",
+      "sourceRecordIds": [
+        "FA-05"
+      ],
+      "value": {
+        "strategy": "STR-A",
+        "model": "ONLINE_CONFIRMED_DEMAND",
+        "proactiveInventory": "LIMITED_NO_EXPANSION_WITHOUT_SEPARATE_DECISION",
+        "tradeInConditional": true,
+        "familyFundingConditional": true,
+        "customerOrderProvesCapital": false
+      },
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "conditions": "Từng đơn đủ vốn có dấu, nguồn và quyền lợi; vay phải được đồng ý/thực nhận/có khả năng trả.",
+      "latestDecisionRef": "FA-05",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    },
+    "DESIGN-LOCK": {
+      "decisionId": "DESIGN-LOCK",
+      "sourceRecordIds": [
+        "FA-14"
+      ],
+      "value": {
+        "name": "CT PREMIUM COMMERCE",
+        "referenceSha256": "002f5e2a32e2d0d094dc2cf46721930f3f1f0fe53bc240fda3e547e549a753fa",
+        "scope": "STYLE_AND_LAYOUT_ONLY",
+        "logoSource": "CT-BRAND-KIT.zip/01 CT Monogram",
+        "commercialDataFromImageAllowed": false,
+        "websiteImplemented": false
+      },
+      "status": "OWNER_APPROVED_DESIGN_REFERENCE",
+      "informationClass": "OWNER_SELECTED_DIRECTION",
+      "conditions": "Logo gốc thắng logo minh họa; mã màu chữ chủ shop thắng mã màu in trong ảnh; tiêu đề Playfair chưa chốt.",
+      "latestDecisionRef": "FA-14",
+      "publicationStatus": "NOT_AUTHORIZED",
+      "effective": false
+    }
+  },
+  "effectivePolicyValues": {},
+  "note": "Nhóm1 và P01–P08 đã có xác nhận thực tế ở đúng phạm vi. APPROVED trong tên chỉ phần định hướng/nguyên tắc; effectivePolicyValues vẫn rỗng, không dùng làm cấu hình production.",
+  "ownerFactsReference": "BUSINESS-MASTER-PROFILE.json",
+  "sourceVersion": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "sourceRecordSet": "CURRENT-SELECTIONS.json",
+  "finalDecisions": "OWNER-FINAL-DECISIONS.json"
+}

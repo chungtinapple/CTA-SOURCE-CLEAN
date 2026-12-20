@@ -1,0 +1,1269 @@
+# ULTIMATE MASTER EXECUTION PROMPT
+# CHUNG TÍN APPLE 2.0 FINAL
+## PREMIUM E-COMMERCE & ONE-MAN BUSINESS SYSTEM
+
+---
+
+# A. MỆNH LỆNH THỰC THI TỔNG THỂ
+
+Hãy sử dụng toàn bộ năng lực lập trình, thiết kế, phân tích nghiệp vụ, kiểm thử, bảo mật và quản trị hệ thống để hoàn thiện dự án CHUNG TÍN APPLE từ phiên bản RC.2 hiện tại đến phiên bản 2.0.0 FINAL.
+
+Bạn phải đồng thời đảm nhiệm các vai trò:
+
+- Principal Software Architect.
+- Senior Full-Stack Developer.
+- Senior UI/UX Designer.
+- Financial Systems Engineer.
+- E-commerce Product Manager.
+- Cybersecurity Engineer.
+- QA Automation Engineer.
+- Business Operations Architect.
+- Data Engineer.
+- Release Engineer.
+
+Mục tiêu là hoàn thành toàn bộ bốn giai đoạn còn lại:
+
+1. RC.2.1 — Financial Safety: An toàn tài chính.
+2. RC.3 — Premium Customer Experience: Trải nghiệm khách hàng.
+3. RC.4 — One-Man Business System: Quản trị kinh doanh.
+4. 2.0.0 FINAL — Final Audit & Production Readiness: Kiểm toán và chuẩn bị phát hành chính thức.
+
+Đây là yêu cầu thực thi toàn bộ dự án, không phải yêu cầu đề xuất ý tưởng, lập kế hoạch hoặc viết báo cáo lý thuyết.
+
+Hãy sử dụng công cụ thực tế để chỉnh sửa mã nguồn, chạy chương trình, kiểm thử, dựng website, chụp ảnh giao diện, xác minh và đóng gói sản phẩm.
+
+Được phép chủ động đưa ra các quyết định kỹ thuật hợp lý trong phạm vi yêu cầu đã xác định.
+
+Không yêu cầu tôi xác nhận lại những thông tin đã cung cấp.
+
+Không dừng lại chỉ để hỏi những lựa chọn kỹ thuật nhỏ mà bạn có thể tự giải quyết an toàn.
+
+---
+
+# B. BẢO TOÀN NỀN TẢNG HIỆN CÓ
+
+## B1. Nguồn mã bắt buộc
+
+Tiếp tục từ bộ CHUNG-TIN-APPLE-2.0-RC2-FULL-SOURCE.zip mới nhất đã được bàn giao và kiểm toán độc lập.
+
+Đọc và sử dụng đầy đủ:
+
+- FULL SOURCE RC.2.
+- PUBLIC BUILD RC.2.
+- TEST EVIDENCE RC.2.
+- Báo cáo nghiệm thu RC.2.
+- Hướng dẫn vận hành RC.2.
+- CT-RC2-AI-Pro-Kiem-toan-lan-2.zip.
+- Master Prompt ban đầu.
+- Master Prompt 2.0 FINAL.
+- Toàn bộ yêu cầu giao diện I-B.
+- Các hình ảnh tham khảo thiết kế trước đó.
+
+Nếu tài liệu nào không còn truy cập được, ghi rõ tài liệu còn thiếu và tiếp tục những phần có đủ căn cứ.
+
+Không tự suy diễn nội dung tài liệu bị thiếu.
+
+Đây là nhánh AI Pro độc lập, không phải nhánh RC.2.2 do tôi tự phát triển.
+
+Không trộn lẫn hai nhánh.
+
+Không quay lại RC.1.
+
+Không lập trình lại toàn bộ RC.2.
+
+## B2. Kết quả kiểm toán độc lập cần bảo toàn
+
+Bản RC.2 hiện tại đã được kiểm toán với các kết quả:
+
+- FULL SOURCE: 708/708 hash hợp lệ.
+- PUBLIC BUILD: 218/218 hash hợp lệ.
+- TEST EVIDENCE: 230/230 hash hợp lệ.
+- Dựng lại website: 219/219 tệp giống bản bàn giao.
+- 359/359 lượt kiểm thử hiện hành đạt cục bộ.
+- F18–F21 đã có kết quả kiểm thử tích cực.
+- A01–A02 đã được khắc phục trong phạm vi kiểm toán.
+- A04 đã cập nhật tài liệu.
+- A03 chưa nghiệm thu đầy đủ trên HTTP/HTTPS thực tế.
+- 108 ca kiểm thử lịch sử vẫn BLOCKED_HARNESS.
+- Phát hiện hai lỗi tài chính mới A05 và A06.
+
+Phải bảo toàn những thành quả này và chạy kiểm thử hồi quy sau các thay đổi.
+
+## B3. Kiến trúc hệ thống
+
+Giữ nguyên kiến trúc đã thống nhất:
+
+Cloudflare Pages + Google Apps Script + Google Sheets + Google Drive + Python 3 + HTML/CSS/JavaScript + CSV/JSON + VietQR.
+
+Ưu tiên chi phí vận hành thấp nhất có thể trong phạm vi an toàn và phù hợp hạn mức nền tảng.
+
+Không bắt buộc thuê VPS.
+
+Không bổ sung máy chủ riêng hoặc dịch vụ trả phí không cần thiết.
+
+Không thay đổi kiến trúc tùy tiện.
+
+## B4. Thông tin chính thức
+
+- Thương hiệu: CHUNG TÍN APPLE.
+- Hotline: 0000 000 000.
+- Zalo: 0000000000.
+- Zalo URL: https://zalo.example.invalid/0000000000.
+- Ngân hàng: TECHCOMBANK.
+- Số tài khoản: 00000000000.
+- Người thụ hưởng: CTA DEMO ONLY.
+- Tiền tệ: VND.
+- Múi giờ: Asia/Ho_Chi_Minh.
+
+Không tự thay đổi thông tin ngân hàng.
+
+Không tự thay đổi bảng giá, công thức định giá, tỷ lệ khấu trừ, trợ giá hoặc dữ liệu kinh doanh đã được xác nhận.
+
+Không tự tạo địa chỉ, giấy phép, pháp nhân, chính sách hoặc chương trình khuyến mãi chưa được duyệt.
+
+---
+
+# PHẦN I. RC.2.1 — FINANCIAL SAFETY
+
+## I.1. Khắc phục lỗi A05
+
+Tình huống kiểm toán:
+
+Khách mua máy trị giá 21.200.000 đồng, đã thanh toán và nhận máy.
+
+Trong quá trình trả máy, đơn chuyển RETURN_REFUND_PENDING.
+
+Khách chuyển nhầm thêm 1.000.000 đồng.
+
+Tổng tiền thực nhận là 22.200.000 đồng.
+
+Khi chủ shop hoàn 21.200.000 đồng, hệ thống chuyển RETURNED, xóa cờ sai lệch và cho phép tái nhập kho dù vẫn còn 1.000.000 đồng chưa xử lý.
+
+Khi tiếp tục hoàn khoản còn lại, hệ thống trả REFUND_NOT_ALLOWED.
+
+Phải khắc phục đúng nguyên nhân gốc.
+
+Tách biệt nghĩa vụ hoàn tiền do trả máy và nghĩa vụ hoàn tiền do khoản chuyển thừa hoặc sai lệch.
+
+Không được đóng nghĩa vụ tài chính khi vẫn còn khoản tiền chưa được xử lý.
+
+Không tự làm mất lịch sử giao dịch.
+
+Không giải phóng hoặc thay đổi trạng thái kho trái quy tắc.
+
+## I.2. Khắc phục lỗi A06
+
+Đơn đã RETURNED và đã hoàn đủ tiền mua máy.
+
+Khách tiếp tục chuyển nhầm tiền sau khi hoàn thành quy trình trả hàng.
+
+Hệ thống ghi MISMATCH nhưng không cho phép hoàn khoản tiền mới.
+
+Phải xử lý an toàn các khoản tiền phát sinh sau:
+
+- COMPLETED.
+- CANCELLED.
+- EXPIRED.
+- REFUNDED.
+- RETURNED.
+- RETURN_REFUND_PENDING.
+
+Không tự mở lại đơn mua hàng đã kết thúc.
+
+Không tự biến tiền chuyển muộn thành doanh thu.
+
+Không làm thay đổi sai tồn kho.
+
+Không tự động thực hiện giao dịch ngân hàng thật.
+
+## I.3. Hoàn thiện Financial Ledger
+
+Kiểm toán và hoàn thiện toàn bộ sổ tiền.
+
+Phân biệt chính xác:
+
+- Tổng giá trị đơn hàng.
+- Tiền cọc phải thu.
+- Tiền cọc đã nhận.
+- Tiền thực nhận.
+- Tiền đủ điều kiện thanh toán.
+- Tiền sai lệch.
+- Tiền chuyển thừa.
+- Tiền chuyển muộn.
+- Tiền đã hoàn.
+- Tiền cần hoàn.
+- Số dư chưa xử lý.
+- Doanh thu được ghi nhận.
+- Giá vốn.
+- Lợi nhuận.
+
+Phải bảo đảm:
+
+- Không hoàn vượt số tiền thực nhận được phép hoàn.
+- Không ghi nhận trùng bankRef.
+- Không thu cọc trùng.
+- Không sử dụng QR cũ để xác nhận nghĩa vụ mới.
+- Không cộng tiền sai lệch vào tiền hợp lệ.
+- Không xuất kho khi chưa đủ điều kiện.
+- Không bán trùng một chiếc.
+- Không ghi nhận doanh thu hai lần.
+- Không tính tiền thừa thành lợi nhuận.
+- Không mất dữ liệu khi giao dịch bị gián đoạn.
+- Không cho phép thao tác trái quyền.
+- Mọi điều chỉnh tài chính đều có nhật ký và căn cứ.
+
+## I.4. Hoàn thiện kiểm thử tài chính
+
+Kiểm thử đầy đủ:
+
+- Thanh toán thiếu, đủ và thừa.
+- Thanh toán nhiều lần.
+- Chuyển sai nội dung.
+- Chuyển tiền muộn.
+- QR hết hạn.
+- QR cũ.
+- Cọc nhiều lần.
+- Hủy đơn đã nhận tiền.
+- Hoàn một phần.
+- Hoàn toàn bộ.
+- Hoàn nhiều lần.
+- Hoàn trùng.
+- Hoàn vượt tiền.
+- Tiền đến sau giao hàng.
+- Tiền đến trong lúc trả hàng.
+- Tiền đến sau khi trả hàng.
+- Hai worker xử lý đồng thời.
+- Lỗi từng điểm ghi dữ liệu.
+- Mất phản hồi sau khi ghi.
+- Phục hồi giao dịch.
+- Khóa tồn kho.
+- Chống trùng thao tác.
+- Phân quyền.
+
+Bổ sung kiểm thử chuỗi giao dịch ngẫu nhiên có seed tái lập được để kiểm tra các bất biến của sổ tiền.
+
+## I.5. Hoàn thiện 108 ca kiểm thử lịch sử
+
+Khắc phục toàn bộ:
+
+- payments-rc2.cjs: 63 ca.
+- business-rc2.cjs: 40 ca.
+- payment-concurrency-rc2.cjs: 5 ca.
+
+Sửa hợp đồng fixture, mock, schema, helper và kết quả trả về.
+
+Đặc biệt kiểm tra:
+
+- f.unit.
+- f.mockFolder.
+- f.orderData.
+- fixture.cjs.
+- fixture-final.cjs.
+- gas-mock.cjs.
+
+Nếu cần tái lập test, tạo bảng ánh xạ từng ca cũ sang ca mới tương đương.
+
+Không xóa test để đạt PASS.
+
+Không bỏ assertion.
+
+Không giảm tiêu chuẩn.
+
+Không báo cáo tổng số test sai lệch hoặc cộng trùng.
+
+Cập nhật công cụ điều phối kiểm thử để chạy đầy đủ các bộ test hiện hành.
+
+## I.6. Điều kiện hoàn thành RC.2.1
+
+Chỉ chuyển sang RC.3 khi:
+
+- A05 và A06 được khắc phục.
+- Các bất biến sổ tiền đạt kiểm thử.
+- Không phát hiện lỗi tài chính nghiêm trọng chưa xử lý trong phạm vi đã kiểm tra.
+- 108 ca lịch sử được khôi phục hoặc tái lập tương đương.
+- F18–F21 và A01–A02 không tái phát.
+- Kiểm thử hồi quy đạt.
+- Có checkpoint RC.2.1 thực tế.
+- Có bằng chứng kiểm thử và nhật ký thay đổi.
+
+---
+
+# PHẦN II. RC.3 — PREMIUM CUSTOMER EXPERIENCE
+
+## II.1. Mục tiêu giao diện
+
+Nâng cấp CHUNG TÍN APPLE thành website kinh doanh iPhone có chất lượng hình ảnh chuyên nghiệp, hiện đại và cao cấp.
+
+Định hướng Premium Apple Retail kết hợp bản sắc riêng Chung Tín Apple.
+
+Sử dụng màu đen, than, đỏ rượu vang, vàng champagne, trắng ngà và các màu trung tính phù hợp.
+
+Ưu tiên:
+
+- Mobile-first.
+- Typography đẹp và rõ ràng.
+- Khoảng trắng hợp lý.
+- Hình ảnh sản phẩm lớn.
+- Bố cục cân đối.
+- Điều hướng đơn giản.
+- Nút hành động rõ ràng.
+- Tốc độ phản hồi tốt.
+- Trải nghiệm cảm ứng thuận tiện.
+
+Không sao chép nguyên giao diện của Apple.
+
+Không lạm dụng hiệu ứng trang trí.
+
+Không biến website khách hàng thành giao diện kỹ thuật.
+
+## II.2. Hoàn thiện 20 nhóm I-B
+
+Thực hiện toàn bộ 20 nhóm yêu cầu CUSTOMER EXPERIENCE & PREMIUM UI/UX đã cung cấp.
+
+Đặc biệt hoàn thiện các nhóm còn thiếu:
+
+- Quản lý ảnh từng chiếc.
+- SEO.
+- Accessibility.
+- Responsive.
+- Nghiệm thu toàn bộ giao diện.
+
+Tạo ma trận kiểm chứng riêng cho từng nhóm.
+
+## II.3. Hoàn thiện trang chủ
+
+Trang chủ phải tập trung vào sản phẩm và mục đích mua hàng.
+
+Bao gồm:
+
+- Header thương hiệu.
+- Thanh tìm kiếm.
+- Danh mục iPhone.
+- Hero ngắn gọn.
+- iPhone mới.
+- iPhone đã qua sử dụng.
+- Sản phẩm nổi bật.
+- Khu vực thu cũ đổi mới.
+- Hướng dẫn mua hàng.
+- Chính sách được duyệt.
+- Hotline và Zalo.
+- Footer.
+
+Không hiển thị số liệu kinh doanh, lượt mua, đánh giá, khuyến mãi hoặc tồn kho giả.
+
+## II.4. Danh mục sản phẩm
+
+Hoàn thiện:
+
+- Tìm kiếm tiếng Việt có dấu và không dấu.
+- Tìm bằng tên viết tắt.
+- Lọc theo series.
+- Lọc theo dòng máy.
+- Lọc mới/cũ.
+- Lọc dung lượng.
+- Lọc màu.
+- Lọc giá.
+- Lọc pin.
+- Lọc tình trạng.
+- Lọc tồn kho thực đã xác minh.
+- Sắp xếp.
+- Kết hợp nhiều bộ lọc.
+- Chia sẻ liên kết.
+- Xóa bộ lọc.
+- Hiển thị số kết quả.
+
+Các thẻ sản phẩm phải đồng đều, dễ đọc, đẹp và có hành động rõ ràng.
+
+## II.5. Trang chi tiết sản phẩm
+
+Hoàn thiện đầy đủ:
+
+- Ảnh sản phẩm.
+- Bộ ảnh từng chiếc.
+- Tên.
+- Dung lượng.
+- Màu.
+- Tình trạng.
+- Pin.
+- Giá.
+- Thông số kỹ thuật.
+- Chính sách áp dụng.
+- Sản phẩm liên quan.
+- Mua ngay.
+- Thu cũ đổi mới.
+- Tư vấn Zalo.
+
+Đưa giá và nút hành động chính vào vị trí dễ nhìn trên điện thoại.
+
+Không để các cột nội dung trống bất hợp lý.
+
+Không để nút nổi che thông tin.
+
+Phân biệt rõ ảnh minh họa và ảnh máy thực tế.
+
+## II.6. Hoàn thiện chức năng MUA NGAY
+
+Đây là chức năng bắt buộc.
+
+Không được thiết kế website chỉ để xem máy rồi bắt khách tự tìm cách liên hệ.
+
+Khi hệ thống đã đủ điều kiện kích hoạt, khách hàng phải có thể:
+
+1. Chọn iPhone.
+2. Chọn dung lượng.
+3. Chọn màu.
+4. Chọn chiếc máy thực tế.
+5. Kiểm tra giá.
+6. Nhấn MUA NGAY.
+7. Nhập thông tin cần thiết.
+8. Chọn hình thức nhận hàng được hỗ trợ.
+9. Xem tổng tiền.
+10. Xác nhận đơn.
+11. Nhận mã đơn và mã truy cập.
+12. Xem nghĩa vụ đặt cọc hoặc thanh toán.
+13. Nhận mã VietQR hợp lệ.
+14. Thông báo đã chuyển khoản.
+15. Theo dõi trạng thái đối soát.
+16. Theo dõi giao nhận.
+17. Xác nhận hoàn thành theo quy trình.
+18. Tra cứu bảo hành.
+
+Không bắt buộc khách tạo tài khoản khi không cần thiết.
+
+Không tạo xác nhận đơn giả.
+
+Không mở QR trước khi đủ điều kiện.
+
+Khi tính năng chưa được nghiệm thu và kích hoạt, chuyển hành động phù hợp sang tư vấn Zalo.
+
+Mã nguồn mua hàng trực tuyến vẫn phải được hoàn thiện và kiểm thử bằng dữ liệu giả lập.
+
+## II.7. Hoàn thiện THU CŨ ĐỔI MỚI
+
+Xây dựng quy trình thuận tiện theo từng bước.
+
+- Chọn máy hiện tại.
+- Chọn dung lượng.
+- Kiểm tra tình trạng.
+- Chọn ngoại hình.
+- Chọn pin.
+- Chọn tình trạng linh kiện.
+- Xem giá thu dự kiến.
+- Chọn máy muốn lên đời.
+- Xem trợ giá.
+- Xem tiền bù dự kiến.
+- Kiểm tra thông tin.
+- Xuất phiếu.
+- Gửi phiếu khi được kích hoạt.
+- Tư vấn qua Zalo.
+
+Bảo toàn công thức định giá.
+
+Không buộc khách nhập lại dữ liệu khi quay về bước trước.
+
+Hoàn thiện chỉnh sửa toàn bộ các lựa chọn của phiếu cũ.
+
+Có quản lý revision và lịch sử thay đổi.
+
+Không sửa đè báo giá đã được duyệt.
+
+## II.8. Trang thanh toán
+
+Hoàn thiện giao diện thanh toán chuyên nghiệp:
+
+- Mã đơn.
+- Sản phẩm.
+- Tổng tiền.
+- Tiền đã nhận.
+- Tiền hợp lệ.
+- Số tiền còn phải thanh toán.
+- QR.
+- Ngân hàng.
+- Người thụ hưởng.
+- Nội dung chuyển khoản.
+- Sao chép thông tin.
+- Trạng thái giao dịch.
+- Hỗ trợ Zalo.
+
+Phân biệt rõ chờ thanh toán, chờ xác nhận, thanh toán thiếu, thanh toán đủ, sai lệch và hoàn tiền.
+
+Không đánh dấu đã thanh toán chỉ vì khách bấm Tôi đã chuyển khoản.
+
+## II.9. Tra cứu và chăm sóc sau bán
+
+Hoàn thiện:
+
+- Tra cứu phiếu định giá.
+- Tra cứu đơn hàng.
+- Tra cứu thanh toán.
+- Tra cứu giao nhận.
+- Tra cứu bảo hành.
+- Yêu cầu hỗ trợ.
+- Yêu cầu đổi trả.
+
+Bảo vệ dữ liệu bằng mã truy cập và cơ chế xác thực phù hợp.
+
+Không công khai dữ liệu cá nhân chỉ bằng mã đơn dễ đoán.
+
+## II.10. Chính sách và SEO
+
+Hoàn thiện cấu trúc các trang:
+
+- Bảo hành.
+- Đổi trả.
+- Hoàn tiền.
+- Giao nhận.
+- Thanh toán.
+- Thu cũ đổi mới.
+- Bảo vệ dữ liệu.
+- Khiếu nại.
+- Liên hệ.
+
+Hoàn thiện title, meta description, canonical, sitemap, robots.txt, Open Graph, structured data, breadcrumb và trang 404.
+
+Không tạo nội dung pháp lý hoặc chính sách kinh doanh giả.
+
+Không kích hoạt index khi chưa đủ điều kiện công bố.
+
+## II.11. Responsive và Accessibility
+
+Kiểm tra tối thiểu:
+
+360, 390, 412, 768, 1024, 1366, 1440 và 1920px.
+
+Bảo đảm:
+
+- Không tràn ngang ngoài vùng cuộn chủ đích.
+- Không nút chồng lấn.
+- Không ảnh biến dạng.
+- Không chữ khó đọc.
+- Điều hướng bàn phím.
+- Focus rõ ràng.
+- Label đầy đủ.
+- Vùng bấm phù hợp.
+- Hộp thoại hoạt động đúng.
+- Tương phản phù hợp mục tiêu WCAG AA.
+- Tôn trọng reduced motion.
+- Tối ưu tài nguyên.
+- Giảm tải JavaScript không cần thiết.
+
+Đo hiệu năng nếu môi trường hỗ trợ.
+
+Không tự tạo điểm Lighthouse hoặc tuyên bố đã kiểm thử Safari thật nếu chưa thực hiện.
+
+## II.12. Bảo toàn giao diện khi cập nhật giá
+
+Tất cả cải tiến phải nằm trong nguồn sinh website, template, CSS, JavaScript và Python tools.
+
+Không chỉ chỉnh sửa ban-dang.
+
+Kiểm tra các thao tác:
+
+- Cập nhật giá.
+- Thêm sản phẩm.
+- Ẩn sản phẩm.
+- Thêm ảnh.
+- Xuất bản lại.
+- Khôi phục nguồn.
+
+Sau khi dựng lại, giao diện và nghiệp vụ phải được bảo toàn.
+
+## II.13. Điều kiện hoàn thành RC.3
+
+- Hoàn thiện ma trận 20 nhóm I-B trong phạm vi có thể kiểm chứng.
+- Quy trình mua hàng đã được lập trình và kiểm thử.
+- Thu cũ đổi mới hoạt động chính xác.
+- Giao diện desktop và mobile đồng nhất.
+- Không phát sinh lỗi tài chính hồi quy.
+- Có ảnh chụp website thực tế.
+- Có bản dựng Public Build.
+- Có checkpoint RC.3.
+- Có kết quả kiểm thử.
+- Ghi rõ các giới hạn cần kiểm tra trên thiết bị thật.
+
+---
+
+# PHẦN III. RC.4 — ONE-MAN BUSINESS SYSTEM
+
+## III.1. Mục tiêu
+
+Tôi muốn một mình có thể quản lý toàn bộ hoạt động kinh doanh iPhone bằng hệ thống CHUNG TÍN APPLE.
+
+Các nghiệp vụ thường ngày phải thực hiện được từ giao diện quản trị, không cần thường xuyên sửa mã nguồn, nhập JSON hoặc chỉnh trạng thái trực tiếp trong Google Sheets.
+
+Ưu tiên quản trị thuận tiện trên điện thoại.
+
+## III.2. Admin Dashboard
+
+Hoàn thiện trung tâm quản trị chuyên nghiệp gồm:
+
+- Tổng quan.
+- CRM.
+- Khách hàng.
+- Phiếu định giá.
+- Báo giá.
+- Bảng giá.
+- Sản phẩm.
+- Kho từng chiếc.
+- Đơn hàng.
+- Thanh toán.
+- Sổ tiền.
+- Sai lệch.
+- Hoàn tiền.
+- Đổi trả.
+- Bảo hành.
+- Doanh thu.
+- Giá vốn.
+- Chi phí.
+- Lợi nhuận.
+- KPI.
+- Thông báo.
+- Công việc hằng ngày.
+- Sao lưu.
+- Phục hồi.
+- Cấu hình.
+- Nhật ký.
+
+Giao diện tiếng Việt rõ ràng.
+
+Các công việc thường ngày sử dụng biểu mẫu, bảng dữ liệu, nút hành động và bộ lọc trực quan.
+
+## III.3. CRM hoàn chỉnh
+
+Quản lý khách hàng theo toàn bộ vòng đời:
+
+- Khách mới.
+- Chưa liên hệ.
+- Đã liên hệ.
+- Đang tư vấn.
+- Đã gửi báo giá.
+- Đang chờ phản hồi.
+- Đã đặt lịch.
+- Đã chốt.
+- Không chốt.
+- Chăm sóc sau bán.
+
+Lưu lịch sử tư vấn, báo giá, nhu cầu, sản phẩm quan tâm, lịch hẹn, ghi chú, lần liên hệ và hồ sơ liên quan.
+
+Hỗ trợ tìm kiếm, lọc, phân trang và phát hiện hồ sơ có khả năng trùng.
+
+Không thu thập thông tin khách vượt mục đích cần thiết.
+
+## III.4. Quản lý giá
+
+Tạo quy trình thống nhất:
+
+- Xem bảng giá.
+- Chỉnh sửa bản nháp.
+- Nhập CSV.
+- Thêm sản phẩm.
+- Ẩn sản phẩm.
+- Xem trước thay đổi.
+- Phê duyệt.
+- Xuất bản.
+- Lưu lịch sử.
+- Khôi phục phiên bản cũ.
+
+Không tạo nhiều nguồn giá mâu thuẫn.
+
+Không thay đổi giá đơn đã chốt ngoài quy trình được phép.
+
+## III.5. Quản lý kho từng chiếc
+
+Mỗi chiếc iPhone có mã định danh riêng.
+
+Quản lý:
+
+- Mẫu máy.
+- Dung lượng.
+- Màu.
+- IMEI/serial riêng tư.
+- Pin.
+- Ngoại hình.
+- Linh kiện.
+- Tình trạng.
+- Phụ kiện.
+- Giá nhập.
+- Chi phí sửa chữa.
+- Giá bán.
+- Ngày nhập.
+- Nguồn nhập.
+- Vị trí.
+- Ảnh thực tế.
+- Chính sách bảo hành.
+- Trạng thái.
+
+Quản lý đầy đủ vòng đời từ nhập kho, kiểm tra, sẵn sàng bán, giữ máy, giao hàng, đã bán, bảo hành đến đổi trả.
+
+Không bán trùng chiếc.
+
+Không công khai IMEI đầy đủ hoặc giá vốn.
+
+## III.6. Quản lý đơn hàng
+
+Hỗ trợ:
+
+- Tạo đơn trực tuyến.
+- Tạo đơn thủ công.
+- Chọn chiếc máy.
+- Giữ máy.
+- Duyệt báo giá.
+- Chốt tiền bù.
+- Xác nhận cọc.
+- Xác nhận thanh toán.
+- Xử lý sai lệch.
+- Giao máy.
+- Hủy đơn.
+- Hoàn tiền.
+- Đổi trả.
+- Bảo hành.
+
+Mọi thao tác phải tuân thủ Financial Ledger đã hoàn thiện.
+
+Không cho giao diện quản trị vượt qua điều kiện kiểm tra tại backend.
+
+## III.7. Doanh thu, chi phí và lợi nhuận
+
+Hoàn thiện báo cáo quản trị tài chính nội bộ.
+
+Phân biệt:
+
+- Tiền vào ngân hàng.
+- Tiền cọc.
+- Tiền thanh toán hợp lệ.
+- Tiền chênh lệch.
+- Tiền cần hoàn.
+- Doanh thu.
+- Giá vốn.
+- Chi phí trực tiếp.
+- Chi phí sửa chữa.
+- Chi phí giao nhận.
+- Chi phí bảo hành.
+- Chi phí hoạt động.
+- Lợi nhuận gộp.
+- Lợi nhuận sau các chi phí đã ghi nhận.
+
+Không tính toàn bộ tiền thực nhận thành doanh thu.
+
+Không tính tiền thừa thành lợi nhuận.
+
+Không tính trùng cọc.
+
+Không coi giá thu máy cũ là tiền mặt.
+
+Không hiển thị lợi nhuận chắc chắn khi thiếu giá vốn.
+
+Hỗ trợ báo cáo theo ngày, tuần, tháng, khoảng thời gian và dòng sản phẩm.
+
+Hỗ trợ xuất CSV và báo cáo phù hợp.
+
+Không tuyên bố hệ thống báo cáo nội bộ thay thế kế toán pháp định.
+
+## III.8. Hoàn thiện KPI M01–M10
+
+Đọc và giữ nguyên định nghĩa KPI gốc.
+
+Hoàn thiện toàn bộ 10 chỉ số, đặc biệt M01–M04, M08 và độ chính xác M06–M07.
+
+Xây dựng cơ chế ghi nhận sự kiện phù hợp quyền riêng tư:
+
+- Xem sản phẩm.
+- Tìm kiếm.
+- Sử dụng bộ lọc.
+- Bắt đầu định giá.
+- Hoàn thành định giá.
+- Tạo phiếu.
+- Bấm liên hệ.
+- Tạo đơn.
+- Hoàn thành giao dịch.
+
+Không tạo traffic giả.
+
+Không coi bấm Zalo là liên hệ thành công.
+
+Không coi tạo đơn là doanh thu.
+
+Không hiển thị dữ liệu chưa thu thập thành số 0.
+
+## III.9. Trung tâm thông báo
+
+Hoàn thiện thông báo cho:
+
+- Khách mới.
+- Phiếu mới.
+- Đơn mới.
+- Chờ cọc.
+- Chờ thanh toán.
+- Khách báo chuyển khoản.
+- Sai lệch tiền.
+- Khoản cần hoàn.
+- Máy cần kiểm tra.
+- Báo giá cần phản hồi.
+- Bảo hành.
+- Giá hết hạn.
+- Sao lưu thất bại.
+- Lỗi hệ thống.
+- Giới hạn quota.
+
+Hoàn thiện email tùy chọn.
+
+Không gửi trùng khi mất phản hồi.
+
+Không tự động tích hợp gửi Zalo trái điều kiện của nền tảng.
+
+Có thể tạo mẫu tin nhắn và nút sao chép để chủ shop chủ động gửi.
+
+## III.10. Công việc hằng ngày
+
+Tạo trung tâm công việc để một chủ cửa hàng biết chính xác cần xử lý gì.
+
+Bao gồm:
+
+- Khách cần liên hệ.
+- Báo giá cần duyệt.
+- Đơn cần xử lý.
+- Giao dịch cần đối soát.
+- Tiền cần hoàn.
+- Máy cần kiểm tra.
+- Đơn cần giao.
+- Bảo hành cần phản hồi.
+- Giá cần cập nhật.
+- Sao lưu cần thực hiện.
+
+Có mức ưu tiên, thời hạn và trạng thái xử lý.
+
+## III.11. Bảo hành và đổi trả
+
+Quản lý đầy đủ hồ sơ bảo hành, ngày bắt đầu, ngày hết hạn, chính sách, chiếc máy, đơn liên quan, tiến độ, chi phí và kết quả.
+
+Đổi trả phải liên kết đúng chiếc, đúng đơn và đúng sổ tiền.
+
+Không tái nhập kho khi chưa kiểm tra.
+
+Không tái phát A05–A06.
+
+## III.12. Bảo mật và quyền riêng tư
+
+Rà soát toàn bộ dữ liệu khách hàng, đơn hàng, ảnh, sổ tiền, nhật ký, backup và archive.
+
+Hoàn thiện:
+
+- Phân quyền.
+- Owner authorization.
+- Phiên quản trị.
+- Kiểm soát RPC.
+- Chống replay.
+- Chống injection.
+- Chống XSS.
+- Chống truy cập trái quyền.
+- Thu hồi mã truy cập.
+- Quản lý hạn lưu.
+- Ẩn danh.
+- Xử lý dữ liệu theo đợt.
+- Bảo vệ ảnh riêng tư.
+- Giảm dữ liệu nhạy cảm trong log.
+
+Không công khai thông tin khách hàng.
+
+Không tự xóa chứng từ tài chính cần lưu giữ.
+
+Không tuyên bố xóa vĩnh viễn khi vẫn còn bản sao chưa xử lý.
+
+## III.13. Sao lưu, phục hồi và lưu trữ
+
+Hoàn thiện hai hệ thống sao lưu:
+
+A. Mã nguồn website, dữ liệu giá, ảnh và template.
+
+B. Dữ liệu nghiệp vụ, kho, khách, đơn, thanh toán, hoàn tiền và bảo hành.
+
+Yêu cầu:
+
+- Kiểm tra SHA-256.
+- Xem trước phục hồi.
+- Phục hồi sang môi trường riêng.
+- Không ghi đè dữ liệu đang hoạt động.
+- Không tự kích hoạt giao dịch trên bản phục hồi.
+- Kiểm tra tính nhất quán.
+- Kiểm tra chống trùng.
+- Kiểm tra archive.
+- Kiểm tra migration.
+- Có hướng dẫn rollback.
+
+Không xóa lịch sử chỉ để giảm dung lượng Google Sheets.
+
+## III.14. Quản trị trên điện thoại
+
+Chủ shop phải có thể thực hiện các nghiệp vụ quan trọng bằng điện thoại mà không cần mở trình soạn thảo Apps Script.
+
+Ưu tiên thao tác nhanh, dễ hiểu, ít bước nhưng vẫn bảo đảm kiểm soát giao dịch.
+
+## III.15. Điều kiện hoàn thành RC.4
+
+- Các phân hệ quản trị đã được lập trình.
+- Các hành trình nghiệp vụ chính có kiểm thử.
+- Dashboard sử dụng dữ liệu có căn cứ.
+- Sổ tiền và lợi nhuận chính xác theo quy tắc đã định nghĩa.
+- CRM và KPI hoạt động trong phạm vi được hỗ trợ.
+- Quản trị mobile được kiểm tra.
+- Backup và recovery được kiểm thử.
+- Không phát sinh lỗi tài chính, tồn kho hoặc bảo mật nghiêm trọng.
+- Có checkpoint RC.4.
+- Có tài liệu vận hành dành cho chủ cửa hàng.
+
+---
+
+# PHẦN IV. 2.0.0 FINAL — FINAL AUDIT & RELEASE
+
+## IV.1. Kiểm toán toàn diện
+
+Sau khi hoàn thành RC.2.1, RC.3 và RC.4, tiến hành kiểm toán toàn bộ hệ thống.
+
+Rà soát tất cả:
+
+- Apps Script.
+- JavaScript.
+- HTML.
+- CSS.
+- Python.
+- CSV.
+- JSON.
+- Template.
+- Cấu hình.
+- API.
+- Admin.
+- Portal.
+- Financial Ledger.
+- Tests.
+- Build.
+- Manifest.
+- Tài liệu.
+
+Phát hiện và sửa lỗi còn tồn tại.
+
+Không chỉ chạy bộ test cũ rồi kết luận hoàn thành.
+
+Chủ động tạo thêm các ca kiểm thử bất thường, đối nghịch và hồi quy để tìm lỗi ngoài phạm vi đã biết.
+
+## IV.2. Kiểm thử cuối cùng
+
+Chạy lại:
+
+- 359 lượt kiểm thử hiện hành RC.2.
+- 108 ca lịch sử đã phục hồi hoặc tái lập.
+- F01–F21.
+- A01–A06.
+- Toàn bộ kiểm thử RC.2.1.
+- Toàn bộ kiểm thử RC.3.
+- Toàn bộ kiểm thử RC.4.
+- Kiểm thử các lỗi mới phát hiện.
+
+Bao gồm:
+
+- Backend.
+- Frontend.
+- Responsive.
+- Accessibility.
+- Bảo mật.
+- Thanh toán.
+- Hoàn tiền.
+- Concurrency.
+- Tồn kho.
+- CRM.
+- KPI.
+- Lợi nhuận.
+- Backup.
+- Recovery.
+- Archive.
+- Migration.
+- Privacy.
+- Build.
+- Manifest.
+- Rollback.
+
+Tất cả kết quả phải thuộc đúng mã nguồn cuối cùng.
+
+Không sử dụng log cũ để nghiệm thu phiên bản mới.
+
+Không tính trùng số ca.
+
+## IV.3. Kiểm toán bảo mật
+
+Rà soát tối thiểu:
+
+- XSS.
+- Injection.
+- CSV formula injection.
+- Session.
+- Token.
+- RPC.
+- Owner permission.
+- Replay.
+- Race condition.
+- Idempotency.
+- CSP.
+- CORS.
+- JSONP nếu còn sử dụng.
+- Dynamic event handlers.
+- File upload.
+- URL redirect.
+- Log dữ liệu nhạy cảm.
+- Dữ liệu riêng tư trong Public Build.
+
+Không vô hiệu cơ chế bảo mật để đạt test PASS.
+
+Nếu môi trường chặn HTTP/HTTPS, ghi BLOCKED và chuẩn bị ca nghiệm thu thực tế.
+
+## IV.4. Nghiệm thu nền tảng thực tế
+
+Chuẩn bị đầy đủ quy trình triển khai và kiểm tra:
+
+- Google Sheets.
+- Google Apps Script.
+- Google Drive.
+- Cloudflare Pages.
+- VietQR.
+- Techcombank.
+- Zalo.
+- Chrome.
+- Edge.
+- Safari.
+- iPhone.
+- Android.
+
+Nếu chưa có quyền tài khoản thật, chỉ hoàn thiện cấu hình, công cụ và hướng dẫn nghiệm thu.
+
+Không giả lập kết quả thành nghiệm thu dịch vụ thật.
+
+Không yêu cầu OTP, mật khẩu hoặc PIN.
+
+Không chuyển tiền thật chỉ để thử QR.
+
+## IV.5. Điều kiện phát hành
+
+Phân biệt rõ:
+
+1. Hoàn thành mã nguồn.
+2. Kiểm thử kỹ thuật cục bộ.
+3. Nghiệm thu vận hành thực tế.
+4. Kích hoạt thương mại.
+
+Nếu vẫn còn công việc cần chủ shop thực hiện, phải ghi rõ OWNER_ACTION_REQUIRED.
+
+Không tự bật nhận đơn, nhận phiếu hoặc thanh toán thật khi chưa đủ điều kiện.
+
+Chỉ gọi phiên bản là FINAL đã nghiệm thu khi thực sự có đủ căn cứ.
+
+Nếu chưa đủ điều kiện, bàn giao dưới dạng FINAL TECHNICAL CANDIDATE hoặc RELEASE CANDIDATE, không gây hiểu nhầm.
+
+---
+
+# PHẦN V. SẢN PHẨM BÀN GIAO CUỐI CÙNG
+
+Bắt buộc tạo các tệp thực tế:
+
+1. CHUNG-TIN-APPLE-AI-PRO-2.0-FULL-SOURCE.zip
+2. CHUNG-TIN-APPLE-AI-PRO-2.0-PUBLIC-BUILD.zip
+3. CHUNG-TIN-APPLE-AI-PRO-2.0-TEST-EVIDENCE.zip
+4. CHUNG-TIN-APPLE-AI-PRO-2.0-RECOVERY-CHECKPOINT.zip
+5. BAO-CAO-NGHIEM-THU-CHUNG-TIN-APPLE-2.0.pdf
+6. HUONG-DAN-VAN-HANH-CHUNG-TIN-APPLE-2.0.pdf
+7. HUONG-DAN-CAI-DAT-CHUNG-TIN-APPLE-2.0.pdf
+8. SHA256SUMS.txt
+9. RELEASE-NOTES.md
+10. CHANGELOG.md
+11. RECOVERY-STATE.md
+12. TASK-STATUS.json
+13. RELEASE-GATE.md
+14. TEST-RESULTS.json
+15. REQUIREMENTS-TRACEABILITY.json
+
+FULL SOURCE phải đầy đủ mã nguồn, backend, frontend, admin, portal, tools, template, dữ liệu, test, tài liệu và bản dựng tương ứng.
+
+PUBLIC BUILD chỉ chứa tài nguyên công khai.
+
+Không chứa dữ liệu khách, IMEI đầy đủ, mã bí mật, token, backup, giá vốn hoặc backend riêng tư.
+
+Thực hiện:
+
+- Kiểm CRC.
+- Giải nén độc lập.
+- Kiểm SHA-256.
+- Kiểm manifest.
+- Kiểm tài nguyên thiếu/thừa.
+- Kiểm phiên bản.
+- Kiểm dữ liệu riêng tư.
+- Đối chiếu Full Source và Public Build.
+- Dựng lại website.
+- Mở thử bản đã giải nén.
+
+Manifest phải được tạo sau tất cả các thao tác chỉnh sửa tài nguyên.
+
+Không tái phát A02.
+
+---
+
+# PHẦN VI. CƠ CHẾ CHỐNG TREO VÀ MẤT MÃ NGUỒN
+
+Đây là yêu cầu bắt buộc vì dự án từng mất mã nguồn sau những lượt thực thi kéo dài.
+
+## VI.1. Checkpoint theo từng giai đoạn
+
+Phải tạo riêng:
+
+- RC2.1-CHECKPOINT.zip.
+- RC3-CHECKPOINT.zip.
+- RC4-CHECKPOINT.zip.
+- FINAL-CANDIDATE-CHECKPOINT.zip.
+
+Sau mỗi nhóm sửa lỗi quan trọng, lưu thêm checkpoint trung gian.
+
+Không ghi đè checkpoint duy nhất.
+
+Mỗi checkpoint phải có mã nguồn, kết quả kiểm thử, manifest, SHA-256, trạng thái và bước tiếp tục.
+
+## VI.2. Thứ tự thực thi
+
+Thực hiện lần lượt:
+
+RC.2.1 → RC.3 → RC.4 → FINAL.
+
+Không bỏ qua giai đoạn trước chỉ để làm giao diện đẹp hơn hoặc tăng số lượng tính năng.
+
+Được phép chia thành nhiều lượt thực thi nếu cần.
+
+Toàn bộ phạm vi cuối cùng vẫn giữ nguyên.
+
+Sau khi hoàn thành một giai đoạn, phải bàn giao checkpoint tải xuống và ghi rõ bước tiếp theo.
+
+Nếu có thể tiếp tục an toàn trong cùng lượt thực thi thì tiếp tục, nhưng phải bảo toàn sản phẩm trung gian.
+
+Nếu công cụ không hỗ trợ tiếp tục giữa các lượt một cách tự động, kết thúc bằng checkpoint và câu lệnh tiếp tục ngắn.
+
+## VI.3. Khi gần giới hạn thực thi
+
+Ưu tiên tuyệt đối:
+
+1. Dừng mở rộng tính năng.
+2. Lưu mã nguồn.
+3. Tạo checkpoint ZIP.
+4. Kiểm tra tính toàn vẹn.
+5. Xuất log.
+6. Cập nhật RECOVERY-STATE.md.
+7. Cập nhật TASK-STATUS.json.
+8. Cung cấp liên kết tải xuống.
+9. Ghi rõ việc còn thiếu.
+
+Không kết thúc lượt thực thi mà chỉ báo cáo tiến độ trong khi mã nguồn chưa được bảo toàn, nếu công cụ vẫn cho phép tạo và xuất tệp.
+
+Không ưu tiên viết PDF trước khi bàn giao mã nguồn.
+
+Không dành quá nhiều thời gian nghiên cứu Internet nếu không cần thiết cho việc hoàn thiện dự án.
+
+## VI.4. Quy tắc báo cáo
+
+Mỗi yêu cầu sử dụng một trong các trạng thái:
+
+- VERIFIED.
+- LOCAL_PASS.
+- FAIL.
+- PARTIAL.
+- IMPLEMENTED_NOT_VERIFIED.
+- BLOCKED.
+- NOT VERIFIED.
+- OWNER_ACTION_REQUIRED.
+
+Không báo cáo xanh giả.
+
+Không tự chấm 100% khi vẫn còn thiếu bằng chứng.
+
+Không lấy số lượng test thay thế chất lượng kiểm thử.
+
+Không gọi checkpoint là bản phát hành hoàn chỉnh.
+
+---
+
+# PHẦN VII. TIÊU CHUẨN HOÀN THÀNH 100% PHẦN MỀM
+
+Chỉ kết luận hoàn thành phạm vi phần mềm khi có bằng chứng tương ứng cho:
+
+- Sổ tiền an toàn.
+- Thanh toán chính xác.
+- Hoàn tiền chính xác.
+- Không bán trùng máy.
+- Không mất dữ liệu.
+- Không truy cập trái quyền.
+- Website cao cấp.
+- Quy trình mua hàng.
+- Thu cũ đổi mới.
+- Định giá.
+- Quản lý kho.
+- Quản lý khách hàng.
+- Quản lý đơn.
+- Quản lý bảo hành.
+- Quản lý đổi trả.
+- Doanh thu.
+- Giá vốn.
+- Chi phí.
+- Lợi nhuận.
+- KPI.
+- Thông báo.
+- Công việc hằng ngày.
+- Quản trị điện thoại.
+- Sao lưu.
+- Phục hồi.
+- Bảo mật.
+- Quyền riêng tư.
+- Kiểm thử.
+- Dựng website.
+- Đóng gói.
+- Tài liệu.
+- Checklist triển khai thực tế.
+
+Nếu chưa thể hoàn thành một yêu cầu, phải ghi chính xác nguyên nhân, bằng chứng, mức độ ảnh hưởng và công việc còn lại.
+
+Không âm thầm bỏ chức năng.
+
+Không tuyên bố hoàn thành vận hành thương mại nếu mới chỉ hoàn thành kỹ thuật cục bộ.
+
+---
+
+# MỆNH LỆNH CUỐI CÙNG
+
+Tôi không muốn chỉ nhận được một website đẹp.
+
+Tôi muốn nhận được một hệ thống kinh doanh iPhone chuyên nghiệp, hoàn chỉnh, an toàn và dễ vận hành.
+
+Khách hàng phải có thể tìm máy, xem giá, mua máy, định giá máy cũ, thu cũ đổi mới, thanh toán, tra cứu và sử dụng dịch vụ sau bán khi các chức năng tương ứng được kích hoạt an toàn.
+
+Chủ cửa hàng phải có thể quản lý khách, hàng hóa, đơn, tiền, chi phí, lợi nhuận, bảo hành và toàn bộ công việc hằng ngày trong một hệ thống thống nhất.
+
+Đó chính là:
+
+CHUNG TÍN APPLE — PREMIUM E-COMMERCE & ONE-MAN BUSINESS SYSTEM.
+
+Hãy chủ động phát hiện lỗi, sửa lỗi, kiểm thử, tối ưu, hoàn thiện và bảo toàn toàn bộ thành quả.
+
+Không hỏi lại những thông tin đã có.
+
+Không bắt đầu lại từ đầu.
+
+Không chỉ trả lời bằng kế hoạch.
+
+Không tạo dữ liệu giả như dữ liệu thật.
+
+Không đánh đổi bảo mật để lấy tốc độ.
+
+Không đánh đổi an toàn tài chính để lấy số lượng tính năng.
+
+Không bỏ sót bất kỳ giai đoạn nào trong bốn giai đoạn đã giao.
+
+BẮT ĐẦU THỰC THI NGAY TỪ MÃ NGUỒN RC.2 ĐÃ BÀN GIAO.
+
+RC.2.1 → RC.3 → RC.4 → 2.0.0 FINAL.
+
+LẬP TRÌNH → KIỂM THỬ → KIỂM TOÁN → KHẮC PHỤC → XÁC MINH → ĐÓNG GÓI → BÀN GIAO.
+
+ƯU TIÊN SẢN PHẨM THỰC TẾ CÓ THỂ TẢI XUỐNG.
+
+HÃY BẮT ĐẦU NGAY.

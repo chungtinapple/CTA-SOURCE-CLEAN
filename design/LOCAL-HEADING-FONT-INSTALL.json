@@ -1,0 +1,69 @@
+{
+  "status": "HEADING_FONTS_INSTALLED_BINARY_PREFLIGHT_PASS_BROWSER_TESTS_SEPARATE",
+  "faces": {
+    "playfair.woff2": {
+      "profile": "HEADING",
+      "italic": false,
+      "familyNames": [
+        "Playfair Display"
+      ],
+      "axes": {
+        "wght": [
+          400.0,
+          900.0
+        ]
+      },
+      "requiredGlyphsChecked": 243,
+      "delegatedToInter": [
+        "U+031B COMBINING HORN",
+        "U+20AB DONG SIGN"
+      ],
+      "delegatedNowPresent": [],
+      "cmapUnmodified": "name-table/cmap not touched by this tool",
+      "bytes": 106444,
+      "sha256": "7ebe07129596bbbc636e8dc306da998f72f449d3b52784c0c0b2603d7dfd2dad",
+      "licenseSha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    },
+    "playfair-italic.woff2": {
+      "profile": "HEADING",
+      "italic": true,
+      "familyNames": [
+        "Playfair Display"
+      ],
+      "axes": {
+        "wght": [
+          400.0,
+          900.0
+        ]
+      },
+      "requiredGlyphsChecked": 243,
+      "delegatedToInter": [
+        "U+031B COMBINING HORN",
+        "U+20AB DONG SIGN"
+      ],
+      "delegatedNowPresent": [],
+      "cmapUnmodified": "name-table/cmap not touched by this tool",
+      "bytes": 104100,
+      "sha256": "65f9074378b77238ce6b10bc821a1e9929c86dcac6a9127870f8813f59aac072",
+      "licenseSha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    }
+  },
+  "files": {
+    "playfair.woff2": {
+      "bytes": 106444,
+      "sha256": "7ebe07129596bbbc636e8dc306da998f72f449d3b52784c0c0b2603d7dfd2dad"
+    },
+    "playfair-italic.woff2": {
+      "bytes": 104100,
+      "sha256": "65f9074378b77238ce6b10bc821a1e9929c86dcac6a9127870f8813f59aac072"
+    },
+    "PLAYFAIR-OFL.txt": {
+      "bytes": 4449,
+      "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+    }
+  },
+  "previousCssSha256": "f226124f528bf5e33064f569de4fd1e60f18c8ba37b77868610fc2edc3b51d37",
+  "installedCssSha256": "795d93ca41d1b7d82433aef062669030e470a08c8ef4ec0675364cd6cce9c055",
+  "interSha256Unchanged": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+  "commercialActivation": false
+}

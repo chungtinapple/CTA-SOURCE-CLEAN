@@ -1,0 +1,69 @@
+{
+  "version": "2.0.0-rc.3.e5",
+  "branch": "AI-PRO-INDEPENDENT",
+  "checkpoint": "RC3-E CLOSURE PARTIAL",
+  "baseCheckpoint": "RC3-E FINAL COMPLETED",
+  "status": "PARTIAL_LOCAL_A22_A23_A24_INTER_VERIFIED_PLAYFAIR_NATIVE_CWV_PENDING",
+  "sourceFingerprint": "d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450",
+  "A21": "LOCAL_NORMAL_0_8_AND_LAYOUT_PASS",
+  "A22": "LOCAL_NATIVE_MAIN_336_STATIC_2_KEYBOARD_PASS",
+  "A23": "LOCAL_8_STRESS_AND_8_EFFECTIVE195_PASS_NATIVE_ZOOM_NOT_RUN",
+  "A24": "LOCAL_21_INSTALLER_PREFLIGHT_ROLLBACK_PASS",
+  "hero": "HD_ASSETS_UNCHANGED_RESPONSIVE_RETEST_PASS",
+  "webfont": {
+    "Inter": "LOCAL_SELF_HOSTED_RENDER_VERIFIED",
+    "PlayfairDisplay": "BLOCKED_MISSING_U031B_U20AB_BOTH_FACES"
+  },
+  "commercialFlags": {
+    "leads": false,
+    "orders": false,
+    "payments": false,
+    "policiesApproved": false,
+    "liveAcceptance": false,
+    "COD": false,
+    "commercialActivation": false
+  },
+  "commercialActivation": false,
+  "liveAcceptance": false,
+  "ownerDesignApproval": "PENDING",
+  "coreWebVitals": "NOT_RUN",
+  "nativeOriginSessionStorage": "NOT_RUN",
+  "nativeBrowserZoom": "NOT_RUN",
+  "rc4Started": false,
+  "notStarted": [
+    "RC4-A",
+    "RC4-B",
+    "RC4-C",
+    "RC4-D",
+    "RC4-E",
+    "RC4-F"
+  ],
+  "remaining": [
+    "Playfair strict glyph preflight and owner approval of alternate policy or compliant font",
+    "Native navigation/storage/browser zoom and physical devices",
+    "LCP/CLS/INP/Lighthouse native test; no field data",
+    "Owner visual approval, online services, legal/commercial acceptance"
+  ],
+  "metadataConsistency": "HISTORICAL_EVIDENCE_BYTES_PRESERVED_FRESH_HASHES_AND_IDS",
+  "regression": {
+    "status": "LOCAL_REGRESSION_PASS_ONE_NATIVE_NOT_RUN_CLOSURE_PARTIAL",
+    "mainTotals": {
+      "PASS": 3499,
+      "FAIL": 0,
+      "SKIP": 0,
+      "NOT_RUN": 1
+    },
+    "supplementalTotals": {
+      "PASS": 118,
+      "FAIL": 0,
+      "SKIP": 0,
+      "NOT_RUN": 0
+    },
+    "report": "REGRESSION-TEST-RESULTS.json",
+    "reportSha256": "7ddd064b4083fdbc63b3bb75d4447f4d8e6945154439d9ec727fd86633a85864",
+    "sourceFingerprint": "d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450",
+    "baselineSuites": 77,
+    "targetedSuites": 5,
+    "sourceUnchanged": true
+  }
+}

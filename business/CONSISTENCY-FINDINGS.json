@@ -1,0 +1,492 @@
+{
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "noSilentPolicyModification": true,
+  "findings": [
+    {
+      "id": "E-C01",
+      "sources": "A OWNER-CHOICE vs owner/Brand Kit",
+      "description": "Logo ở phiếu A còn CHƯA CHỌN, chủ shop đã chọn01.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Hồ sơ E ghi OWNER_SELECTED; bảnA là lịch sử, không hỏi lại.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_DOCUMENT_ONLY"
+    },
+    {
+      "id": "E-C02",
+      "sources": "D2 BUSINESS-E-HANDOFF, đầu tài liệu",
+      "description": "Một dòng vẫn dẫn BUSINESS-D.1, cuối file yêu cầu D2.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Danh mục nguồn E trỏ D2+hash; D1 chỉ lịch sử. Không sửa zipD2.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_DOCUMENT_ROUTING"
+    },
+    {
+      "id": "E-C03",
+      "sources": "D2 WARRANTY-RESERVE/PRICING headings",
+      "description": "Một số nhãn D.1 còn sót trong tài liệu giữ nguyên.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Ghi nguồn gốc kế thừa; công thức/quy tắc vốn hiện hành D2 được ưu tiên rõ ràng.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_DOCUMENT_ROUTING"
+    },
+    {
+      "id": "E-C04",
+      "sources": "B B01/B08 vs D2 Du phong",
+      "description": "30 ngày được đề xuất nhưng chưa có nơi sửa/nguồn tiền;quỹ5m thiếu stress8,3m.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Không kích hoạt thời hạn cho đến đủ năng lực; chỉ duyệt định hướng trước.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_SUPPLIER_AND_FINANCE"
+    },
+    {
+      "id": "E-C05",
+      "sources": "B PA-A vs kho chưa xác nhận",
+      "description": "Hoàn trước giao cả sau nhập tạo rủi ro tồn; phí kho200–300k không cho quyền phạt khách.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Giữ PA-A như dự thảo; lựa chọn sau chứng cứ/vốn; không tự thu phí hủy.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_OWNER_AND_EVIDENCE"
+    },
+    {
+      "id": "E-C06",
+      "sources": "C2 Xe may vs D2 chi kinh tế",
+      "description": "Có thể cộng chi tiền mặt + tổng kinh tế gây trùng.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Dùng một tổng cùng phần noncash, giữ công thức92/92 nguyên byte.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "DOCUMENT_GUARD_RETAINED"
+    },
+    {
+      "id": "E-C07",
+      "sources": "C2 giờ A/B/C vs D chủ shop",
+      "description": "Lịch cũ cố định không phải lịch được chọn.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Ưu tiên D là sự thật; giữA/B/C tham khảo; không hiển thị online giả.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_DOCUMENT_ONLY"
+    },
+    {
+      "id": "E-C08",
+      "sources": "C2 khu vực vs chủ shop tự giao",
+      "description": "Ưu tiên TP.HCM/Bình Dương cũ không là toàn vùng giao ngay/miễn phí.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Kiểm tuyến3chặng/thời gian và tổng phí từng đơn.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_ROUTE_EVIDENCE"
+    },
+    {
+      "id": "E-C09",
+      "sources": "C2 vùng nội bộ vs địa chỉ pháp lý",
+      "description": "KTX là mốc ở, không cửa hàng/trụ sở; pháp lý địa chỉ chưa rõ.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Deny public owner.*; chờ địa chỉ được phép, không điền giả.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_LEGAL_VERIFICATION"
+    },
+    {
+      "id": "E-C10",
+      "sources": "C2 VNPost/Viettel vs E11",
+      "description": "Hãng ưu tiên chưa xác nhận đúng máy/pin/giá trị/tuyến;nguồn có PARTIAL.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Giữ chưa duyệt/CODfalse; dùng câu hỏi bưu cục.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_CARRIER_ACCEPTANCE"
+    },
+    {
+      "id": "E-C11",
+      "sources": "B/C2 legal review",
+      "description": "Một số văn bản chỉ metadata hoặc scope hạn chế; chưa đăng ký.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Không đổi nhãn thành pháp lý hoàn tất; refresh đúng văn bản khi mở bán.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_LEGAL_VERIFICATION"
+    },
+    {
+      "id": "E-C12",
+      "sources": "D2 vốn15m vs cash hiện có",
+      "description": "Vốn ban đầu không chứng minh cash sau nghĩa vụ.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Cash actual null, chỉ dùng signed F;không vay/công nợ giả.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_FINANCIAL_EVIDENCE"
+    },
+    {
+      "id": "E-C13",
+      "sources": "B DEPOSIT vs RC3-D1 orderCreate",
+      "description": "Mã DEPOSIT và fixedVnd chưa lưu rõ pháp lý PA-A/tỷ lệ theo từng nguồn.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "I06 cần phát triển trước dùng chính sách; không chỉ đổi nhãn frontend.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "NEEDS_TECHNICAL_CHANGE"
+    },
+    {
+      "id": "E-C14",
+      "sources": "C2 báo phí theo đơn vs Checkout.gs",
+      "description": "c.deliveryFeeVnd là số chung; không phải fee quote từng đơn.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "I05 thêm có phiên bản/hạn/xác nhận; giữnull không tự0.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "NEEDS_TECHNICAL_CHANGE"
+    },
+    {
+      "id": "E-C15",
+      "sources": "B policy snapshot vs orderCreate",
+      "description": "policyVersion/fingerprint không chứng minh nội dung điều khoản cũ lưu bất biến.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "I10 store bản duyệt/hash/content và consent;không suy đã có vì có version.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "NEEDS_TECHNICAL_CHANGE"
+    },
+    {
+      "id": "E-C16",
+      "sources": "Nguồn ngoài vs orderCreate READY",
+      "description": "Hàng kho sỉ không được dùng như chiếc sở hữu để vào checkout.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "I07 tách sourcing/purchasing/checked; không láchREADY.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "NEW_FEATURE_REQUIRED"
+    },
+    {
+      "id": "E-C17",
+      "sources": "Aftercare vs warranty.update",
+      "description": "A16 còn đường đóng PAYMENT không đồng nhất.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Chặn nghiệm thu tích hợp; giữ lỗiOPEN, không sửa lượtE.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_TECHNICAL_ACCEPTANCE"
+    },
+    {
+      "id": "E-C18",
+      "sources": "A07 concurrency baseline",
+      "description": "Bài test race có fixture lệ thuộc thứ tự; lịch sử rerun không chứng minh ổn định.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Kiểm2thứ tự+preview hợp lệ;không sửa expectations cho đẹp.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_TECHNICAL_ACCEPTANCE"
+    },
+    {
+      "id": "E-C19",
+      "sources": "D2 KPI vs RC4 M01–M10",
+      "description": "20 KPI tài chính không thay10 KPI hành trình gốc.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "Backlog giữ2nhóm, mapping/UNKNOWN/sự kiện riêng.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "NEW_FEATURE_REQUIRED"
+    },
+    {
+      "id": "E-C20",
+      "sources": "Brand reference and trademark",
+      "description": "Chọn CT01 không chứng minh hình chuẩn cuối/tênAPPLe được phép.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Đối chiếu asset thật+owner và clearance;không tạo lại logo.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "PENDING_OWNER_AND_LEGAL"
+    },
+    {
+      "id": "E-C21",
+      "sources": "D2 tax states vs actual",
+      "description": "Thuế giả định1,5% và cash example không được dùng thật.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Giữ B actual UNKNOWN, E giả định;không copy để làm xanh.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "DOCUMENT_GUARD_RETAINED"
+    },
+    {
+      "id": "E-C22",
+      "sources": "Kết quả test kế thừa vs BUSINESS-E",
+      "description": "191D2/2513software không phải kiểm thử mớiE.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P1",
+      "resolution": "E chỉ kiểm integrity/synthesis/workbook/allowlist; ghi số rerun0.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_EVIDENCE_LABELING"
+    },
+    {
+      "id": "E-C23",
+      "sources": "Hết scope lớn vs approval gates",
+      "description": "Chọn phương án không là policy approved/khả năng/live/activation.",
+      "impact": "Có thể gây quyết định/hiển thị/cam kết sai nếu không phân biệt trạng thái nguồn.",
+      "priority": "P0",
+      "resolution": "Sáu lớp riêng, tất cả cờfalse, không phê duyệt pháp luật bỏ qua.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER if technical",
+      "status": "RESOLVED_DOCUMENT_GUARD"
+    },
+    {
+      "id": "E-C24",
+      "sources": "RC3-D1 integrations/google-apps-script.gs order.fulfill; C2 COD/appointment proposals",
+      "description": "Backend hiện yêu cầu PAID trước order.fulfill. Chuẩn bị lịch không thể đồng nghĩa gửi COD hoặc giao trước đối soát.",
+      "impact": "Đánh dấu PAID giả để chuyển SHIPPING có thể làm sai tiền và trạng thái giao.",
+      "priority": "P0",
+      "resolution": "Giữ chức năng tắt; quy trình phân biệt chuẩn bị lịch và chuyển SHIPPING. Tương lai thiết kế COD/thanh toán tại điểm hẹn có gate riêng, không bỏ kiểm ledger.",
+      "owner": "SHOP_OWNER; DEVELOPER_LATER",
+      "status": "PENDING_TECHNICAL_ACCEPTANCE"
+    },
+    {
+      "id": "OA-C01",
+      "title": "6 tháng và quỹ2triệu chưa chứng minh",
+      "decisionIds": [
+        "E05",
+        "E07"
+      ],
+      "impact": "Giữ6tháng PENDING_CAPABILITY; stress8.3m và hoàn lớn",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C02",
+      "title": "Lãi500k chưa định nghĩa",
+      "decisionIds": [
+        "E04"
+      ],
+      "impact": "Tách lãi góp/kinh tế/thuế; metric chờ",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C03",
+      "title": "Vốn15–20m không là cash thực",
+      "decisionIds": [
+        "E05"
+      ],
+      "impact": "Cột thực null; không lấy trung bình",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C04",
+      "title": "Khoản vay mong muốn không là nguồn chắc chắn",
+      "decisionIds": [
+        "E05"
+      ],
+      "impact": "Chỉ tiền thực nhận có đối soát; ghi nợ/hạn",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C05",
+      "title": "Khách200–300k và kho200–300k khác nhau",
+      "decisionIds": [
+        "E06"
+      ],
+      "impact": "Hai ledger, không mấtcọc tự động/không cấn chéo",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C06",
+      "title": "Miễn phí<10 giảm lãi; đúng10 chưa chọn",
+      "decisionIds": [
+        "E10"
+      ],
+      "impact": "Ngưỡng10 hiệnUNKNOWN; chọn trước chốt, tính3chặng",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C07",
+      "title": "Bán lại máy không hoãn hoàn/nợ",
+      "decisionIds": [
+        "E08"
+      ],
+      "impact": "Đóng nghĩa vụ/kiểm trướcREADY; không lấy tiền khách mới",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C08",
+      "title": "Thu cũ khóa vốn ở tồn",
+      "decisionIds": [
+        "E08"
+      ],
+      "impact": "Đầu ra chưa có; giáthu không là cash",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C09",
+      "title": "Chọn hãng/COD phí không là duyệt COD",
+      "decisionIds": [
+        "E11"
+      ],
+      "impact": "Xác nhận gói/pin/giátrị/thanhkhoản",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C10",
+      "title": "Máy trần và ảnh hộp",
+      "decisionIds": [
+        "E03"
+      ],
+      "impact": "Bộ nhận theochiếc; không xóa catalog",
+      "priority": "P1",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C11",
+      "title": "Chăm sóc7–10ngày khác marketing",
+      "decisionIds": [
+        "E12",
+        "E13"
+      ],
+      "impact": "Nhắcviệc không tự bulk; optout/quyền",
+      "priority": "P1",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C12",
+      "title": "Nhóm1 PREP không là phê duyệt",
+      "decisionIds": [
+        "E01",
+        "E02"
+      ],
+      "impact": "Giữ4 mã riêng và môhình pending; không ký thay",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C13",
+      "title": "Thông báo TMĐT và truy cập hợp đồng không mặc định bỏ tài khoản",
+      "decisionIds": [
+        "E15"
+      ],
+      "impact": "Rà giải pháp guest/capability đáp ứng pháp luật khi tích hợp",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "OA-C14",
+      "title": "Tài chính áp thuế mẫu không là nghĩa vụ thuế",
+      "decisionIds": [
+        "E04",
+        "E14"
+      ],
+      "impact": "Null thực;1.5% chỉ độnhạy",
+      "priority": "P0",
+      "status": "PENDING_EVIDENCE_OR_APPROVAL",
+      "productionFix": false,
+      "source": "OWNER-20261205-G2G5"
+    },
+    {
+      "id": "FINAL-C01",
+      "title": "Ảnh concept có màu/logo khác tài sản được chốt",
+      "priority": "P1",
+      "status": "RESOLVED_SPECIFICATION_ONLY",
+      "resolution": "Mã màu E01 và logo Brand Kit có ưu tiên; ảnh chỉ phong cách/bố cục.",
+      "productionFix": false
+    },
+    {
+      "id": "FINAL-C02",
+      "title": "Ảnh chứa cam kết/giá/tồn/nhân viên chưa có căn cứ",
+      "priority": "P0",
+      "status": "OPEN_IMPLEMENTATION_GUARD",
+      "resolution": "Không nhập dữ liệu ảnh vào cấu hình; nghiệm thu loại trừ nội dung giả.",
+      "productionFix": false
+    },
+    {
+      "id": "FINAL-C03",
+      "title": "Vay va huy có số cố định không theo Gia dinh",
+      "priority": "P1",
+      "status": "WORKBOOK_TARGETED_UPDATE_TO_VERIFY",
+      "resolution": "Liên kết nguồn giả định riêng; không coi vay chưa nhận là tiền thật. D.2 giữ nguyên.",
+      "productionFix": false
+    },
+    {
+      "id": "FINAL-C04",
+      "title": "Hai ZIP C2 cùng basename, khác phiên bản",
+      "priority": "P0",
+      "status": "RESOLVED_SOURCE_ROUTING",
+      "resolution": "Dùng CF02.1 hash af6d…; C2 trung gian chỉ lịch sử; không chọn theo tên ngắn.",
+      "productionFix": false
+    }
+  ],
+  "resolutionUpdates": [
+    {
+      "id": "E-C01",
+      "resolution": "E01-COLOR/TYPE/SLOGAN/STYLE now separately recorded; old findings retained as historical observations.",
+      "state": "RESOLVED_RECORDING_ONLY"
+    },
+    {
+      "id": "OA-C14",
+      "resolution": "Tax actual still UNKNOWN; no rate approved by this message.",
+      "state": "OPEN_GATE"
+    },
+    {
+      "id": "E-C20",
+      "resolution": "Design image accessible and locked; logo01 from Brand Kit prevails. Trademark/live application still pending.",
+      "state": "PARTIAL_RECORDING_RESOLUTION"
+    },
+    {
+      "id": "E-C13",
+      "state": "NEEDS_TECHNICAL_CHANGE",
+      "resolution": "P02/P03 principle confirmed, not code implementation."
+    },
+    {
+      "id": "E-C14",
+      "state": "NEEDS_TECHNICAL_CHANGE",
+      "resolution": "P05 exact10 rule now >=10, origin/quote/effective policy still pending."
+    },
+    {
+      "id": "E-C15",
+      "state": "NEEDS_TECHNICAL_CHANGE",
+      "resolution": "Preserve full terms snapshots and consent."
+    },
+    {
+      "id": "E-C16",
+      "state": "NEW_FEATURE_REQUIRED",
+      "resolution": "Supplier stock still not owned READY."
+    },
+    {
+      "id": "E-C24",
+      "state": "PENDING_TECHNICAL_ACCEPTANCE",
+      "resolution": "Cash/bank after inspection retained; no fabricated PAID."
+    }
+  ]
+}

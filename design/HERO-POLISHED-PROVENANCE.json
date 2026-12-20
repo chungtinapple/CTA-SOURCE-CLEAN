@@ -1,0 +1,32 @@
+{
+  "origin": "Generated with an image generation tool specifically for CHUNG TÍN APPLE RC3-E polishing",
+  "generatedDate": "2026-12-06",
+  "sourceImage": "./sample-source/a_highly_polished_realistic_product_photography_s.png",
+  "sourceDimensions": [
+    1672,
+    941
+  ],
+  "derivatives": {
+    "desktop": {
+      "file": "assets/illustrations/ct-hero-polished-desktop.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 58738,
+      "sha256": "ebdc7a7501f33115646336b7cbe45e231b206be542f366d5d454644b4c85acb0"
+    },
+    "mobile": {
+      "file": "assets/illustrations/ct-hero-polished-mobile.webp",
+      "width": 872,
+      "height": 941,
+      "bytes": 32212,
+      "sha256": "a8514dd60dcc65ee778fb414cf010202341d552ea0e117c99f331a7d9443936c"
+    }
+  },
+  "sourceSha256": "adf11316c674babb534d154cc1e799524648bbca2a0f603dfd65784bf47d8fcc",
+  "rightsNote": "AI-generated illustrative asset from this project. Product depiction is not a photograph of an actual stocked item. Existing 181 source images remain untouched; do not present this as inventory evidence.",
+  "not": [
+    "Upscaled old low resolution source",
+    "A real inventory photograph",
+    "An image containing live HTML text/buttons"
+  ]
+}

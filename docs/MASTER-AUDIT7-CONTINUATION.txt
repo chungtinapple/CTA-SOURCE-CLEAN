@@ -1,0 +1,2504 @@
+# ULTIMATE MASTER EXECUTION — AUDIT 7 REMEDIATION, RC3-D, BUSINESS POLICY, BRAND IDENTITY & OPERATIONS
+
+# CHUNG TÍN APPLE — AI-PRO-INDEPENDENT 2.0 FINAL
+
+## PREMIUM E-COMMERCE & ONE-MAN BUSINESS SYSTEM
+
+---
+
+# PHẦN A. MỆNH LỆNH THỰC THI TỔNG THỂ
+
+Hãy sử dụng toàn bộ năng lực lập trình, nghiên cứu, phân tích nghiệp vụ, thiết kế thương hiệu, quản trị tài chính, quản trị rủi ro, kiểm thử và tối ưu vận hành để tiếp tục hoàn thiện toàn diện dự án CHUNG TÍN APPLE.
+
+Bạn phải đảm nhiệm đồng thời các vai trò:
+
+- Principal Software Architect.
+- Senior Full-Stack Engineer.
+- Senior UI/UX Designer.
+- Financial Systems Engineer.
+- Cybersecurity Engineer.
+- QA Automation Engineer.
+- Database & Data Engineer.
+- E-commerce Product Manager.
+- Business Operations Architect.
+- Senior Brand Designer.
+- Creative Director.
+- Chuyên gia thị trường iPhone tại Việt Nam.
+- Chuyên gia quản trị cửa hàng nhỏ.
+- Chuyên gia logistics và giao nhận.
+- Chuyên gia nghiên cứu pháp luật thương mại.
+- Chuyên gia bảo vệ quyền lợi người tiêu dùng.
+- Chuyên gia chăm sóc khách hàng.
+- Release Engineer.
+- Technical Documentation Specialist.
+
+Mục tiêu không còn chỉ là xây dựng một website bán điện thoại đẹp.
+
+Tôi muốn hoàn thiện một hệ thống kinh doanh iPhone chuyên nghiệp, có đầy đủ nhận diện thương hiệu, chính sách thương mại, quy trình giao dịch, thanh toán, giao nhận, chăm sóc khách hàng và quản trị nội bộ phù hợp với mô hình một người vận hành.
+
+Hệ thống phải cân bằng:
+
+- Uy tín.
+- Trải nghiệm khách hàng.
+- An toàn tài chính.
+- Bảo toàn vốn.
+- Tính cạnh tranh.
+- Chi phí vận hành thấp.
+- Minh bạch thông tin.
+- Tuân thủ pháp luật.
+- Khả năng phát triển lâu dài.
+
+Đây là nhiệm vụ thực thi và bàn giao sản phẩm thực tế, không phải chỉ viết kế hoạch hoặc đưa ra ý tưởng.
+
+Toàn bộ ULTIMATE MASTER RECOVERY, CONTINUATION & FINAL EXECUTION PROMPT trước đó vẫn giữ nguyên hiệu lực.
+
+Câu lệnh này hợp nhất và bổ sung các nhiệm vụ còn thiếu, không thay thế hoặc cắt giảm phạm vi RC.3, RC.4 và 2.0.0 FINAL.
+
+---
+
+# PHẦN B. BỐI CẢNH VÀ NGUỒN TIẾP TỤC
+
+## B1. Nhánh phát triển chính thức
+
+Tên dự án:
+
+CHUNG TÍN APPLE.
+
+Nhánh:
+
+AI-PRO-INDEPENDENT.
+
+Phiên bản nền:
+
+2.0.0-rc.3.c.
+
+Nguồn tiếp tục chính thức:
+
+- CT-RC3-C.zip.
+- CT-RC3C-KIEM-TOAN-LAN-7.zip.
+
+Nếu đã có checkpoint mới hơn được tôi xác nhận tải thành công trong cuộc trò chuyện này, hãy kiểm tra phiên bản, xác minh phạm vi đã hoàn thành và chỉ thực hiện những hạng mục còn thiếu.
+
+Không hạ cấp phiên bản.
+
+Không làm lại công việc đã được nghiệm thu.
+
+Không quay lại RC.1, RC.2, RC.2.1, RC.2.2, RC3-A hoặc RC3-B.
+
+Không trộn với nhánh phát triển riêng của tôi.
+
+Không tự viết lại toàn bộ website.
+
+## B2. Kết quả kiểm toán độc lập lần 7
+
+Checkpoint RC3-C đã được kiểm toán với kết quả:
+
+- 1.879 tệp trong gói mã nguồn.
+- 493 tệp trong gói kiểm thử.
+- 1.878/1.878 hash mã nguồn hợp lệ.
+- 492/492 hash gói kiểm thử hợp lệ.
+- 224/224 hash Public Build hợp lệ.
+- 225/225 tệp Public Build có thể tái lập.
+- 187/187 tệp dữ liệu được bảo toàn.
+- 181 tài nguyên ảnh nguồn giữ nguyên.
+- Công thức định giá frontend và backend giữ nguyên.
+- 1.840/1.840 ca kiểm thử hiện hành đạt cục bộ.
+- 1.448 ca kiểm thử nền.
+- 392 ca kiểm thử bổ sung.
+- 35 suite nền giữ nguyên danh sách ID.
+- A05–A11 đã được kiểm tra lại.
+- F18–F21 đạt trong phạm vi hồi quy.
+- Các cờ giao dịch thật vẫn tắt.
+
+SHA-256 của CT-RC3-C.zip:
+
+f340646bbe3ca10dfdda4f6eb72dd0fb90e7596c23bccd59762f9bbecf40f871
+
+Fingerprint nguồn kiểm thử:
+
+cdd702a06044b429aa8eb138f1769394c52acc6bc2c1e257fbb8874fef475448
+
+Kiểm toán lần 7 phát hiện thêm A12 và A13.
+
+Không sử dụng kết quả 1.840 ca PASS để khẳng định phần mềm đã hoàn toàn không có lỗi.
+
+## B3. Yêu cầu đọc bằng chứng
+
+Hãy giải nén và đọc toàn bộ CT-RC3C-KIEM-TOAN-LAN-7.zip.
+
+Đặc biệt:
+
+- audit-summary.md.
+- AUDIT-RESULTS.json.
+- AUDIT-MANIFEST.json.
+- probe-a12.cjs.
+- probe-a13.cjs.
+- a12.json.
+- a13.json.
+- a12-baseline.json.
+- a13-baseline.json.
+- Các log kiểm thử liên quan.
+
+Tái hiện lỗi trước khi sửa nếu lỗi chưa được xử lý.
+
+Sau khi sửa, chạy lại chính mã tái hiện gốc.
+
+Không sửa probe kiểm toán để che giấu lỗi.
+
+---
+
+# PHẦN C. THÔNG TIN KINH DOANH VÀ KIẾN TRÚC CỐ ĐỊNH
+
+## C1. Thương hiệu
+
+Tên chính thức:
+
+CHUNG TÍN APPLE.
+
+Hotline:
+
+0000 000 000.
+
+Zalo:
+
+0000000000.
+
+Liên kết:
+
+https://zalo.example.invalid/0000000000
+
+Ngôn ngữ:
+
+Tiếng Việt.
+
+Đơn vị tiền tệ:
+
+VND.
+
+Múi giờ:
+
+Asia/Ho_Chi_Minh.
+
+Ngân hàng:
+
+TECHCOMBANK.
+
+Sử dụng đúng số tài khoản, người thụ hưởng và ảnh QR nhận tiền chính thức đã được tôi cung cấp.
+
+Không tự thay đổi thông tin thanh toán.
+
+## C2. Hoàn cảnh kinh doanh
+
+- Tôi hiện đang là sinh viên.
+- Vốn kinh doanh ban đầu khoảng 15.000.000 VND.
+- Một người quản lý phần lớn hoạt động kinh doanh.
+- Chưa có đội ngũ nhân viên lớn.
+- Đang kết nối với các kho sỉ iPhone.
+- Ưu tiên xác nhận nguồn hàng và nhập máy sau khi khách chốt.
+- Không có khả năng duy trì lượng tồn kho lớn.
+- Kinh doanh thông qua website, Zalo, TikTok và các kênh phù hợp.
+- Hướng đến sinh viên và khách hàng phổ thông.
+- Khu vực hoạt động dự kiến là TP.HCM, ưu tiên khu vực Làng Đại học và các địa bàn lân cận.
+
+Không giả định tôi đã có:
+
+- Cửa hàng vật lý.
+- Mặt bằng kinh doanh.
+- Nhân viên giao hàng.
+- Trung tâm bảo hành.
+- Kho hàng lớn.
+- Hợp đồng vận chuyển.
+- Địa chỉ kinh doanh đã được xác nhận.
+- Lịch tư vấn cố định.
+
+## C3. Kiến trúc phải giữ nguyên
+
+- Cloudflare Pages.
+- Google Apps Script.
+- Google Sheets.
+- Google Drive.
+- Python 3.
+- HTML5.
+- CSS3.
+- JavaScript thuần.
+- CSV.
+- JSON.
+- VietQR.
+
+Không bắt buộc thuê VPS.
+
+Không bắt buộc sử dụng dịch vụ trả phí.
+
+Không bổ sung framework phức tạp nếu không có lý do kỹ thuật chính đáng.
+
+Ưu tiên dễ bảo trì, chi phí thấp và phù hợp với một người vận hành.
+
+## C4. Bảo toàn dữ liệu
+
+Bảo toàn:
+
+- gia.json.
+- products.json.
+- quy-tac.json.
+- CSV quản lý giá.
+- Công thức định giá.
+- Quy tắc trợ giá.
+- Tỷ lệ khấu trừ.
+- 181 tài nguyên ảnh nguồn.
+- Lịch sử báo giá.
+- Sổ tiền.
+- Lịch sử giao dịch.
+- Journal.
+- Lock.
+- Idempotency.
+- Recovery.
+- Các chức năng RC3-A, RC3-B và RC3-C.
+
+Không tự gia hạn giá.
+
+Không tự tạo khuyến mãi.
+
+Không tạo tồn kho giả.
+
+Không tạo đánh giá hoặc lượt mua giả.
+
+---
+
+# PHẦN I. XỬ LÝ TOÀN BỘ KIỂM TOÁN ĐỘC LẬP LẦN 7
+
+## I.1. Khắc phục A12 — CRM ATTRIBUTION DATA LOSS
+
+### Tình huống
+
+Khách tạo phiếu định giá với:
+
+- channel = ZALO.
+- utmCampaign = student-launch.
+- parentId = PH-REF-TEST.
+
+Sau đó khách chỉnh sửa thông tin tình trạng pin hoặc điều kiện máy bằng editor thông thường.
+
+Editor không gửi lại các trường metadata trên.
+
+Backend báo SAVED nhưng các trường nguồn khách hàng bị ghi đè thành chuỗi rỗng.
+
+Lỗi đã được tái hiện trên RC3-B và RC3-C.
+
+### Nguyên nhân
+
+Rà soát Business.gs, đặc biệt:
+
+- leadCreate_.
+- leadUpdate_.
+- Cơ chế hợp nhất dữ liệu.
+- Dữ liệu mặc định khi tính lại báo giá.
+- Metadata do hệ thống quản lý.
+- Cơ chế lưu revision.
+
+### Yêu cầu sửa
+
+Phân loại rõ:
+
+1. Trường khách hàng được phép chỉnh sửa.
+2. Trường hệ thống tự quản lý.
+3. Trường nguồn khách hàng.
+4. Trường CRM nội bộ.
+5. Trường liên kết nghiệp vụ.
+6. Trường lịch sử.
+7. Trường phân quyền.
+
+Sử dụng allowlist đối với những trường khách được phép thay đổi.
+
+Bảo toàn các trường hiện có hoặc tương đương:
+
+- channel.
+- utmCampaign.
+- parentId.
+- createdAt.
+- owner.
+- firstContactAt.
+- adminNote.
+- orderId.
+- Trạng thái CRM.
+- Lịch sử liên hệ.
+- Nguồn khách hàng.
+- Các liên kết hồ sơ hợp lệ.
+
+Không để dữ liệu mặc định ghi đè thông tin đã tồn tại.
+
+Không cho khách tự sửa trường quản trị.
+
+Không cho khách giả mạo nguồn khách hàng thông qua yêu cầu chỉnh sửa thông thường.
+
+Nếu metadata cần thay đổi hợp lệ, phải có quy trình phân quyền và nhật ký tương ứng.
+
+Không sửa đè lịch sử báo giá.
+
+### Kiểm thử A12
+
+Bổ sung tối thiểu:
+
+- Editor không gửi metadata.
+- Editor gửi metadata rỗng.
+- Editor gửi metadata giả mạo.
+- Metadata cũ đã tồn tại.
+- Dữ liệu cũ chưa có metadata.
+- Khách sửa nhiều lần.
+- Hai tab cùng sửa.
+- Chủ shop sửa CRM cùng lúc với khách.
+- Phiếu đã liên kết đơn.
+- Revision xung đột.
+- Mất phản hồi.
+- Retry cùng key.
+- Journal recovery.
+- Quyền truy cập bị thu hồi.
+
+Chạy lại probe-a12.cjs nguyên bản.
+
+## I.2. Khắc phục A13 — INCONSISTENT APPROVED TRADE QUOTE
+
+### Tình huống
+
+Phiếu định giá có:
+
+- eligibilityId = reject.
+- isRejected = true.
+- finalMin = 0.
+- finalMax = 0.
+
+Chủ shop thực hiện duyệt báo giá với giá thu từ 15.000.000 đến 15.200.000 VND.
+
+Backend hiện lưu:
+
+- kind = HELD.
+- status = APPROVED.
+- isRejected = true.
+- eligibilityId = reject.
+- Giá thu dương.
+
+Đây là trạng thái mâu thuẫn giữa điều kiện thu mua và kết quả phê duyệt.
+
+Dữ liệu trên chỉ là fixture giả lập của kiểm toán, không phải giao dịch thật.
+
+### Nguyên nhân
+
+Rà soát:
+
+- approveQuote_ trong Business.gs.
+- TradeIn.gs.
+- Core.gs.
+- quoteMoney.
+- Portal.html.
+- Admin.
+- Cơ chế xác nhận điều kiện máy.
+- Cơ chế lưu lịch sử báo giá.
+
+Không chỉ sao chép báo giá cũ rồi ghi đè số tiền.
+
+### Yêu cầu sửa
+
+Phân biệt:
+
+- Máy đủ điều kiện thu.
+- Máy không đủ điều kiện thu.
+- Máy cần kiểm tra trực tiếp.
+- Máy chưa có giá.
+- Máy dưới ngưỡng định giá.
+- Máy có kết quả kiểm tra thực tế khác khai báo ban đầu.
+
+Không tạo báo giá HELD hoặc APPROVED mâu thuẫn với trạng thái bị từ chối.
+
+Không tự động xóa isRejected để hợp thức hóa việc duyệt.
+
+Không bỏ qua các quy tắc từ chối đối với iCloud, MDM, máy Lock hoặc các tình trạng bị từ chối theo dữ liệu gốc.
+
+Nếu chủ shop kiểm tra trực tiếp và xác nhận điều kiện máy đã khác khai báo ban đầu, phải:
+
+1. Ghi nhận điều kiện mới.
+2. Ghi nhận quyền chủ shop.
+3. Ghi nhận bằng chứng phù hợp.
+4. Tạo revision mới.
+5. Lưu nhật ký.
+6. Tính lại báo giá.
+7. Kiểm tra quy tắc hiện hành.
+8. Thực hiện phê duyệt nếu đủ điều kiện.
+
+Không sửa đè snapshot cũ.
+
+Đối với máy chưa có giá, dưới ngưỡng hoặc cần kiểm tra, chỉ cho xử lý thủ công nếu có cơ chế nghiệp vụ rõ ràng, được phép và không vi phạm quy tắc bắt buộc.
+
+Không phát sinh nghĩa vụ tài chính chỉ từ thao tác duyệt báo giá.
+
+### Kiểm thử A13
+
+Bổ sung:
+
+- Máy đủ điều kiện.
+- Máy bị từ chối.
+- Máy cần kiểm tra.
+- Máy chưa có giá.
+- Máy dưới ngưỡng.
+- Giá thu âm.
+- Khoảng giá không hợp lệ.
+- Báo giá hết hạn.
+- Phiếu đã đóng.
+- Phiếu liên kết đơn.
+- Máy thực tế khác khai báo.
+- Chủ shop sửa điều kiện.
+- Khách sửa cùng lúc với chủ shop duyệt.
+- Hai thao tác đồng thời.
+- Mất phản hồi.
+- Retry.
+- Journal recovery.
+- Bảo toàn lịch sử.
+- Backend, Portal và Admin hiển thị thống nhất.
+
+Chạy lại probe-a13.cjs nguyên bản.
+
+## I.3. Kiểm tra các lỗi trước đây
+
+Không tái phát:
+
+- F18–F21.
+- A01–A02.
+- A05–A11.
+
+Rà soát lại các giới hạn A03 và tài liệu liên quan A04.
+
+Không tuyên bố A03 đã hoàn toàn đạt nếu HTTPS/CORS/CSP thực tế chưa được kiểm tra.
+
+Nếu phát hiện thêm lỗi nghiêm trọng liên quan đến tiền, quyền truy cập, bán trùng, báo giá hoặc mất dữ liệu, phải xử lý trong phạm vi an toàn cần thiết.
+
+Không mở rộng tùy tiện sang chức năng không liên quan.
+
+## I.4. Kiểm thử hồi quy
+
+Bảo toàn toàn bộ 1.840 ca kiểm thử hiện hành.
+
+Bổ sung các ca A12 và A13.
+
+Không xóa assertion.
+
+Không sửa test để hợp thức hóa hành vi sai.
+
+Nếu phải migration fixture, phải lưu:
+
+- Bản gốc.
+- Lý do.
+- Diff.
+- Log trước/sau.
+- Ma trận ánh xạ.
+- Bằng chứng giữ nguyên điều kiện an toàn.
+
+---
+
+# PHẦN II. HOÀN THIỆN RC3-D
+
+## II.1. Quản lý ảnh thực tế từng chiếc
+
+Xây dựng hệ thống quản lý ảnh theo từng chiếc iPhone.
+
+Không chỉ sử dụng ảnh mẫu niêm yết.
+
+Mỗi ảnh cần có:
+
+- Mã ảnh.
+- Mã chiếc.
+- Mã sản phẩm.
+- Loại ảnh.
+- Góc chụp.
+- Ảnh chính hoặc ảnh phụ.
+- Thứ tự.
+- Mô tả.
+- Thời điểm tạo.
+- Trạng thái duyệt.
+- Người duyệt.
+- Thời điểm duyệt.
+- Trạng thái rà soát quyền riêng tư.
+
+Hỗ trợ:
+
+- Mặt trước.
+- Mặt sau.
+- Viền máy.
+- Camera.
+- Vết trầy xước.
+- Khuyết điểm thực tế.
+
+Có giao diện quản trị phù hợp trên điện thoại.
+
+Cho phép thêm, xem trước, sắp xếp, chọn ảnh chính, chỉnh mô tả, duyệt và thu hồi duyệt.
+
+Không bắt chủ shop nhập JSON để quản lý ảnh hằng ngày.
+
+## II.2. Bảo mật hình ảnh
+
+Phân biệt rõ:
+
+- Ảnh minh họa.
+- Ảnh từng chiếc thực tế.
+- Ảnh khách gửi.
+- Ảnh nội bộ.
+- Ảnh chưa duyệt.
+- Ảnh đã duyệt.
+
+Không công khai:
+
+- IMEI đầy đủ.
+- Serial nhạy cảm.
+- Số điện thoại khách hàng.
+- Giấy tờ.
+- Dữ liệu riêng tư.
+- URL Drive nội bộ chưa được phép.
+
+Không tự tạo ảnh máy thật giả.
+
+Không sử dụng ảnh do AI tạo như bằng chứng tình trạng của chiếc máy đang bán.
+
+Khi thu hồi duyệt, không tiếp tục cung cấp ảnh đó qua API hoặc bản dựng mới.
+
+Ghi rõ giới hạn đối với bản sao, cache CDN và ảnh đã được người khác tải trước đó.
+
+## II.3. Hoàn thiện thanh toán
+
+Trang thanh toán phải hiển thị:
+
+- Mã đơn.
+- Sản phẩm.
+- Chiếc máy.
+- Giá đã xác nhận.
+- Giá trị thu cũ nếu có.
+- Trợ giá.
+- Phí giao nhận.
+- Tổng tiền.
+- Nghĩa vụ cọc.
+- Tiền thực nhận.
+- Tiền đã đối soát.
+- Tiền sai lệch.
+- Tiền dư.
+- Số tiền còn phải trả.
+- Nghĩa vụ hoàn tiền.
+- Thời hạn.
+- Trạng thái giữ máy.
+- QR hợp lệ.
+- Hướng dẫn liên hệ.
+
+Không nhầm tiền thực nhận với tiền đủ điều kiện.
+
+Không coi tiền khách báo chuyển là tiền đã nhận.
+
+Không coi giá trị máy thu cũ là tiền mặt.
+
+Không tính tiền chuyển dư thành doanh thu.
+
+Không tự chuyển PAID khi khách nhấn Tôi đã chuyển khoản.
+
+## II.4. Hoàn thiện QR Techcombank
+
+Tôi đã cung cấp ảnh QR nhận tiền chính thức từ Techcombank.
+
+Hãy sử dụng ảnh gốc để đối chiếu với cấu hình hiện tại.
+
+Thực hiện:
+
+1. Giải mã QR bằng công cụ thực tế.
+2. Đối chiếu BIN ngân hàng.
+3. Đối chiếu số tài khoản.
+4. Kiểm tra CRC.
+5. Xác định QR tĩnh hay QR theo giao dịch.
+6. Kiểm tra có số tiền cố định hay không.
+7. Kiểm tra nội dung chuyển khoản.
+8. Đối chiếu với cấu hình website.
+9. Bảo toàn ảnh QR gốc.
+10. Ghi kết quả xác minh.
+
+Nếu ảnh QR không còn truy cập được, báo rõ cần đính kèm lại, không giả tạo kết quả giải mã.
+
+### QR tĩnh
+
+QR do tôi cung cấp dùng làm tài liệu đối chiếu và tài nguyên thanh toán trực tiếp khi đủ điều kiện.
+
+Không hiển thị QR nhận tiền công khai trên các trang có thể khiến khách chuyển tiền khi chưa có giao dịch hợp lệ.
+
+### VietQR theo từng đơn
+
+Tạo QR theo:
+
+- Mã đơn.
+- Mã giao dịch.
+- Nghĩa vụ tài chính hiện hành.
+- Số tiền phải chuyển.
+- Nội dung chuyển khoản.
+- Phiên bản nghĩa vụ.
+- Tài khoản nhận tiền chính thức.
+
+Không tin số tiền do frontend tự gửi.
+
+Backend phải xác nhận dữ liệu trước khi cấp QR.
+
+Kiểm tra CRC và giải mã lại QR được tạo.
+
+### Vòng đời QR
+
+Ẩn hoặc vô hiệu QR không còn phù hợp khi:
+
+- Đơn hết hạn.
+- Đơn hủy.
+- Giá thay đổi.
+- Nghĩa vụ cọc thay đổi.
+- Đã nhận đủ tiền.
+- Phát sinh sai lệch.
+- Quyền truy cập bị thu hồi.
+- Cờ thanh toán tắt.
+
+Không tuyên bố có thể vô hiệu hóa ảnh QR đã được khách chụp hoặc tải về.
+
+Tiền đến muộn từ QR cũ vẫn phải được ghi nhận, đối soát và xử lý đúng Financial Ledger.
+
+Không yêu cầu:
+
+- Mật khẩu ngân hàng.
+- OTP.
+- Smart OTP.
+- PIN.
+- Quyền truy cập tài khoản ngân hàng.
+
+Không thực hiện chuyển tiền hoặc hoàn tiền thật.
+
+Không tuyên bố đã nghiệm thu Techcombank thật chỉ vì giải mã QR thành công.
+
+## II.5. Tra cứu khách hàng
+
+Hoàn thiện tra cứu:
+
+- Phiếu định giá.
+- Lịch sử báo giá.
+- Đơn mua hàng.
+- Giữ máy.
+- Thanh toán.
+- Đối soát.
+- Giao nhận.
+- Hoàn tiền.
+- Đổi trả.
+- Bảo hành.
+- Hỗ trợ.
+
+Phải có quyền truy cập phù hợp.
+
+Không cấp quyền chỉ dựa trên mã hồ sơ dễ đoán hoặc số điện thoại.
+
+Không để lộ dữ liệu khách khác.
+
+Không công khai giá vốn, lợi nhuận, ghi chú nội bộ, tokenHash hoặc thông tin quản trị.
+
+Kiểm tra truy cập chéo hồ sơ, thu hồi quyền và replay.
+
+## II.6. Hỗ trợ và bảo hành phía khách hàng
+
+Khách có thể gửi yêu cầu:
+
+- Tư vấn.
+- Giao nhận.
+- Thanh toán.
+- Hủy đơn.
+- Đổi trả.
+- Bảo hành.
+- Khiếu nại.
+- Quyền riêng tư.
+
+Mỗi yêu cầu cần có mã, trạng thái, lịch sử và bước tiếp theo.
+
+Không coi việc gửi yêu cầu là chủ shop đã chấp thuận.
+
+Không tự xác nhận máy đã được giao hoặc trả về.
+
+Không tự hoàn tiền.
+
+Không tự thay đổi tồn kho.
+
+Không tái phát A08.
+
+Chính sách chưa được tôi duyệt phải hiển thị đúng trạng thái chưa công bố.
+
+---
+
+# PHẦN III. XÂY DỰNG LOGO CHÍNH THỨC CHUNG TÍN APPLE
+
+## III.1. Mục tiêu
+
+Tôi muốn một logo có chất lượng nhận diện cao cấp, riêng biệt, hiện đại và phù hợp với cửa hàng kinh doanh iPhone.
+
+Định hướng:
+
+PREMIUM — MINIMALIST — TECHNOLOGY — TRUST — LUXURY RETAIL.
+
+Logo phải thể hiện:
+
+- Uy tín.
+- Trung thực.
+- Chuyên nghiệp.
+- Chất lượng.
+- Công nghệ.
+- Tính hiện đại.
+- Khả năng ghi nhớ.
+- Khả năng sử dụng lâu dài.
+
+## III.2. Nghiên cứu thương hiệu
+
+Nghiên cứu các nguyên tắc thiết kế nhận diện trong ngành bán lẻ công nghệ và thương mại điện tử.
+
+Tham khảo phong cách cao cấp để học nguyên tắc bố cục, typography, tỷ lệ và màu sắc.
+
+Không sao chép thương hiệu khác.
+
+Không sao chép logo quả táo cắn dở của Apple.
+
+Không tạo logo gây hiểu nhầm đây là Apple Store chính thức hoặc đại lý Apple được ủy quyền.
+
+Rà soát sơ bộ rủi ro nhãn hiệu đối với cả tên và biểu tượng.
+
+Không khẳng định thương hiệu đã được bảo hộ nếu chưa có xác minh đầy đủ.
+
+## III.3. Phong cách thiết kế
+
+Màu tham khảo:
+
+- Đen.
+- Than chì.
+- Đỏ rượu vang.
+- Vàng champagne.
+- Trắng ngà.
+- Bạc titanium.
+
+Ưu tiên thiết kế:
+
+- Tối giản.
+- Cân đối.
+- Đường nét rõ ràng.
+- Nhận diện tốt ở kích thước nhỏ.
+- Dễ in.
+- Dễ sử dụng trên điện thoại.
+- Phù hợp nền sáng và tối.
+
+Không lạm dụng hiệu ứng 3D, gradient, ánh sáng neon hoặc viền vàng.
+
+## III.4. Sáu phương án logo
+
+Tạo tối thiểu sáu phương án thực tế:
+
+### Concept 01 — CT Monogram
+
+Kết hợp chữ C và T thành biểu tượng riêng.
+
+### Concept 02 — Luxury Technology
+
+Sử dụng hình học tối giản và tỷ lệ tinh tế.
+
+### Concept 03 — Trust & Quality
+
+Truyền tải uy tín, chất lượng và sự tin cậy.
+
+### Concept 04 — Modern Retail
+
+Trẻ trung, hiện đại, phù hợp khách hàng phổ thông và sinh viên.
+
+### Concept 05 — Signature Wordmark
+
+Tập trung vào typography CHUNG TÍN APPLE.
+
+### Concept 06 — Creative Brand Symbol
+
+Chủ động sáng tạo một biểu tượng có bản sắc riêng.
+
+Phải tạo hình ảnh thiết kế thực tế nếu công cụ hỗ trợ.
+
+Không chỉ viết mô tả.
+
+Không lặp lại nhiều phương án gần như giống nhau.
+
+## III.5. Đánh giá và đề xuất lựa chọn
+
+Đánh giá theo:
+
+- Độ nhận diện.
+- Tính độc đáo.
+- Tính cao cấp.
+- Khả năng ghi nhớ.
+- Khả năng đọc.
+- Khả năng sử dụng trên website.
+- Khả năng in.
+- Khả năng sử dụng làm favicon.
+- Khả năng sử dụng trên TikTok.
+- Khả năng sử dụng trên Zalo.
+- Khả năng mở rộng thương hiệu.
+- Rủi ro gây nhầm lẫn.
+
+Đề xuất phương án tốt nhất và giải thích.
+
+Không tự công bố logo chính thức trước khi tôi chọn.
+
+## III.6. Bộ nhận diện thương hiệu
+
+Sau khi tôi chọn phương án, hoàn thiện:
+
+- Logo ngang.
+- Logo dọc.
+- Logo vuông.
+- Logo biểu tượng.
+- Logo nền trong suốt.
+- Logo nền đen.
+- Logo nền trắng.
+- Logo đơn sắc.
+- Favicon.
+- App icon.
+- Ảnh đại diện Zalo.
+- Ảnh đại diện TikTok.
+- Ảnh đại diện Facebook.
+- Ảnh bìa.
+- Watermark ảnh sản phẩm.
+- Logo phiếu định giá.
+- Logo phiếu bảo hành.
+- Logo tài liệu.
+- Logo website.
+
+Định dạng:
+
+- PNG.
+- WEBP.
+- SVG vector thực sự nếu công cụ hỗ trợ.
+
+Không đổi tên tệp raster thành SVG để giả lập vector.
+
+## III.7. Brand Guidelines
+
+Xây dựng tài liệu:
+
+- Ý nghĩa biểu tượng.
+- Màu sắc HEX và RGB.
+- Typography.
+- Khoảng cách an toàn.
+- Kích thước tối thiểu.
+- Quy tắc sử dụng nền.
+- Quy tắc đặt logo.
+- Quy tắc hình ảnh.
+- Product card.
+- Header.
+- Footer.
+- Button.
+- Icon.
+- Social media.
+
+Đề xuất tối thiểu 15 slogan.
+
+Ưu tiên slogan truyền tải uy tín, chất lượng và sự minh bạch.
+
+Không sử dụng tuyên bố không có bằng chứng như rẻ nhất Việt Nam, số một thị trường hoặc Apple chính hãng được ủy quyền.
+
+---
+
+# PHẦN IV. NGHIÊN CỨU CHÍNH SÁCH THƯƠNG MẠI VÀ PHÁP LUẬT
+
+Trước khi xây dựng chính sách chính thức, hãy nghiên cứu thông tin hiện hành tại Việt Nam.
+
+Tham khảo chính sách công khai của:
+
+- Thế Giới Di Động.
+- FPT Shop.
+- CellphoneS.
+- Di Động Việt.
+- 24hStore.
+- MobileCity.
+- Clickbuy.
+- XTmobile.
+- Apple.
+- Các cửa hàng iPhone uy tín khác.
+
+Đối chiếu văn bản pháp luật hiện hành liên quan đến:
+
+- Bảo vệ quyền lợi người tiêu dùng.
+- Thương mại điện tử.
+- Giao dịch từ xa.
+- Đặt cọc.
+- Trả trước.
+- Bảo hành.
+- Đổi trả.
+- Hoàn tiền.
+- Công bố thông tin hàng hóa.
+- Bảo vệ dữ liệu cá nhân.
+- Trách nhiệm người bán.
+- Khiếu nại.
+- Giao nhận.
+- Nghĩa vụ công bố thông tin kinh doanh.
+
+Ưu tiên nguồn chính thức.
+
+Ghi:
+
+- Tên nguồn.
+- Đường dẫn.
+- Ngày kiểm tra.
+- Ngày hiệu lực văn bản nếu có.
+- Phạm vi áp dụng.
+- Những vấn đề chưa thể xác minh.
+
+Không sử dụng văn bản hết hiệu lực như quy định hiện hành.
+
+Không sao chép nguyên văn chính sách đối thủ.
+
+Không đánh đồng chính sách tự nguyện của cửa hàng khác với nghĩa vụ pháp lý bắt buộc.
+
+Không mặc định tôi có đủ vốn và nhân lực như chuỗi bán lẻ lớn.
+
+---
+
+# PHẦN V. CHÍNH SÁCH BẢO HÀNH MÁY MỚI VÀ MÁY CŨ
+
+## V.1. Phân loại sản phẩm
+
+Xây dựng chính sách riêng cho:
+
+- iPhone mới nguyên seal.
+- iPhone mới đã kích hoạt.
+- iPhone còn bảo hành Apple.
+- iPhone hết bảo hành Apple.
+- iPhone đã qua sử dụng.
+- iPhone đã thay pin.
+- iPhone đã thay màn hình.
+- iPhone từng sửa chữa và đã được công bố.
+- Máy có tình trạng đặc biệt.
+- Phụ kiện nếu có kinh doanh.
+
+Không tự gán tình trạng chưa được xác minh.
+
+## V.2. Phân tích thời hạn bảo hành
+
+Nghiên cứu phạm vi và thời hạn phù hợp đối với:
+
+- Mainboard.
+- Màn hình.
+- Cảm ứng.
+- Pin.
+- Camera.
+- Face ID.
+- True Tone.
+- Loa.
+- Micro.
+- Sóng.
+- Wi-Fi.
+- Bluetooth.
+- Cổng sạc.
+- Nút chức năng.
+- Linh kiện đã thay.
+- Phụ kiện.
+
+So sánh ba phương án:
+
+A. Bảo toàn vốn trong giai đoạn khởi nghiệp.
+
+B. Cân bằng quyền lợi khách hàng và chi phí.
+
+C. Nâng cao khả năng cạnh tranh khi có nguồn vốn ổn định.
+
+Đánh giá các mức bảo hành 1 tháng, 3 tháng, 6 tháng, 12 tháng hoặc mức khác phù hợp với từng nhóm sản phẩm.
+
+Các mức trên chỉ là phương án nghiên cứu, không phải cam kết đã được tôi duyệt.
+
+## V.3. Phạm vi bảo hành
+
+Phân biệt:
+
+- Lỗi có sẵn.
+- Lỗi kỹ thuật.
+- Lỗi phát sinh trong sử dụng bình thường.
+- Hao mòn tự nhiên.
+- Va đập.
+- Vào nước.
+- Tác động từ bên ngoài.
+- Tự ý sửa chữa.
+- Thay đổi linh kiện.
+- Lỗi chưa xác định nguyên nhân.
+
+Không xây dựng điều khoản từ chối bảo hành quá rộng hoặc trái pháp luật.
+
+Không tự suy đoán lỗi thuộc về khách.
+
+Phải có quy trình kiểm tra và giải thích kết quả.
+
+## V.4. Bảo hành từ kho sỉ
+
+Liệt kê những thông tin tôi cần xác nhận với từng nhà cung cấp:
+
+- Thời hạn bảo hành.
+- Phạm vi bảo hành.
+- Bao test.
+- Đổi lỗi.
+- Lỗi main.
+- Lỗi màn hình.
+- Lỗi pin.
+- Face ID.
+- Máy đã thay linh kiện.
+- Thời gian xử lý.
+- Chi phí vận chuyển.
+- Điều kiện từ chối.
+- Quy trình tiếp nhận.
+- Khả năng hoàn tiền hoặc đổi máy.
+
+Không tự bịa chính sách của kho sỉ.
+
+Không coi việc kho sỉ từ chối bảo hành là lý do đương nhiên để người bán từ chối trách nhiệm với khách hàng.
+
+Phân tích khoản dự phòng cần thiết nếu kho không hỗ trợ.
+
+## V.5. Quy trình bảo hành
+
+Thiết kế từ đầu đến cuối:
+
+Tra cứu → Gửi yêu cầu → Tiếp nhận → Kiểm tra điều kiện → Nhận đúng chiếc → Ghi tình trạng → Kiểm tra lỗi → Làm việc với nhà cung cấp → Đề xuất phương án → Xử lý → Bàn giao → Lưu lịch sử.
+
+Đề xuất thời gian phản hồi và xử lý phù hợp khả năng thực tế và nghĩa vụ pháp lý.
+
+Tạo:
+
+- Chính sách đầy đủ.
+- Bản tóm tắt trên trang sản phẩm.
+- FAQ.
+- Checklist tiếp nhận.
+- Mẫu biên nhận.
+- Mẫu thông báo tiến độ.
+- Hướng dẫn nội bộ.
+
+---
+
+# PHẦN VI. CHÍNH SÁCH ĐẶT CỌC VÀ GIỮ MÁY
+
+## VI.1. Mô hình nguồn hàng
+
+Phân biệt:
+
+- Máy thực sự thuộc kho CHUNG TÍN APPLE.
+- Máy được kho sỉ xác nhận còn hàng.
+- Máy đang chờ xác nhận.
+- Máy đang chờ nhập.
+- Máy được nhà cung cấp giữ.
+- Máy không còn hàng.
+
+Không coi hàng tại kho sỉ là tồn kho của tôi.
+
+Không đưa máy chưa xác minh lên website với trạng thái có sẵn.
+
+Không cho khách thanh toán chỉ vì sản phẩm có trong danh mục.
+
+## VI.2. Nghiên cứu mức đặt cọc
+
+Phân tích:
+
+- Không cọc.
+- Cọc cố định.
+- Cọc theo tỷ lệ.
+- Cọc theo rủi ro nhập máy.
+- Cọc theo loại nguồn hàng.
+- Cọc đối với máy đặt riêng.
+
+Mô phỏng các mức:
+
+- 200.000 VND.
+- 300.000 VND.
+- 500.000 VND.
+- 1.000.000 VND.
+- 2.000.000 VND.
+- 5% giá trị đơn.
+- 10% giá trị đơn.
+
+Phân tích với giá máy:
+
+5 triệu, 8 triệu, 10 triệu, 15 triệu, 20 triệu, 25 triệu, 30 triệu và 40 triệu đồng.
+
+Tính:
+
+- Vốn cần bỏ ra.
+- Khoản tiền còn thiếu.
+- Chi phí nhập máy.
+- Rủi ro khách hủy.
+- Rủi ro kho giao sai.
+- Nghĩa vụ hoàn tiền.
+- Khả năng thanh toán của cửa hàng.
+
+Không coi tiền cọc của khách là lợi nhuận hoặc vốn tự do sử dụng.
+
+## VI.3. Thời gian giữ máy
+
+Đề xuất thời hạn riêng cho:
+
+- Giữ máy chưa cọc.
+- Giữ máy đã cọc.
+- Máy có sẵn.
+- Máy đặt từ kho.
+- Máy đặt riêng.
+- Khách đã đặt lịch.
+- Khách cần gia hạn.
+
+Phân biệt thời hạn thanh toán cọc và thời hạn giữ máy sau khi cọc hợp lệ.
+
+Không giữ máy vô thời hạn.
+
+Không tự gia hạn.
+
+## VI.4. Ma trận xử lý tiền cọc
+
+Phân tích:
+
+- Khách đổi ý.
+- Khách hủy trước nhập.
+- Khách hủy sau nhập.
+- Khách không đến nhận.
+- Khách đến trễ.
+- Khách muốn đổi máy.
+- Shop không tìm được hàng.
+- Kho sỉ hết hàng.
+- Kho giao sai máy.
+- Máy khác mô tả.
+- Giá thay đổi.
+- Shop chủ động hủy.
+- Khách chuyển thiếu.
+- Khách chuyển thừa.
+- Khách chuyển sai nội dung.
+- Tiền đến sau khi hết hạn.
+
+Phân biệt đặt cọc và trả trước theo căn cứ pháp lý.
+
+Không mặc định mọi trường hợp khách hủy đều mất cọc.
+
+Không mặc định shop được giữ cọc nếu không giao đúng sản phẩm.
+
+Nếu phát sinh quyền giữ cọc, hoàn cọc, phạt cọc hoặc bồi thường, phải giải thích căn cứ, điều kiện và sự thỏa thuận cần thiết.
+
+Không tự đặt ra khoản khấu trừ bất hợp lý.
+
+## VI.5. Tích hợp Financial Ledger
+
+Chính sách phải tương thích với:
+
+- Tiền thực nhận.
+- Tiền đủ điều kiện.
+- Nghĩa vụ cọc.
+- Tiền sai lệch.
+- Tiền thừa.
+- Tiền cần hoàn.
+- Tiền đã hoàn.
+- Hết hạn giữ máy.
+- QR theo đơn.
+- Lock.
+- Journal.
+- Idempotency.
+- Recovery.
+
+Không tái phát A05–A13 hoặc F18–F21.
+
+---
+
+# PHẦN VII. CHÍNH SÁCH ĐỔI TRẢ VÀ HOÀN TIỀN
+
+## VII.1. Phân loại trường hợp
+
+Xây dựng chính sách phù hợp cho:
+
+- Máy mới.
+- Máy đã kích hoạt.
+- Máy cũ.
+- Máy lỗi kỹ thuật.
+- Máy không đúng mô tả.
+- Sai dung lượng.
+- Sai màu.
+- Pin khác cam kết.
+- Linh kiện khác công bố.
+- Máy phát sinh lỗi.
+- Khách đổi nhu cầu.
+- Giao dịch thu cũ đổi mới.
+
+## VII.2. Thời hạn đổi trả
+
+Nghiên cứu các phương án:
+
+- 3 ngày.
+- 7 ngày.
+- 15 ngày.
+- 30 ngày.
+- Các thời hạn khác có căn cứ.
+
+Phân biệt đổi trả do lỗi sản phẩm, không đúng cam kết và đổi do khách thay đổi nhu cầu.
+
+Không mặc định tất cả trường hợp có cùng thời hạn.
+
+Không tự áp dụng chính sách nếu chưa đánh giá pháp luật và khả năng tài chính.
+
+## VII.3. Điều kiện đổi trả
+
+Xây dựng điều kiện minh bạch về:
+
+- Đúng đơn.
+- Đúng chiếc.
+- Tình trạng vật lý.
+- Linh kiện.
+- Phụ kiện.
+- Lịch sử sửa chữa.
+- Tài khoản Apple.
+- Dữ liệu cá nhân.
+- Kết quả kiểm tra.
+
+Không yêu cầu mật khẩu Apple ID.
+
+Hướng dẫn khách tự sao lưu, đăng xuất và bảo vệ dữ liệu.
+
+Không sử dụng thiếu hộp hoặc phụ kiện để tự động loại bỏ mọi quyền lợi hợp pháp.
+
+## VII.4. Hoàn tiền
+
+Phân biệt:
+
+- Hoàn toàn bộ.
+- Hoàn một phần.
+- Hoàn cọc.
+- Hoàn tiền chuyển thừa.
+- Hoàn tiền chuyển nhầm.
+- Hoàn tiền sai lệch.
+- Hoàn do không giao được hàng.
+- Hoàn do sản phẩm không đúng cam kết.
+- Hoàn do đổi trả được chấp thuận.
+
+Tách nghĩa vụ hoàn trả máy khỏi nghĩa vụ hoàn khoản dư hoặc sai lệch.
+
+Đề xuất thời hạn xử lý phù hợp.
+
+Không thu phí hoàn tiền vô lý.
+
+Không ghi REFUNDED nếu chưa có bằng chứng thực hiện hoàn tiền.
+
+Không tự hoàn tiền qua ngân hàng.
+
+## VII.5. Đổi sang sản phẩm khác
+
+Xử lý:
+
+- Đổi máy cùng giá.
+- Đổi máy giá cao hơn.
+- Đổi máy giá thấp hơn.
+- Đổi do lỗi.
+- Đổi do thay đổi nhu cầu.
+- Đổi trong giao dịch thu cũ đổi mới.
+
+Phải giữ lịch sử giao dịch.
+
+Không sửa đè sổ tiền.
+
+Không làm mất quan hệ giữa đơn cũ, đơn mới và chiếc máy.
+
+Máy trả về phải được kiểm tra thực tế trước khi chuyển READY.
+
+---
+
+# PHẦN VIII. KHU VỰC GIAO NHẬN VÀ PHÍ GIAO HÀNG
+
+## VIII.1. Nghiên cứu các đơn vị vận chuyển
+
+Nghiên cứu những dịch vụ hiện hành của:
+
+- GrabExpress.
+- Ahamove.
+- Lalamove.
+- Giao Hàng Nhanh.
+- Giao Hàng Tiết Kiệm.
+- Viettel Post.
+- VNPost.
+- J&T Express.
+- Các đơn vị phù hợp khác.
+
+Kiểm tra từ nguồn chính thức:
+
+- Khu vực hoạt động.
+- Cước phí.
+- Phụ phí.
+- Giao nhanh.
+- Giao trong ngày.
+- Giao liên tỉnh.
+- COD.
+- Khai giá.
+- Bảo hiểm.
+- Giới hạn giá trị hàng.
+- Điều kiện vận chuyển điện thoại.
+- Điều kiện thiết bị có pin lithium.
+- Đồng kiểm.
+- Trách nhiệm khi thất lạc.
+- Chính sách đền bù.
+- Quy trình khiếu nại.
+
+Ghi ngày kiểm tra nguồn.
+
+Không sử dụng giá cước cũ như giá hiện hành.
+
+Không giả định tất cả đơn vị nhận vận chuyển iPhone giá trị cao hoặc bồi thường toàn bộ.
+
+## VIII.2. Phân vùng giao nhận
+
+Đề xuất:
+
+### Vùng A — Khu vực gần
+
+Làng Đại học và các địa bàn lân cận phù hợp với hoạt động thực tế của tôi.
+
+### Vùng B — Khu vực phía Đông TP.HCM
+
+Các địa bàn thuận tiện cho giao nhận trực tiếp hoặc giao hàng nhanh.
+
+### Vùng C — TP.HCM mở rộng
+
+Phục vụ khi có phương thức giao nhận phù hợp.
+
+### Vùng D — Liên tỉnh
+
+Chỉ triển khai khi đã đánh giá đủ điều kiện an toàn và bảo hiểm.
+
+Đối chiếu tên đơn vị hành chính hiện hành.
+
+Không tự cam kết giao hàng toàn quốc.
+
+Không giả định chính xác địa điểm xuất phát khi tôi chưa cung cấp.
+
+## VIII.3. Phân tích phí giao hàng
+
+So sánh:
+
+A. Khách trả theo cước thực tế.
+
+B. Shop hỗ trợ một phần phí.
+
+C. Miễn phí trong phạm vi gần.
+
+D. Phí cố định theo vùng.
+
+E. Phí theo khoảng cách.
+
+F. Miễn phí theo giá trị đơn.
+
+G. Báo phí trước khi chốt đơn.
+
+H. Kết hợp các phương án.
+
+Mô phỏng theo khoảng cách:
+
+- 0–2 km.
+- 2–5 km.
+- 5–10 km.
+- 10–15 km.
+- 15–25 km.
+- Trên 25 km.
+- Liên tỉnh.
+
+Phân tích với đơn hàng từ 5 triệu đến 40 triệu đồng.
+
+Không tự công bố phí chính thức khi chưa biết điểm xuất phát, điểm đến, phương thức giao và điều kiện vận chuyển.
+
+Nếu phí chưa được xác định, website phải hiển thị cần xác nhận phí, không mặc định bằng 0.
+
+## VIII.4. Phương thức giao nhận
+
+So sánh:
+
+- Chủ shop giao trực tiếp.
+- Khách đến điểm hẹn.
+- Giao dịch tại địa điểm công cộng.
+- Giao nhanh bên thứ ba.
+- Giao liên tỉnh.
+- COD một phần.
+- COD toàn bộ.
+- Không COD.
+
+Phân tích:
+
+- Chi phí.
+- Thời gian.
+- An toàn.
+- Vốn lưu động.
+- Rủi ro khách không nhận.
+- Rủi ro mất hàng.
+- Thời gian nhận tiền COD.
+- Chi phí giao lại.
+- Khả năng kiểm tra máy.
+- Giới hạn bồi thường.
+
+Đề xuất phương án phù hợp nhất với nguồn vốn 15 triệu đồng.
+
+## VIII.5. Giao iPhone giá trị cao
+
+Xây dựng quy trình:
+
+1. Xác minh đúng chiếc.
+2. Ghi nhận tình trạng.
+3. Kiểm tra chức năng.
+4. Chụp bằng chứng phù hợp.
+5. Đóng gói chống va đập.
+6. Niêm phong.
+7. Khai giá nếu được hỗ trợ.
+8. Chọn đơn vị vận chuyển đủ điều kiện.
+9. Lưu mã vận chuyển.
+10. Theo dõi.
+11. Xác nhận giao.
+12. Xử lý sự cố.
+
+Không công khai IMEI đầy đủ hoặc thông tin khách hàng.
+
+Không giao khi chưa đạt điều kiện thanh toán hoặc COD được xác nhận.
+
+## VIII.6. Tình huống phát sinh
+
+Xây dựng ma trận:
+
+- Khách đổi địa chỉ.
+- Khách hủy giao.
+- Khách đến trễ.
+- Khách không nghe máy.
+- Khách từ chối nhận.
+- Phí tăng.
+- Giao lại.
+- Giao chậm.
+- Giao sai.
+- Thất lạc.
+- Hư hỏng.
+- Đơn hoàn về.
+
+Phân biệt trách nhiệm của khách, người bán và đơn vị vận chuyển.
+
+Không tự chuyển toàn bộ trách nhiệm của người bán sang khách hàng.
+
+Tất cả khoản phí phải được xác nhận trước khi chốt giao dịch.
+
+---
+
+# PHẦN IX. ĐỊA ĐIỂM GIAO DỊCH
+
+## IX.1. Phân tích mô hình
+
+So sánh:
+
+- Kinh doanh online hoàn toàn.
+- Giao dịch theo lịch hẹn.
+- Gặp khách tại địa điểm công cộng.
+- Gặp tại quán cà phê phù hợp.
+- Giao nhận gần trường đại học.
+- Giao nhận tại đối tác có thỏa thuận.
+- Thuê điểm giao dịch.
+- Thuê mặt bằng cửa hàng.
+
+Đánh giá:
+
+- Chi phí.
+- Sự tin tưởng.
+- An toàn.
+- Tính thuận tiện.
+- Khả năng kiểm tra máy.
+- Khả năng vận hành một người.
+- Ảnh hưởng vốn lưu động.
+
+Ưu tiên phương án không cần thuê mặt bằng trong giai đoạn đầu nếu phù hợp.
+
+## IX.2. Nghiên cứu địa điểm
+
+Nghiên cứu các khu vực có thể phù hợp:
+
+- Làng Đại học.
+- Các trường đại học.
+- Ký túc xá.
+- Khu dân cư lân cận.
+- Khu vực Linh Trung.
+- Khu vực Linh Xuân.
+- Khu vực Dĩ An trước đây.
+- Các địa bàn thuận tiện khác.
+
+Nếu đề xuất địa điểm cụ thể, phải xác minh:
+
+- Địa điểm thực sự tồn tại.
+- Địa chỉ hiện hành.
+- Khả năng tiếp cận.
+- Chỗ gửi xe.
+- Điều kiện gặp mặt.
+- Giờ hoạt động nếu có.
+- Quy định sử dụng địa điểm.
+- Tính an toàn.
+
+Không tự công bố trường học, quán cà phê, kho đối tác hoặc địa điểm công cộng là cửa hàng hay chi nhánh của CHUNG TÍN APPLE.
+
+Không công bố địa chỉ nhà riêng hoặc lịch trình cá nhân.
+
+## IX.3. Quy trình đặt lịch
+
+Khách chọn máy → Tư vấn → Xác minh nguồn hàng → Chốt thông tin → Thống nhất lịch → Xác nhận địa điểm → Chuẩn bị máy → Kiểm tra trực tiếp → Thanh toán → Bàn giao → Bảo hành.
+
+Mỗi lịch hẹn cần:
+
+- Mã lịch.
+- Mã hồ sơ.
+- Khách hàng.
+- Sản phẩm.
+- Chiếc máy nếu đã xác định.
+- Ngày.
+- Khung giờ.
+- Địa điểm.
+- Trạng thái.
+- Ghi chú.
+- Xác nhận của chủ shop.
+- Xác nhận của khách.
+
+Có hỗ trợ đổi lịch và hủy lịch.
+
+Không tự xác nhận lịch khi chủ shop chưa đồng ý.
+
+## IX.4. Checklist kiểm tra máy tại điểm hẹn
+
+Xây dựng checklist:
+
+- Ngoại hình.
+- Màn hình.
+- Cảm ứng.
+- Pin.
+- Camera.
+- Face ID.
+- True Tone.
+- Loa.
+- Micro.
+- Sóng.
+- Wi-Fi.
+- Bluetooth.
+- Cổng sạc.
+- Nút chức năng.
+- Khóa kích hoạt.
+- Linh kiện nếu thiết bị hỗ trợ kiểm tra.
+- Bảo hành.
+- Phụ kiện.
+- Đối chiếu đúng chiếc.
+
+Không tuyên bố kiểm tra đơn giản có thể chứng minh tuyệt đối máy chưa từng sửa chữa.
+
+---
+
+# PHẦN X. GIỜ TƯ VẤN VÀ THỜI GIAN HOẠT ĐỘNG
+
+## X.1. Bối cảnh
+
+Tôi đang là sinh viên và có lịch học.
+
+Không tự giả định giờ học của tôi.
+
+Không mặc định chủ shop tư vấn trực tiếp 24/7.
+
+Phân biệt:
+
+- Website có thể truy cập.
+- Thời gian tiếp nhận yêu cầu khi tính năng được bật.
+- Thời gian tư vấn.
+- Thời gian gọi điện.
+- Thời gian phản hồi.
+- Thời gian giao nhận.
+- Thời gian hẹn kiểm tra máy.
+- Thời gian đối soát.
+- Thời gian bảo hành.
+
+## X.2. Ba phương án lịch hoạt động
+
+### Phương án A — Sinh viên bận lịch học
+
+Ưu tiên tư vấn ngoài giờ học, giao dịch theo lịch hẹn.
+
+### Phương án B — Cân bằng
+
+Phân bổ thời gian tư vấn sáng, trưa, tối.
+
+### Phương án C — Chuyên nghiệp
+
+Áp dụng khi đã có đủ thời gian hoặc nhân sự.
+
+Đối với mỗi phương án, xây dựng lịch:
+
+- Thứ Hai đến Thứ Sáu.
+- Thứ Bảy.
+- Chủ Nhật.
+- Ngày lễ.
+- Khung giờ nghỉ.
+- Khung giờ giao nhận.
+
+Đề xuất phương án phù hợp nhất.
+
+Không tự công bố giờ tư vấn chính thức trước khi tôi xác nhận lịch thực tế.
+
+## X.3. Cam kết phản hồi
+
+Đề xuất thời gian phản hồi đối với:
+
+- Zalo.
+- Cuộc gọi.
+- Tư vấn sản phẩm.
+- Báo giá.
+- Xác minh tồn kho.
+- Đặt lịch.
+- Thanh toán.
+- Bảo hành.
+- Khiếu nại.
+- Hoàn tiền.
+
+Phân biệt mục tiêu phục vụ tự nguyện và nghĩa vụ có thời hạn pháp lý.
+
+Không tạo cam kết vượt khả năng thực tế.
+
+## X.4. Mẫu tin nhắn khách hàng
+
+Soạn đầy đủ mẫu:
+
+- Chào khách mới.
+- Tư vấn iPhone.
+- Ngoài giờ tư vấn.
+- Đang trong giờ học.
+- Đang xác nhận nguồn hàng.
+- Máy còn hàng.
+- Máy hết hàng.
+- Báo phí giao hàng.
+- Xác nhận lịch hẹn.
+- Nhắc lịch.
+- Xác nhận đặt cọc.
+- Chờ đối soát.
+- Thông báo giao hàng.
+- Thông báo giao chậm.
+- Tiếp nhận bảo hành.
+- Thông báo hoàn tiền.
+- Cảm ơn sau bán.
+
+Viết bằng tiếng Việt chuyên nghiệp, thân thiện, rõ ràng và phù hợp khách hàng trẻ.
+
+Không tạo thông báo đã nhận tiền khi chưa có đối soát.
+
+Không tuyên bố Zalo đã được tự động hóa nếu chưa có API và quyền hợp lệ.
+
+---
+
+# PHẦN XI. PHÂN TÍCH TÀI CHÍNH VÀ MÔ HÌNH VẬN HÀNH
+
+Sử dụng vốn giả định ban đầu 15.000.000 VND.
+
+Xây dựng bảng mô phỏng đối với:
+
+- Một đơn giá 5 triệu.
+- Một đơn giá 10 triệu.
+- Một đơn giá 15 triệu.
+- Một đơn giá 20 triệu.
+- Một đơn giá 30 triệu.
+- Nhiều đơn cùng lúc.
+- Khách hủy sau khi nhập.
+- Kho không giao được hàng.
+- Kho giao sai máy.
+- Giá thị trường giảm.
+- Máy phát sinh bảo hành.
+- Hai máy cùng bảo hành.
+- Khách yêu cầu hoàn toàn bộ.
+- Giao hàng thất bại.
+- COD bị từ chối.
+- Thất lạc hàng.
+- Shop hỗ trợ phí giao.
+- Shop miễn phí giao.
+- Thuê mặt bằng.
+- Không thuê mặt bằng.
+
+Tính:
+
+- Doanh thu.
+- Giá vốn.
+- Lợi nhuận gộp.
+- Chi phí vận chuyển.
+- Chi phí đóng gói.
+- Chi phí bảo hành.
+- Chi phí đổi trả.
+- Chi phí đi lại.
+- Chi phí hoạt động.
+- Khoản dự phòng.
+- Nghĩa vụ hoàn tiền.
+- Vốn lưu động còn lại.
+- Rủi ro thiếu tiền mặt.
+
+Đề xuất:
+
+- Mức vốn tối thiểu cần giữ lại.
+- Khoản dự phòng bảo hành.
+- Khoản dự phòng hoàn tiền.
+- Giới hạn nhận đơn đồng thời.
+- Điều kiện nhập máy.
+- Điều kiện chấp nhận COD.
+- Điều kiện miễn phí giao hàng.
+- Giai đoạn phù hợp để mở rộng.
+
+Không bịa tỷ lệ lỗi, tỷ lệ hủy hoặc doanh thu thực tế.
+
+Mọi số liệu giả định phải được ghi rõ và có thể thay đổi để tôi tự mô phỏng.
+
+---
+
+# PHẦN XII. XÂY DỰNG HỒ SƠ KINH DOANH TẬP TRUNG
+
+Tạo BUSINESS-PROFILE.json hoặc cơ chế cấu hình tập trung phù hợp với kiến trúc hiện có.
+
+Mỗi trường phải có trạng thái xác minh và phê duyệt.
+
+Hồ sơ gồm:
+
+## 1. Nhận diện
+
+- Tên thương hiệu.
+- Logo.
+- Slogan.
+- Màu sắc.
+- Typography.
+- Favicon.
+
+## 2. Liên hệ
+
+- Hotline.
+- Zalo.
+- TikTok nếu đã được cung cấp.
+- Facebook nếu đã được cung cấp.
+- Kênh hỗ trợ.
+
+## 3. Thanh toán
+
+- Ngân hàng.
+- BIN.
+- Tài khoản nhận tiền.
+- Người thụ hưởng.
+- QR tĩnh.
+- Cơ chế VietQR theo đơn.
+- Trạng thái xác minh.
+- Trạng thái kích hoạt.
+
+## 4. Bảo hành
+
+- Loại máy.
+- Thời hạn.
+- Phạm vi.
+- Điều kiện.
+- Quy trình.
+- Phiên bản chính sách.
+
+## 5. Đặt cọc
+
+- Loại nguồn hàng.
+- Mức cọc.
+- Thời hạn thanh toán.
+- Thời hạn giữ máy.
+- Điều kiện hoàn cọc.
+- Phiên bản chính sách.
+
+## 6. Đổi trả
+
+- Thời hạn.
+- Điều kiện.
+- Hình thức đổi.
+- Hình thức hoàn.
+- Quy trình.
+- Phiên bản.
+
+## 7. Giao nhận
+
+- Khu vực.
+- Phương thức.
+- Bảng phí.
+- Điều kiện hỗ trợ phí.
+- COD.
+- Đơn vị vận chuyển.
+- Trạng thái xác minh.
+
+## 8. Địa điểm
+
+- Mô hình online.
+- Giao dịch theo lịch.
+- Điểm hẹn.
+- Địa chỉ kinh doanh nếu được xác nhận.
+
+## 9. Giờ tư vấn
+
+- Ngày hoạt động.
+- Giờ bắt đầu.
+- Giờ kết thúc.
+- Khung giờ nghỉ.
+- Ngày lễ.
+- Ngoại lệ.
+- Thời gian phản hồi.
+
+Không đưa dữ liệu riêng tư hoặc cấu hình bí mật vào Public Build.
+
+Thông tin chưa xác định phải sử dụng trạng thái UNKNOWN hoặc OWNER_ACTION_REQUIRED thay vì giá trị giả.
+
+---
+
+# PHẦN XIII. TÍCH HỢP VÀO WEBSITE
+
+Sau khi các đề xuất được tôi phê duyệt, tích hợp đồng bộ vào:
+
+## XIII.1. Website khách hàng
+
+- Trang chủ.
+- Header.
+- Footer.
+- Trang danh mục.
+- Trang chi tiết sản phẩm.
+- Mua ngay.
+- Thu cũ đổi mới.
+- Định giá.
+- Đặt máy.
+- Thanh toán.
+- Tra cứu.
+- Bảo hành.
+- Đổi trả.
+- Liên hệ.
+- FAQ.
+
+Tạo các trang chính sách:
+
+- Chính sách bảo hành.
+- Chính sách đặt cọc.
+- Chính sách giữ máy.
+- Chính sách đổi trả.
+- Chính sách hoàn tiền.
+- Chính sách thanh toán.
+- Chính sách giao nhận.
+- Hướng dẫn giao dịch.
+- Chính sách bảo vệ dữ liệu.
+- Tiếp nhận khiếu nại.
+
+Các chính sách phải thống nhất với nghiệp vụ backend.
+
+Không để frontend công bố một nội dung nhưng backend thực hiện theo điều kiện khác.
+
+## XIII.2. Logo và nhận diện
+
+Sau khi tôi chọn logo:
+
+- Cập nhật template nguồn.
+- Header.
+- Footer.
+- Favicon.
+- Open Graph.
+- Product card nếu phù hợp.
+- Phiếu định giá.
+- Phiếu bảo hành.
+- Tài liệu.
+- Portal.
+- Admin.
+
+Không chỉ sửa ban-dang.
+
+Đảm bảo logo và thiết kế vẫn giữ nguyên sau mỗi lần cập nhật giá hoặc dựng lại website.
+
+## XIII.3. Quản lý phiên bản chính sách
+
+Mỗi chính sách cần:
+
+- policyId.
+- version.
+- status.
+- createdAt.
+- approvedAt.
+- approvedBy.
+- effectiveAt.
+- Nội dung.
+- Phạm vi.
+- Điều kiện áp dụng.
+
+Phân biệt:
+
+- DRAFT.
+- APPROVED.
+- ACTIVE.
+- SUPERSEDED.
+- ARCHIVED.
+
+Mỗi đơn hàng phải giữ được snapshot điều khoản đã được xác nhận tại thời điểm giao dịch.
+
+Không tự thay đổi quyền lợi của đơn cũ khi cập nhật chính sách mới.
+
+## XIII.4. Giao nhận và xác nhận chi phí
+
+Quy trình mua hàng phải tính phí giao nhận theo dữ liệu đã xác nhận.
+
+Nếu phí chưa được xác định:
+
+- Không tự đặt phí bằng 0.
+- Không cấp QR với tổng tiền chưa chốt.
+- Không tạo nghĩa vụ thanh toán sai.
+- Hiển thị hướng dẫn liên hệ.
+
+Nếu phí hoặc phương thức giao thay đổi, phải tạo lại preview và yêu cầu xác nhận phù hợp.
+
+Không tái phát A10–A11.
+
+## XIII.5. Mô hình hàng kho sỉ
+
+Chuẩn bị nghiệp vụ phân biệt:
+
+- Tồn kho sở hữu.
+- Nguồn cung bên ngoài.
+- Chờ xác minh.
+- Đã xác minh nguồn.
+- Đã được nhà cung cấp giữ.
+- Đang nhập.
+- Đã nhập.
+- READY.
+- RESERVED.
+- SOLD.
+
+Không tự động đưa máy thuộc kho sỉ vào READY của cửa hàng.
+
+Không lấy xác nhận tồn chung của kho làm bằng chứng giữ được chiếc cụ thể.
+
+Chỉ triển khai đầy đủ quản lý nhà cung cấp và nhập hàng theo đúng phạm vi RC.4.
+
+Không tự mở rộng phạm vi RC3-D gây mất checkpoint.
+
+## XIII.6. Quản trị nội bộ
+
+Chuẩn bị cấu trúc để RC.4 hỗ trợ:
+
+- Cập nhật logo.
+- Cập nhật giờ tư vấn.
+- Cập nhật khu vực giao nhận.
+- Cập nhật bảng phí.
+- Quản lý lịch hẹn.
+- Quản lý nhà cung cấp.
+- Quản lý chính sách.
+- Quản lý bảo hành.
+- Quản lý COD.
+- Quản lý chi phí giao hàng.
+- Quản lý chi phí bảo hành.
+- Quản lý dự phòng.
+- Báo cáo lợi nhuận.
+
+Không bắt chủ shop sửa mã nguồn cho các công việc quản trị thường ngày.
+
+Không đánh dấu RC.4 hoàn thành chỉ vì đã chuẩn bị cấu trúc dữ liệu.
+
+---
+
+# PHẦN XIV. KIỂM THỬ VÀ NGHIỆM THU
+
+## XIV.1. Kiểm thử nghiệp vụ
+
+Chạy:
+
+- Toàn bộ 1.840 ca nền.
+- Ca A12.
+- Ca A13.
+- Probe A12 gốc.
+- Probe A13 gốc.
+- Các ca RC3-D.
+- Quản lý ảnh.
+- Quyền duyệt ảnh.
+- Thu hồi ảnh.
+- QR.
+- Thanh toán.
+- Sai lệch.
+- Tiền đến muộn.
+- Hoàn tiền.
+- Tra cứu.
+- Bảo hành.
+- Phân quyền.
+- Journal.
+- Recovery.
+- Concurrency.
+- Idempotency.
+
+Không sử dụng log cũ để nghiệm thu nguồn mới.
+
+## XIV.2. Kiểm thử giao diện
+
+Kiểm tra tám kích thước:
+
+360, 390, 412, 768, 1024, 1366, 1440 và 1920px.
+
+Kiểm tra:
+
+- Không tràn ngang.
+- Không nút chồng lấn.
+- Không ảnh biến dạng.
+- Không nút nổi che nội dung.
+- Focus.
+- Bàn phím.
+- Label.
+- Tương phản.
+- Vùng bấm.
+- Modal.
+- QR.
+- Biểu mẫu.
+- Trang thanh toán.
+- Trang tra cứu.
+- Trang chính sách.
+- Giao diện mobile.
+
+Không sử dụng mockup thay cho ảnh website thực tế.
+
+Không tuyên bố chứng nhận WCAG hoặc nghiệm thu iPhone vật lý khi chưa thực hiện.
+
+## XIV.3. Kiểm thử chính sách sau tích hợp
+
+Kiểm tra:
+
+- Chính sách chưa duyệt không được kích hoạt.
+- Phiên bản chính sách cũ được bảo toàn.
+- Đơn cũ không bị thay đổi điều khoản.
+- Giá và phí đúng preview.
+- Thay đổi phí yêu cầu xác nhận lại.
+- Không nhận đơn khi chưa có điều kiện.
+- Không cấp QR sai nghĩa vụ.
+- Không công bố địa chỉ giả.
+- Không công bố giờ tư vấn giả.
+- Không hiển thị bảo hành chưa được xác nhận.
+
+## XIV.4. Kiểm thử bản dựng
+
+Dựng lại website từ nguồn bằng Python.
+
+Kiểm tra:
+
+- Template.
+- CSS.
+- JavaScript.
+- HTML.
+- JSON.
+- CSV.
+- Ảnh.
+- Manifest.
+- SHA-256.
+- Dữ liệu riêng tư.
+- Phiên bản.
+- Tính tái lập.
+
+Bảo toàn 187 tệp dữ liệu gốc, bao gồm 181 ảnh nguồn.
+
+Tài nguyên nhận diện mới được bổ sung riêng, không ghi đè ảnh sản phẩm gốc.
+
+Manifest chỉ được tạo sau khi hoàn thành mọi chỉnh sửa.
+
+---
+
+# PHẦN XV. BÀN GIAO TOÀN BỘ SẢN PHẨM
+
+## XV.1. Checkpoint RC3-D
+
+Bắt buộc tạo:
+
+- CT-RC3-D.zip.
+- CT-RC3-D-TESTS.zip.
+- CT-RC3-D-VERIFY.json.
+- RECOVERY-STATE.md.
+- TASK-STATUS.json.
+- TEST-RESULTS.json.
+- REQUIREMENTS-TRACEABILITY.json.
+- RELEASE-NOTES-RC3-D.md.
+- SHA256SUMS.txt.
+
+Gói mã nguồn phải đủ để tiếp tục phát triển nếu môi trường thực thi bị mất.
+
+Không chứa thư mục staging hoặc cache thừa.
+
+## XV.2. Bộ nhận diện
+
+Tạo:
+
+- CT-LOGO-CONCEPTS.zip.
+- CT-LOGO-COMPARISON.pdf.
+- CT-BRAND-GUIDELINES-DRAFT.pdf.
+- CT-BRAND-COLORS.json.
+- CT-SLOGAN-PROPOSALS.md.
+
+Sau khi tôi chọn logo, hoàn thiện CT-BRAND-KIT.zip.
+
+## XV.3. Bộ chính sách
+
+Tạo:
+
+- WARRANTY-POLICY.md.
+- DEPOSIT-POLICY.md.
+- RESERVATION-POLICY.md.
+- RETURN-POLICY.md.
+- REFUND-POLICY.md.
+- PAYMENT-POLICY.md.
+- DELIVERY-POLICY.md.
+- CUSTOMER-FAQ.md.
+- COMPLAINT-WORKFLOW.md.
+- POLICY-PROPOSAL.json.
+
+## XV.4. Bộ vận hành
+
+Tạo:
+
+- DELIVERY-ZONES.json.
+- DELIVERY-FEE-PROPOSAL.xlsx.
+- COURIER-COMPARISON.xlsx.
+- BUSINESS-LOCATION-PROPOSAL.md.
+- BUSINESS-HOURS-PROPOSAL.json.
+- APPOINTMENT-WORKFLOW.md.
+- CUSTOMER-MESSAGE-TEMPLATES.md.
+- SUPPLIER-QUESTIONS.md.
+- BUSINESS-RISK-ANALYSIS.xlsx.
+- BUSINESS-PROFILE-DRAFT.json.
+
+## XV.5. Báo cáo tổng hợp
+
+Tạo:
+
+- CHUNG-TIN-APPLE-BUSINESS-PROFILE.pdf.
+- CHUNG-TIN-APPLE-BUSINESS-PROFILE.docx.
+- RESEARCH-SOURCES.md.
+- OWNER-APPROVAL-CHECKLIST.md.
+- POLICY-DECISION-MATRIX.xlsx.
+
+Đóng gói toàn bộ hồ sơ kinh doanh thành:
+
+CT-BUSINESS-PROPOSAL.zip.
+
+Sau khi tôi phê duyệt và tích hợp, tạo gói checkpoint bổ sung có tên riêng, không ghi đè CT-RC3-D.zip đã bàn giao.
+
+Không tạo tài liệu hoặc liên kết giả nếu công cụ không hỗ trợ.
+
+Ghi rõ sản phẩm nào đã tạo được và sản phẩm nào còn thiếu.
+
+---
+
+# PHẦN XVI. QUYỀN PHÊ DUYỆT CỦA CHỦ CỬA HÀNG
+
+Bạn được phép:
+
+- Nghiên cứu.
+- Phân tích.
+- Đề xuất.
+- Tính toán.
+- Thiết kế.
+- Soạn chính sách.
+- Chuẩn bị cấu trúc dữ liệu.
+- Lập trình chức năng.
+- Kiểm thử.
+- Chuẩn bị giao diện.
+- Bàn giao.
+
+Bạn không được tự quyết định thay tôi:
+
+- Logo chính thức.
+- Slogan chính thức.
+- Thời hạn bảo hành.
+- Phạm vi bảo hành tự nguyện.
+- Mức đặt cọc.
+- Điều kiện mất cọc.
+- Thời hạn giữ máy.
+- Thời hạn đổi trả.
+- Điều kiện hoàn tiền.
+- Phí giao hàng.
+- Khu vực miễn phí.
+- Chính sách COD.
+- Địa chỉ giao dịch.
+- Giờ tư vấn.
+- Cam kết thời gian giao.
+- Cam kết thương mại.
+- Thời điểm mở bán thật.
+
+Tất cả phương án chưa được tôi duyệt phải ghi:
+
+DRAFT — OWNER APPROVAL REQUIRED.
+
+Tạo một bảng quyết định tập trung, mỗi mục có:
+
+- Phương án A.
+- Phương án B.
+- Phương án C nếu phù hợp.
+- Phương án AI đề xuất.
+- Ưu điểm.
+- Nhược điểm.
+- Chi phí.
+- Rủi ro.
+- Căn cứ pháp lý.
+- Thông tin còn thiếu.
+- Quyết định cần tôi xác nhận.
+
+Không bắt tôi phải đọc toàn bộ báo cáo dài mới biết cần lựa chọn gì.
+
+Không tự biến khuyến nghị thành chính sách chính thức.
+
+---
+
+# PHẦN XVII. RELEASE GATE VÀ NGHIỆM THU THỰC TẾ
+
+Giữ nguyên trạng thái tắt đối với:
+
+- leads.
+- orders.
+- payments.
+- policiesApproved.
+- liveAcceptance.
+- commercialActivation.
+
+Không tự bật khi mới hoàn thành kiểm thử.
+
+Các dịch vụ sau phải được phân biệt rõ giữa mô phỏng và nghiệm thu thực tế:
+
+- Google Sheets.
+- Google Apps Script.
+- Google Drive.
+- Cloudflare Pages.
+- HTTPS.
+- CORS.
+- CSP.
+- Techcombank.
+- VietQR.
+- Zalo.
+- Đơn vị vận chuyển.
+- Safari.
+- iPhone vật lý.
+- Android vật lý.
+
+Nếu chưa có quyền hoặc điều kiện kiểm tra, ghi:
+
+NOT VERIFIED hoặc OWNER_ACTION_REQUIRED.
+
+Không tuyên bố website đã đủ điều kiện kinh doanh thật khi vẫn còn yêu cầu pháp lý, nguồn hàng, chính sách hoặc nghiệm thu thực tế chưa hoàn thành.
+
+---
+
+# PHẦN XVIII. CƠ CHẾ CHỐNG MẤT MÃ NGUỒN
+
+Đây là yêu cầu có mức ưu tiên cao nhất.
+
+Dự án đã từng mất thành quả sau các lượt thực thi kéo dài.
+
+Không thực hiện toàn bộ Master Prompt trong một lượt duy nhất nếu có nguy cơ mất mã nguồn.
+
+Mỗi giai đoạn phải:
+
+1. Lưu nguồn.
+2. Tạo checkpoint.
+3. Kiểm tra CRC.
+4. Giải nén độc lập.
+5. Tính SHA-256.
+6. Đối chiếu manifest.
+7. Ghi trạng thái.
+8. Tạo liên kết tải xuống trực tiếp.
+9. Kết thúc lượt tại điểm bàn giao.
+10. Chỉ tiếp tục khi tôi xác nhận đã tải thành công.
+
+Mỗi checkpoint cần:
+
+- RECOVERY-STATE.md.
+- TASK-STATUS.json.
+- TEST-RESULTS.json.
+- SHA256SUMS.txt.
+- Danh sách công việc đã hoàn thành.
+- Công việc còn thiếu.
+- Lỗi còn tồn tại.
+- Điều kiện chặn.
+- Nguồn tiếp tục.
+- Phiên bản.
+- Nhánh.
+
+Không coi việc lưu ZIP trong thư mục tạm là đã bảo toàn trên máy của tôi.
+
+Không trì hoãn bàn giao mã nguồn để tạo PDF.
+
+Nếu không thể hoàn thành, ưu tiên:
+
+MÃ NGUỒN → CHECKPOINT → BẰNG CHỨNG → TRẠNG THÁI → LIÊN KẾT TẢI XUỐNG.
+
+Nếu tệp không tải được, dừng phát triển và xử lý bàn giao trước.
+
+Không tự làm lại toàn bộ dự án.
+
+---
+
+# PHẦN XIX. THỨ TỰ THỰC THI BẮT BUỘC
+
+## GIAI ĐOẠN 1 — AUDIT 7 REMEDIATION & RC3-D
+
+Thực hiện:
+
+1. Xác minh nguồn RC3-C hoặc checkpoint hợp lệ mới nhất.
+2. Đọc bộ kiểm toán lần 7.
+3. Tái hiện A12.
+4. Khắc phục A12.
+5. Tái hiện A13.
+6. Khắc phục A13.
+7. Chạy lại probe gốc.
+8. Bảo toàn 1.840 ca nền.
+9. Hoàn thiện quản lý ảnh từng chiếc.
+10. Hoàn thiện thanh toán.
+11. Đối chiếu QR Techcombank.
+12. Hoàn thiện VietQR theo đơn.
+13. Hoàn thiện tra cứu.
+14. Hoàn thiện hỗ trợ và bảo hành phía khách hàng.
+15. Kiểm thử.
+16. Dựng lại.
+17. Đóng gói.
+18. Bàn giao CT-RC3-D.zip.
+
+Kết thúc lượt và chờ tôi xác nhận tải thành công.
+
+Nếu RC3-D đã được bàn giao trước khi nhận câu lệnh này, kiểm tra kết quả và không thực hiện lại công việc đã đạt.
+
+## GIAI ĐOẠN 2 — BUSINESS PROFILE & BRAND PROPOSAL
+
+Sau khi checkpoint RC3-D đã được bảo toàn:
+
+1. Nghiên cứu thị trường.
+2. Nghiên cứu pháp luật.
+3. Thiết kế sáu phương án logo.
+4. Xây dựng chính sách bảo hành.
+5. Xây dựng chính sách đặt cọc.
+6. Xây dựng chính sách giữ máy.
+7. Xây dựng chính sách đổi trả.
+8. Xây dựng chính sách hoàn tiền.
+9. Xây dựng khu vực giao nhận.
+10. Xây dựng phương án phí giao hàng.
+11. Xây dựng phương án địa điểm giao dịch.
+12. Xây dựng giờ tư vấn.
+13. Phân tích tài chính.
+14. Xây dựng hồ sơ kinh doanh.
+15. Tạo bảng lựa chọn.
+16. Bàn giao CT-BUSINESS-PROPOSAL.zip.
+
+Không tự kích hoạt các chính sách.
+
+Kết thúc lượt để tôi lựa chọn và phê duyệt.
+
+## GIAI ĐOẠN 3 — APPROVED BUSINESS INTEGRATION
+
+Sau khi tôi phê duyệt:
+
+1. Hoàn thiện logo chính thức.
+2. Hoàn thiện Brand Kit.
+3. Hoàn thiện các chính sách đã chọn.
+4. Cập nhật hồ sơ kinh doanh.
+5. Tích hợp vào nguồn website.
+6. Đồng bộ frontend và backend.
+7. Bảo toàn lịch sử điều khoản.
+8. Kiểm thử hồi quy.
+9. Dựng lại.
+10. Kiểm tra manifest.
+11. Bàn giao CT-RC3-D-BUSINESS.zip.
+
+Không tự bật nhận đơn và thanh toán.
+
+## GIAI ĐOẠN 4 — RC3-E
+
+Sau khi hoàn thành và bảo toàn các giai đoạn trên, tiếp tục:
+
+- SEO.
+- Accessibility.
+- Responsive toàn diện.
+- Hiệu năng.
+- Rà soát toàn bộ 20 nhóm I-B.
+- Hồi quy trải nghiệm khách hàng.
+- Nghiệm thu RC.3.
+
+Bàn giao checkpoint RC.3 đầy đủ.
+
+## GIAI ĐOẠN 5 — RC.4
+
+Tiếp tục toàn bộ One-Man Business System:
+
+- Dashboard.
+- CRM.
+- Khách hàng.
+- Nhà cung cấp.
+- Bảng giá.
+- Kho từng chiếc.
+- Nhập hàng.
+- Đơn hàng.
+- Sổ tiền.
+- Thanh toán.
+- Hoàn tiền.
+- Đổi trả.
+- Doanh thu.
+- Giá vốn.
+- Chi phí.
+- Lợi nhuận.
+- KPI M01–M10.
+- Giao nhận.
+- Lịch hẹn.
+- Thông báo.
+- Công việc.
+- Bảo hành.
+- Quyền riêng tư.
+- Backup.
+- Recovery.
+- Archive.
+- Migration.
+- Quản trị điện thoại.
+
+Giữ nguyên cơ chế chia nhóm và bàn giao checkpoint đã thống nhất trong Master Prompt trước.
+
+## GIAI ĐOẠN 6 — 2.0.0 FINAL
+
+Thực hiện:
+
+- Kiểm toán toàn bộ.
+- Chủ động tìm lỗi mới.
+- Khắc phục.
+- Kiểm thử hồi quy.
+- Kiểm toán bảo mật.
+- Kiểm toán tài chính.
+- Xác minh dữ liệu.
+- Xác minh khả năng phục hồi.
+- Đóng gói Full Source.
+- Đóng gói Public Build.
+- Đóng gói Test Evidence.
+- Hoàn thiện tài liệu.
+- Ma trận truy vết.
+- Release Gate.
+- Checklist nghiệm thu thực tế.
+
+Chỉ công bố trạng thái phù hợp với bằng chứng thực tế.
+
+Không gọi FINAL đã nghiệm thu thương mại nếu các điều kiện chặn chưa được giải quyết.
+
+---
+
+# PHẦN XX. MỆNH LỆNH CUỐI CÙNG
+
+Tôi muốn CHUNG TÍN APPLE trở thành một hệ thống kinh doanh iPhone hoàn chỉnh, có khả năng vận hành thực tế chứ không chỉ là một website đẹp.
+
+Khách hàng phải được cung cấp thông tin chính xác, chính sách minh bạch, quy trình thanh toán an toàn, giao nhận thuận tiện và chăm sóc sau bán phù hợp.
+
+Chủ cửa hàng phải có khả năng quản lý toàn bộ hoạt động kinh doanh từ một hệ thống thống nhất, không cần liên tục sửa mã nguồn hoặc xử lý nhiều bảng dữ liệu rời.
+
+Tôi muốn sử dụng công nghệ để vận hành chuyên nghiệp trong khi vẫn phù hợp với điều kiện sinh viên, vốn nhỏ và một người quản lý.
+
+Ưu tiên:
+
+- UY TÍN.
+- CHẤT LƯỢNG.
+- AN TOÀN TÀI CHÍNH.
+- MINH BẠCH.
+- QUYỀN LỢI KHÁCH HÀNG.
+- TỐI ƯU CHI PHÍ.
+- BẢO TOÀN MÃ NGUỒN.
+- KHẢ NĂNG VẬN HÀNH LÂU DÀI.
+
+Không chỉ đưa ra đề xuất chung chung.
+
+Phải tạo sản phẩm thực tế.
+
+Không tự quyết định chính sách thay tôi.
+
+Không tự kích hoạt thanh toán thật.
+
+Không báo cáo hoàn thành giả.
+
+Không cắt giảm Master Prompt trước đó.
+
+Trong lượt đầu tiên, ưu tiên duy nhất là hoàn thành các yêu cầu kiểm toán lần 7 và RC3-D, sau đó bàn giao checkpoint thực tế.
+
+Toàn bộ nhiệm vụ nhận diện thương hiệu, chính sách và vận hành tiếp tục ở các lượt sau theo đúng Master Prompt này.
+
+Tôi không cần gửi lại toàn bộ yêu cầu sau mỗi checkpoint.
+
+HÃY BẮT ĐẦU THỰC THI NGAY.
+
+AUDIT 7 → A12 → A13 → RC3-D → CHECKPOINT → BUSINESS PROFILE → BRAND IDENTITY → OWNER APPROVAL → INTEGRATION → RC3-E → RC.4 → 2.0.0 FINAL.

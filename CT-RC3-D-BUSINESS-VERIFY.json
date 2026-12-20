@@ -1,0 +1,10 @@
+{
+  "input": "./sample-source/ct-e1-e2/base/CHUNG-TIN-APPLE-2.0",
+  "zipSha256": "3ce4d2030ac062bcbe1f549633ccdfb561c3e2437d611553e5bb145906b99e34",
+  "files": 3377,
+  "manifest": 3375,
+  "checksum": 3376,
+  "CRC": "PASS",
+  "manifestResult": "PASS",
+  "extraction": "PASS"
+}

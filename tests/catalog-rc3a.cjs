@@ -1,0 +1,33 @@
+'use strict';
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),C=require('../assets/catalog.js'),ROOT=path.resolve(__dirname,'..');
+const products=JSON.parse(fs.readFileSync(path.join(ROOT,'products.json'))).products,prices=JSON.parse(fs.readFileSync(path.join(ROOT,'gia.json'))).catalog;
+const items=products.map(p=>({...p,...prices[p.id]})),original=JSON.stringify(items),results=[];
+function test(id,fn){try{fn();results.push({id,status:'PASS'});}catch(e){results.push({id,status:'FAIL',error:e.stack});console.error('FAIL',id,e.message);}}
+const select=(s={},o={})=>C.select(items,s,o);
+for(const [q,id] of [['17pm','up_17pm_256'],['17 promax','up_17pm_256'],['16 pro','up_16pro_128'],['IP 15 PROMAX','up_15pm_256'],['iphone 15 pro max 256','up_15pm_256'],['256gb','up_17_256'],['iphone cũ','up_13pm_256'],['lướt đẹp','up_15pm_256'],['luot dep','up_15pm_256'],['iphone pin 90','up_14pro_128'],['pin90','up_14pro_128']])test('RC3A-SEARCH-'+q,()=>assert(select({searchQuery:q}).some(x=>x.id===id)));
+for(const q of ['15plus','512gb','không tồn tại 9999'])test('RC3A-NO-INVENTED-PRODUCT-'+q,()=>assert.equal(select({searchQuery:q}).length,0));
+// Synthetic input isolated in test: checks parser capability, not a production listing.
+test('RC3A-ALIAS-15PLUS-synthetic-only',()=>assert(C.matches({name:'iPhone 15 Plus 512GB',group:'used'},'15plus 512gb')));
+test('RC3A-NO-INVENTED-CONDITION',()=>assert.equal(C.matches({name:'iPhone 14 128GB',cond:'Trầy xước',group:'used'},'luot dep'),false));
+test('RC3A-ALL-no-mutation',()=>{assert.equal(select().length,10);assert.equal(JSON.stringify(items),original);});
+for(const [key,val,n] of [['series','17',3],['model','PRO_MAX',6],['group','new',4],['group','used',6],['storage','128GB',2],['color','Titan tự nhiên',1],['battery','95',6],['priceRange','UNDER_15',2]])test('RC3A-FILTER-'+key+'-'+val,()=>assert.equal(select({[key]:val}).length,n));
+test('RC3A-COMBINED-all',()=>assert.deepEqual(select({series:'15',model:'PRO_MAX',group:'used',storage:'256GB',color:'Titan tự nhiên',battery:'90',priceRange:'FROM_15_22'}).map(x=>x.id),['up_15pm_256']));
+test('RC3A-CONDITION-exact',()=>assert.equal(select({condition:items[3].cond}).length,1));
+for(const sort of ['price_asc','price_desc'])test('RC3A-SORT-'+sort,()=>{const a=select({sort}).map(x=>x.price);assert.deepEqual(a,[...a].sort((a,b)=>(a-b)*(sort==='price_asc'?1:-1)));});
+for(const priceRange of ['UNDER_15','FROM_15_22','OVER_22'])test('RC3A-EXPIRED-price-filter-'+priceRange,()=>assert.equal(select({priceRange},{expired:true}).length,0));
+test('RC3A-EXPIRED-sort-not-stale-price',()=>assert.deepEqual(select({sort:'price_asc'},{expired:true}).map(x=>x.id),items.map(x=>x.id)));
+test('RC3A-NO-FAKE-STOCK',()=>assert.equal(select({stock:'VERIFIED'}).length,0));
+const units=[{id:'LOCAL-1',productId:'up_15pm_256',status:'READY',color:'Titan tự nhiên',battery:'94%',condition:'LOCAL CHECKED'},{id:'LOCAL-2',productId:'up_15pm_256',status:'READY',color:'Titan đen',battery:'100%',condition:'LOCAL CHECKED'}];
+const inv={verifiedUnits:id=>units.filter(u=>u.productId===id)};
+test('RC3A-VERIFIED-same-unit-only',()=>assert.equal(select({stock:'VERIFIED',color:'Titan tự nhiên',battery:'95'},inv).length,0));
+test('RC3A-VERIFIED-matching-unit',()=>assert.equal(select({stock:'VERIFIED',color:'Titan tự nhiên',battery:'90'},inv).length,1));
+test('RC3A-VERIFIED-reserved-not-ready',()=>assert.equal(select({stock:'VERIFIED'},{verifiedUnits:id=>[{productId:id,status:'RESERVED'}]}).length,0));
+test('RC3A-UNKNOWN-BATTERY-not-included',()=>assert.equal(C.select([{...items[0],battery:''}],{battery:'90'}).length,0));
+test('RC3A-SHARED-LINK-all-filters-roundtrip',()=>{const s={series:'15',model:'PRO_MAX',group:'used',storage:'256GB',color:'Titan tự nhiên',condition:items[3].cond,battery:'90',stock:'VERIFIED',priceRange:'FROM_15_22',sort:'price_desc',searchQuery:'15pm'};assert.deepEqual(C.fromQuery(C.toQuery(s)),s);});
+test('RC3A-INVALID-ENUMS-ignored',()=>{const s=C.fromQuery('?stock=TRUE&group=admin&model=ROOT&sort=free&price=ZERO');assert.equal(s.stock,'ALL');assert.equal(s.group,'ALL');assert.equal(s.sort,'featured');assert.equal(s.model,'ALL');});
+test('RC3A-UNKNOWN-URL-DATA-not-shared',()=>assert.equal(C.toQuery(C.fromQuery('?accessKey=secret&customerPhone=0900000000')),''));
+test('RC3A-QUERY-length-bounded',()=>assert.equal(C.fromQuery('?q='+('x'.repeat(2000))).searchQuery.length,160));
+test('RC3A-RESET-all-state',()=>assert.equal(C.toQuery({...C.defaults}),''));
+test('RC3A-UNPRICED-sort-last',()=>{const a=C.select([{...items[0],price:null},items[1]],{sort:'price_asc'});assert.equal(a[0].id,items[1].id);});
+test('RC3A-CATALOG-original-data-immutable',()=>assert.equal(JSON.stringify(items),original));
+const out={suite:'catalog-rc3a',mode:'LOCAL_NODE_PURE_FUNCTIONS',version:JSON.parse(fs.readFileSync(path.join(ROOT,'release.json'))).version,liveVerified:false,passed:results.filter(x=>x.status==='PASS').length,failed:results.filter(x=>x.status==='FAIL').length,results};fs.writeFileSync(path.join(ROOT,'evidence/rc3a/catalog-rc3a.json'),JSON.stringify(out,null,2));console.log(out.passed,'PASS',out.failed,'FAIL');process.exitCode=out.failed?1:0;

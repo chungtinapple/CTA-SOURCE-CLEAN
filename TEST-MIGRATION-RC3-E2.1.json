@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0-rc.3.e2.1",
+  "changedInheritedFiles": [],
+  "inheritedIds": 2941,
+  "newCaseIds": 39,
+  "newSuiteFiles": [
+    "tests/a19-build.py",
+    "tests/rc3e21-ui.py"
+  ],
+  "orchestrator": "tests/run-rc3e21.py",
+  "newTestCorrection": "E21 image error event test compares shared capture listener vs externalized per-element listener; original failed new-test evidence preserved in evidence/rc3e21/ui/attempt-1. No old assertions weakened.",
+  "dataBoundaryFix": "Moved added decoration out of images/, not alteration of 187-protection assertions.",
+  "chipFix": "Added one exact-value deduplication projection case. Original native select and CTCatalog unchanged."
+}

@@ -1,0 +1,147 @@
+{
+  "version": "2.0.0-rc.3.e2",
+  "scope": "Executable source, build templates, generated pages, release and public configuration only. Reports have their own manifest.",
+  "files": [
+    {
+      "path": "assets/premium.css",
+      "before": null,
+      "after": "7b13b080c0143a2d9ce428a7ce84129223bad9f0b29651c9a4159c81fe67c6c5"
+    },
+    {
+      "path": "assets/premium.js",
+      "before": null,
+      "after": "74a8eaa1b833df2500f827fa90bbfbd1dc7e068fb393ac2e81d08fd9f1c82c31"
+    },
+    {
+      "path": "assets/product-detail.js",
+      "before": "bb2113d4f06fb5c78c93e967e58dfae303abeeb9c9503720fbbee41bcc8ee919",
+      "after": "3f48a9f2b44d5f13f99c7f1aac0f43f22842dbf732f2491e48497e090c356e58"
+    },
+    {
+      "path": "tools/common.py",
+      "before": "081451b55ff78998e19902eb60864b0078a878be79eeadd5e677a6f6a3cd0d05",
+      "after": "a1baa1c9ac82c36fda973ef902217d9a206fc6a215d99a22626b2ea10d0bc9be"
+    },
+    {
+      "path": "tools/dung-trang.py",
+      "before": "963d9fcb23448056f6a9fda05c9358849424fa396585787e83a0e8bf6646f3c7",
+      "after": "af934d2da91ea1a8cb4144213c6f074518fa422a0c1a72796de064ce8a172c1d"
+    },
+    {
+      "path": "tools/home_layout.py",
+      "before": "ab5f8568f9e61b4b1cbd8c27815ca9886071fc315b86179f3691113de4ed8337",
+      "after": "0e9b0552273ad16c9a5278a4dad747e094a15a175e11217680a60e38810e4a3e"
+    },
+    {
+      "path": "tools/mau/home-catalog.mau.html",
+      "before": "a08d421f9415f6b33797cc109af0add5def86f0122a3d4c4fe7d8b6b12ee9239",
+      "after": "91e42564db090b5f41d2fda23066c0a96b6ade5db2f5a07fa7bdde269441760d"
+    },
+    {
+      "path": "tools/mau/home-header.mau.html",
+      "before": "fb7be8bbda8ce41e0ebfb7a533d9f37da7e92338a26188b0ea5c817255db0ce6",
+      "after": "182a38a227585d7ea71f929b910535c07a69ea0d309f561dededa6d1c73b8c0d"
+    },
+    {
+      "path": "tools/mau/home-hero.mau.html",
+      "before": "7af2204997da6c2491d5d927c0d8435c7e6ee72426c2cc3b830c027a7c817290",
+      "after": "f75b223e8840b71e6bbfbb8e965aa3d401d4596ff0b1e95033861d8e995d37d6"
+    },
+    {
+      "path": "tools/premium.py",
+      "before": null,
+      "after": "d027a29a49bc6250c9beeb335d3a62f4a6851906fdb3f35502adf5a8c7d2c802"
+    },
+    {
+      "path": "tools/product_detail.py",
+      "before": "cf16638bd013ea6b9eaadf0fa9438acbd6f5c50e61638da74481ed6f49e2a58c",
+      "after": "bb0c07804cda8b0aca2307f537b7a253f662d5090ba7b0859c1ffd5ac9111dcb"
+    },
+    {
+      "path": "tools/storefront.py",
+      "before": "c719a81e262d3c672d7956ef7d0186481c50ef4b2de4fc0da20d3a8c92f082eb",
+      "after": "058a60aa3fba6ddf3f8395d8869fdcf9b5b9d406f94264a33a20ca5f6b93bbc0"
+    },
+    {
+      "path": "tests/catalog-ui-rc3a.py",
+      "before": "385150295036c7196966a9b7644e29b3ae7cf92e8d3f21babfde450283dacc46",
+      "after": "a3f3fc059d171efce62c12a91c3bf38ef7c164cf0dc4794139608bf6d1831788"
+    },
+    {
+      "path": "tests/rc3e-catalog-detail.py",
+      "before": null,
+      "after": "3b31245b5b28860d3cc6e62f839b932e5f663bf0533f147a9acbf472f232a1ef"
+    },
+    {
+      "path": "tests/rc3e-home.py",
+      "before": null,
+      "after": "c6c9bbb0df4bb9dcb53ea77d77ae5f8b27ed6f9735a9a167ad8e96aa56f5be18"
+    },
+    {
+      "path": "tests/rc3e-media-zoom.py",
+      "before": null,
+      "after": "c1a3d132085b7a722f6b4178f504e1eb2d923c574898da94b8ea87cab7732d30"
+    },
+    {
+      "path": "tests/rebuild-rc3a.py",
+      "before": "67b8467c9c38ffbe0695f20c4e65afe5572249c288008236a573219f64df084a",
+      "after": "3aa8cb86edb71e73021b4afa92c2f9a1ba08d06a69e93fedd031e16e8225fd61"
+    },
+    {
+      "path": "tests/rebuild-rc3b.py",
+      "before": "2c5c71b8596cea44661b105fc8852c3abaaa9a6ee91a7d13cff2dd591c0fef05",
+      "after": "c9aa43ec47320a1b340957a1f803e472d5ec0db9ca9be5f8766c6242e1258d5a"
+    },
+    {
+      "path": "404.html",
+      "before": "79125d12f8d39811395dec7a01d70c45d7618920c4ae8541d60537f09f247475",
+      "after": "af8001fdd57f9eb388bd1c1da37307d802e77565ca5951a98645b4961e45b9a3"
+    },
+    {
+      "path": "bao-hanh.html",
+      "before": "090c6ec6156436d754883aa16220f1b2583dad8478af883a81ebb49037a7f06c",
+      "after": "f3f35033181efc7189db4704ecde14d208a072e854e4a8e6f1125323091bb2e1"
+    },
+    {
+      "path": "chinh-sach.html",
+      "before": "c6d46a0ffd71af54c3bd904c1b083fc3f6443848cb1ef49a648b269cf94c52a9",
+      "after": "31101ff94c0cabfcda7372b3ca06eb6c94660ebddfe53d637b3360e436a1c510"
+    },
+    {
+      "path": "dat-hang.html",
+      "before": "1ec610f42e6521c780a4134f08fcbcbaabd01c8a1be1d4b47fb7cd3503245195",
+      "after": "31967e552a0d57114433e3187790d31aecd1dd5361415a72db9ed0407271bcca"
+    },
+    {
+      "path": "index.html",
+      "before": "d0a99bf9b1de9243e9ce930a9f45bab8bf32f7545ecf52c741c154ab34839d3e",
+      "after": "7f77eb2b61e9980516e3ac50c8f1e2076b2066a11b388ab4c2272f8a42c66e1e"
+    },
+    {
+      "path": "iphone.html",
+      "before": null,
+      "after": "4a4508d6e65e3368185f37c82d9b195111a6ec04afc09efbc4f4886dfad5a796"
+    },
+    {
+      "path": "lien-he.html",
+      "before": "dfcc53b4696caa58493eac7427cb4551843ee76075860c9b715652b260a8b11c",
+      "after": "2e037f471649a93b0313f226a13dc1d65d670a4388dc0902a4096f7fdbf1c413"
+    },
+    {
+      "path": "thanh-toan.html",
+      "before": "aaab337e13751f4e01847689eada220c721305c783998d2f6d2ca02965a51650",
+      "after": "a16d692f9203223bc95ba6db556d6b1a9b2c00c2833f3281ffe2792d61eb2409"
+    },
+    {
+      "path": "tra-cuu.html",
+      "before": "74508801b8dd5eeaa07d6ed1e7c3f0990506e2ab6d00d7e0dff9761926e262fa",
+      "after": "25407611cd143177a3574f2111554d9c5562931573bddb66de5a0b6c4f9f57d4"
+    },
+    {
+      "path": "release.json",
+      "before": "a4119b43bfc64a229afd34edb151a11ed2e20a3397c92338dca0fa19a90b9747",
+      "after": "941112436fae74682f33bfab9fcaf5cf4173c60683ff13f7e255800c3292ff54"
+    }
+  ],
+  "backendChanged": false
+}

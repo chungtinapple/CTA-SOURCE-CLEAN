@@ -1,0 +1,5 @@
+# Chỉ người kiểm thử cần cài; vận hành và xuất bản thông thường dùng Python chuẩn.
+playwright>=1.57,<2
+opencv-python-headless>=4.10,<5
+numpy>=2,<3
+# Node.js >= 22 chỉ dùng tests/*.cjs, không phải server vận hành.

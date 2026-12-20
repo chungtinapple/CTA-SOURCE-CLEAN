@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-06",
+  "interLocalGlyphCoverage": {
+    "source": "runtime-local Inter Regular",
+    "requiredCodepoints": 111,
+    "missing": [],
+    "allRequiredPresent": true
+  },
+  "playfairBinary": "NOT_AVAILABLE",
+  "externalDownload": "BLOCKED_DNS_AND_DOWNLOAD_TOOL",
+  "woff2Sizes": "NOT_MEASURED_OFFICIAL_WOFF2_NOT_AVAILABLE",
+  "distributedFontBinaries": 0,
+  "sourceURLs": [
+    "https://rsms.me/inter/",
+    "https://raw.githubusercontent.com/rsms/inter/master/LICENSE.txt",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/METADATA.pb",
+    "https://www.w3.org/TR/css-fonts-4/"
+  ],
+  "headingFinalApproval": false
+}

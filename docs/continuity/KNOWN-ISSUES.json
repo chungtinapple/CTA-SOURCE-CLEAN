@@ -1,0 +1,285 @@
+{
+  "checkpoint": "C03-NEXT-R02B",
+  "sourceFingerprint": "d3a2bd62380cb20cf21bd62c1b7979de5c24659fd99c3ab62f689a98ee0cab0e",
+  "scope": "RC3-E Đợt 2, PARTIAL. Ghi nhận theo tài liệu và đối chiếu tĩnh. Chưa chạy lại nghiệp vụ. Bằng chứng sau sửa để trống khi chưa sửa. Mức độ ngoài IA-01 là phân loại nội bộ theo chỉ thị V3.",
+  "paths": {
+    "source": "Đường dẫn tương đối trong cây 7.111 tệp theo FULL-TREE-SHA256.json.",
+    "audit": "04-CHECKPOINTS/R02B-input",
+    "independent": "01-BACKUP/R02B-FULL-CONSOLIDATED-INDEPENDENT-AUDIT.zip",
+    "independentSHA256": "6c40ef4d5d8703ed35e8b61fe9b64d90b984e516d84dc1a6df719ad240ad4e02",
+    "memberSeparator": "!"
+  },
+  "issues": [
+    {
+      "id": "R02B-FULL-IA-01",
+      "priority": "P2",
+      "status": "CONFIRMED_HISTORICAL_LOCAL_MOCK",
+      "file": "tests/gas-mock.cjs",
+      "lines": "13–17, 33–34, 45",
+      "reproduce": "Trong mock Node dùng hai worker chia sẻ vùng nhớ. Một worker thay JSON, worker khác đọc nhiều lần khi ghi. Dùng dữ liệu tổng hợp.",
+      "expected": "Mỗi lần đọc lấy một phiên bản JSON nguyên vẹn.",
+      "actual": "Kiểm toán độc lập ghi nhận 35 lỗi trong 1.144 lần đọc. Worker ghi 166 lần không lỗi.",
+      "cause": "Header độ dài đọc nguyên tử nhưng thao tác sao chép mảng byte không đồng bộ với save(). Khóa nghiệp vụ không bảo vệ riêng mọi lần đọc snapshot. tests/bi-legacy-fixture.cjs dòng 27–28 đọc trước rawCall. Chưa có kết luận về Google Sheets thật.",
+      "remedy": "Sau GATE-INIT, tách đồng bộ snapshot mock khỏi khóa nghiệp vụ. Ghi phản hồi từng worker, thời gian đợi khóa, đơn hàng, trạng thái kho, vốn, journal và ảnh chụp dữ liệu trước sau. Giữ nguyên backend, Ledger và assertion.",
+      "before": [
+        "independent!AUDIT-REPORT-VI.md",
+        "independent!concurrency-diagnostic.json",
+        "independent!concurrency-diagnostic.cjs"
+      ],
+      "tests": [
+        "Snapshot reader/writer có và không có tranh chấp",
+        "BI02-RACE-two-units-one-capital-pool",
+        "RC3B-RACE-two-buyers-one-READY-unit"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-REG-BI02",
+      "priority": "P2",
+      "status": "HISTORICAL_FAIL_RETRY_PASS_ROOT_CAUSE_OPEN",
+      "file": "tests/bi-concurrency.cjs",
+      "lines": "6, cột 483",
+      "reproduce": "Dùng fixture thử nghiệm tạo hai yêu cầu trên hai máy dùng chung vốn. Mỗi yêu cầu cần 7.000.000 đồng, vốn 12.000.000 đồng.",
+      "expected": "Một SAVED, một CAPITAL_INSUFFICIENT và một CAPITAL_COMMITMENT.",
+      "actual": "Lượt S01 nhận 0 phản hồi CAPITAL_INSUFFICIENT thay vì 1. Lượt S04 đạt. Bản ghi lỗi không nêu mã thực tế của worker còn lại.",
+      "cause": "Chưa rõ. Lỗi snapshot mock là giả thuyết cần đối chứng. Sáu lần chẩn đoán BI đạt không chứng minh nguyên nhân.",
+      "remedy": "Ghi mã và thời gian từng worker, khóa, cam kết, journal, đơn và kho trước sau. Chạy đối chứng trước sau khi sửa mock và giữ nguyên kiểm tra vốn.",
+      "before": [
+        "audit/03-REGRESSION-EVIDENCE/ORIGINAL-EVIDENCE/C03-NEXT-R02B-BACKEND-REGRESSION-S01.zip!backend-run/bi-concurrency/outputs/business-integration/current/bi-concurrency.json",
+        "audit/03-REGRESSION-EVIDENCE/ORIGINAL-EVIDENCE/C03-NEXT-R02B-REGRESSION-S04-BACKEND-RETRY.zip!retry-backend-run/bi-concurrency/outputs/business-integration/current/bi-concurrency.json",
+        "independent!concurrency-diagnostic.json"
+      ],
+      "tests": [
+        "bi-concurrency::BI02-RACE-two-units-one-capital-pool"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-REG-RC3B",
+      "priority": "P2",
+      "status": "HISTORICAL_FAIL_RETRY_PASS_ROOT_CAUSE_OPEN",
+      "file": "tests/checkout-concurrency-rc3b.cjs",
+      "lines": "12, cột 238",
+      "reproduce": "Hai người mua thử nghiệm đặt cùng máy READY với hai khóa độc lập.",
+      "expected": "Một SAVED, một UNAVAILABLE, duy nhất một đơn và máy trỏ đúng orderId.",
+      "actual": "Lượt S01 nhận 0 phản hồi UNAVAILABLE thay vì 1. Lượt S04 đạt. Lượt lỗi thiếu thông tin về phản hồi thực của từng worker.",
+      "cause": "Chưa rõ. Sáu lần chẩn đoán Checkout đạt không loại trừ lỗi liên quan đến lịch chạy worker, khóa hay snapshot.",
+      "remedy": "Giữ assertion và ghi đầy đủ hai phản hồi, thứ tự lấy khóa, kho, đơn, vốn và journal trước sau. Tái hiện trên mock đã cách ly.",
+      "before": [
+        "audit/03-REGRESSION-EVIDENCE/ORIGINAL-EVIDENCE/C03-NEXT-R02B-BACKEND-REGRESSION-S01.zip!backend-run/checkout-concurrency-rc3b/outputs/rc3b/checkout-concurrency-rc3b.json",
+        "audit/03-REGRESSION-EVIDENCE/ORIGINAL-EVIDENCE/C03-NEXT-R02B-REGRESSION-S04-BACKEND-RETRY.zip!retry-backend-run/checkout-concurrency-rc3b/outputs/rc3b/checkout-concurrency-rc3b.json",
+        "independent!concurrency-diagnostic.json"
+      ],
+      "tests": [
+        "checkout-concurrency-rc3b::RC3B-RACE-two-buyers-one-READY-unit"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-R4-68",
+      "priority": "P1",
+      "status": "BLOCKED_LEGACY_FIXTURE",
+      "file": "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-R4-R5-RECHECK.zip!pd03-r4-storage-contract.cjs",
+      "lines": "16, 96",
+      "reproduce": "Đọc R4-original.log. Fixture cũ gọi restoreFromUrlOrDraft khi khởi tạo front() với hàm từ bản V5.",
+      "expected": "68 ID có kết quả đối chiếu 1:1 với điều kiện gốc.",
+      "actual": "ReferenceError do tradeStorage chưa được định nghĩa. Tiến trình thoát 1 trước khi ghi kết quả. 68 NOT_RUN.",
+      "cause": "Fixture cũ chưa nạp engine và giao thức journal V5. Ba bộ R5 dùng môi trường tổng hợp, có 268 PASS bổ sung.",
+      "remedy": "Giữ script cũ, dùng adapter nạp engine và đợi quyền ghi. Đối chiếu từng ID, kiểm draft, ticket, marker, rollback, ghi lỗi và reload. Chạy riêng hành trình hai tab Windows.",
+      "before": [
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-R4-R5-RECHECK.zip!R4-original.log",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/R4-R5/R4-68-ID-CURRENT-TRACEABILITY.csv",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/R4-R5/VERIFY.json"
+      ],
+      "tests": [
+        "68 ID theo R4-68-ID-CURRENT-TRACEABILITY.csv",
+        "R5-engine",
+        "R5-R1",
+        "R5-R2",
+        "Web Locks hai tab"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-328",
+      "priority": "P1",
+      "status": "INCOMPLETE_TEST_COVERAGE",
+      "file": "audit/03-REGRESSION-EVIDENCE/CURRENT-TRACEABILITY/NOT-RUN-328.csv",
+      "lines": "2–329",
+      "reproduce": "Đối chiếu từng namespace với CONFIG-ALL.json, trace 3.618 ID và kết quả đã chọn trong S01–S07.",
+      "expected": "Có raw result cho mọi assertion bắt buộc trên ứng viên cuối.",
+      "actual": "182 catalog-ui-rc3a, 41 rc3e-catalog-detail, 38 browser, 29 rc3e21-ui, 26 rc3e-home, 11 product-checkout-ui-rc3b, 1 E5 chưa chạy đạt điều kiện. R1 có 160 PASS, 10 FAIL, 100 NOT_RUN. R2 có 30 PASS và 1 NOT_RUN, kiểm trang chủ và modal. Hai adapter có fingerprint riêng.",
+      "cause": "Nhiều nguyên nhân. Có suite không sinh kết quả, có ID thiếu hoặc chưa chạy và có điều kiện phụ thuộc native. R2 tách nhãn strong/small và dùng vùng backdrop thực sự có thể bấm. Tìm theo máy có hàng vẫn thiếu bằng chứng.",
+      "remedy": "Đối chiếu trước từng assertion và dữ liệu. Giữ 10 sản phẩm kinh doanh khác 29 model tham khảo. Không dùng model thay máy vật lý hay snapshot VERIFIED. Chạy lại trên cùng ứng viên đã khóa sau phê duyệt.",
+      "before": [
+        "audit/03-REGRESSION-EVIDENCE/CURRENT-TRACEABILITY/TRACEABILITY-R02B-3618-UPDATED.csv",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/CURRENT-REPORTS/UI-ADAPTER-EVIDENCE-PACK-SUMMARY.json",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/CURRENT-REPORTS/UI-ADAPTER-R2-SUMMARY.json"
+      ],
+      "tests": [
+        "S03, 328 ID còn thiếu",
+        "S06, toàn bộ 3.618 ID",
+        "E5::E5-A20-native-origin-sessionStorage-navigation"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-CART-FETCH",
+      "priority": "P2",
+      "status": "REPORTED_ONLY",
+      "file": "assets/shopping-e3.js",
+      "lines": "5, 24–44, 84, 106–108",
+      "reproduce": "Mở chi tiết máy có lựa chọn cũ trên localhost, lưu origin, CSP, URL script, request và nội dung products.json. So với render cô lập và ca lỗi fetch có kiểm soát.",
+      "expected": "Dữ liệu hợp lệ tải được và loại ID lỗi thời. Nếu không tải được, phải thông báo và giữ lựa chọn chưa xác minh.",
+      "actual": "Hồ sơ ghi nhận cảnh báo “Không tải được danh mục để xác minh các lựa chọn cũ.” trong ảnh render cô lập. Chưa xác nhận lỗi trên Windows native.",
+      "cause": "Chưa rõ. Dòng 108 bắt mọi lỗi trong chuỗi tải và đồng bộ, gồm cả lỗi phát sinh sau khi fetch thành công.",
+      "remedy": "Kiểm network, origin, CSP, JSON, trùng ID, sessionStorage, đồng bộ và UI. Chỉ thay đổi khi có ca tái hiện rõ. Giữ thông báo lỗi trung thực.",
+      "before": [
+        "independent!AUDIT-REPORT-VI.md",
+        "tests/rc3e31-a20.py"
+      ],
+      "tests": [
+        "A20-16-products-fetch-failure",
+        "A20-17-cart-fetch-failure-honest",
+        "A20-18-cart-fetch-failure-no-order",
+        "Native origin giỏ và chi tiết"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-GUARD-WINDOWS",
+      "priority": "P1",
+      "status": "CONFIRMED_STATIC_PORTABILITY_LIMIT",
+      "file": "audit/01-CONTROL-VERIFY/SOURCE-CONTROL/runner/public_guard.py",
+      "lines": "77",
+      "reproduce": "Đọc điều kiện platform của PublicWatch và xử lý timeout ở run_fresh_legacy.py dòng 120–122.",
+      "expected": "Quan sát cả ghi rồi khôi phục tạm thời, mọi thay đổi Public, nguồn HTTP, dependency và việc kết thúc process con trên Windows.",
+      "actual": "PublicWatch dùng inotify, từ chối nền tảng khác Linux. Nhánh timeout dùng os.killpg. Script đọc trace lịch sử dùng Path ở verify_archived_trace.py dòng 22 nên có nguy cơ sai dấu phân cách member ZIP trên Windows.",
+      "cause": "Ràng buộc môi trường trong công cụ lịch sử.",
+      "remedy": "Trong phiên khởi tạo dùng regression.py và PurePosixPath để đọc bằng chứng. Giai đoạn S02 cần bộ giám sát Windows tương đương, kiểm quá tải và gián đoạn. Dừng khi không chứng minh được toàn vẹn.",
+      "before": [
+        "audit/01-CONTROL-VERIFY/SOURCE-CONTROL/runner/public_guard.py",
+        "audit/01-CONTROL-VERIFY/SOURCE-CONTROL/runner/run_fresh_legacy.py",
+        "audit/03-REGRESSION-EVIDENCE/CURRENT-TRACEABILITY/verify_archived_trace.py"
+      ],
+      "tests": [
+        "S02 ghi và phục hồi tạm thời",
+        "S02 timeout và tiến trình con",
+        "S02 postcheck lỗi sau exit 0",
+        "S02 sai root HTTP"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-BROWSER-POLICY",
+      "priority": "P1",
+      "status": "CONFIRMED_STATIC_POLICY_CONFLICT",
+      "file": "tests/_ct_common.py",
+      "lines": "13. Các vị trí còn lại được liệt kê tại DEPENDENCY-LOCK.json, staticPythonReview.",
+      "reproduce": "Quét tệp Python thuộc tests/ và tools/ của SOURCE-FINGERPRINT.json cùng các adapter UI R1/R2.",
+      "expected": "Mọi lần chạy tuân thủ sandbox và chính sách trình duyệt hiện hành.",
+      "actual": "37 trong 100 tệp có chuỗi --no-sandbox. 30 có /usr/bin/chromium. Các adapter UI cũng chứa cờ tắt sandbox. Chưa chạy các script này trong phiên khởi tạo.",
+      "cause": "Cấu hình khởi chạy trình duyệt của môi trường thử trước đây.",
+      "remedy": "Giữ nguyên nguồn cũ, cô lập adapter mới theo quy trình duyệt, kiểm cấu hình khởi chạy thực và phiên bản browser. Khi không bảo đảm được sandbox, giữ BLOCKED.",
+      "before": [
+        "tests/a25-heading-fonts.py",
+        "tests/a26-native-origin.py",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-UI-ADAPTER-SOURCE-R1.zip!tests/rc3e-home-bplus-adapter.py",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-UI-ADAPTER-R2-PATCH.zip!after/rc3e-home-bplus-adapter.py"
+      ],
+      "tests": [
+        "S02 kiểm launch và nhận diện executable",
+        "S03 adapter UI",
+        "A25–A30",
+        "S07 native"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-A25-A30",
+      "priority": "P1",
+      "status": "BLOCKED_HISTORICAL_ENVIRONMENT",
+      "file": "audit/04-ADAPTER-TECHNICAL-QUALITY/A25-A31/RUNS.json",
+      "lines": "Từng bản ghi A25 đến A30",
+      "reproduce": "Đọc log A25 đến A30 trong gói recheck, xác minh exit và dấu hiệu chặn. Đánh giá lại trên môi trường Windows được phép.",
+      "expected": "Đo font, sessionStorage, trạng thái catalog, khả năng tiếp cận, tương phản, ảnh và ổn định bố cục trên bản đúng fingerprint.",
+      "actual": "A25 và A27–A30 gặp ERR_BLOCKED_BY_ADMINISTRATOR. A26 thiếu Chromium managed. Sáu tiến trình Linux cùng exit 1. Chưa có kết quả Windows trong hồ sơ này.",
+      "cause": "Chính sách trình duyệt và thiếu executable ở máy thử lịch sử. Không suy diễn tương tự cho laptop hiện tại.",
+      "remedy": "Kiểm native kit, font thực, hash response, glyph, phóng to 200%, bàn phím, Web Locks hai tab, thiết bị thật khi có. Tách lab và field. Không tự chứng nhận WCAG.",
+      "before": [
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-A25-A31-RECHECK.zip!A25.log",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/ORIGINAL-ARCHIVES/C03-NEXT-R02B-A25-A31-RECHECK.zip!A26.log",
+        "audit/05-WEBSITE-DELIVERY/GUIDES/NATIVE/README-VI.md",
+        "independent!native-probe.json"
+      ],
+      "tests": [
+        "A25",
+        "A26",
+        "A27",
+        "A28",
+        "A29",
+        "A30",
+        "S07 Windows",
+        "LCP, CLS, INP nếu đo đúng phương pháp"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-A31-RAW",
+      "priority": "P3",
+      "status": "HISTORICAL_RESULT_SEPARATE_APPROVAL_CHECK",
+      "file": "tests/a31-preservation.py",
+      "lines": "8–11",
+      "reproduce": "Đối chiếu A31 raw trong supplemental-run với tập completedSha256 cũ và hồ sơ phê duyệt hiện hành.",
+      "expected": "Bảo toàn kết quả thô và kiểm độc lập ngoại lệ theo đúng phạm vi, hash trước và sau.",
+      "actual": "16 PASS, 2 FAIL, exit 1. Hai nhóm gồm gia.json, quan-ly/thu-cu.csv và bốn tệp integrations thuộc các ngoại lệ đã duyệt.",
+      "cause": "A31 kiểm hash lịch sử. Tập so sánh không biểu diễn các phê duyệt cập nhật.",
+      "remedy": "Giữ raw và kiểm riêng ngoại lệ trong PROTECTION-VERIFY.json. Không đổi expected để xóa FAIL.",
+      "before": [
+        "audit/03-REGRESSION-EVIDENCE/SUPPLEMENTAL/C03-NEXT-R02B-SUPPLEMENTAL-PRESERVATION.zip!supplemental-run/a31-raw/outputs/rc3e_claude2/final/a31-preservation/RESULTS.json",
+        "audit/01-CONTROL-VERIFY/LATEST-STATUS/OWNER-APPROVAL.json"
+      ],
+      "tests": [
+        "A31 raw",
+        "PD01",
+        "PD02",
+        "PD03-R5-R2"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    },
+    {
+      "id": "R02B-MODEL-435",
+      "priority": "P2",
+      "status": "INCOMPLETE_SOURCE_VERIFICATION",
+      "file": "assets/model-reference.json",
+      "lines": "3–7346",
+      "reproduce": "Đối chiếu danh mục 29 model với 435 cặp model và nhóm, trường missingFields, trạng thái tham chiếu và phạm vi thị trường.",
+      "expected": "Mỗi bổ sung kỹ thuật có nguồn đã xác minh, thời điểm, thị trường và điều kiện áp dụng.",
+      "actual": "Đủ 435 cặp duy nhất. Còn 27 nhóm phụ thuộc thị trường, 26 nhóm chờ chuẩn kết nối, 29 nhóm còn thông tin công suất chờ đối chiếu. Chưa xác minh toàn bộ bằng nguồn ngoài.",
+      "cause": "Phạm vi đối chiếu trước chỉ bao phủ cấu trúc và một phần thông tin tham chiếu.",
+      "remedy": "S04 đối chiếu Apple theo từng nhóm, SIM và A-number, băng tần, phụ kiện, vùng. Tách giá, SKU và tồn kho thực. Không công khai ảnh trước khi có quyền thương mại.",
+      "before": [
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/CURRENT-REPORTS/MODEL-29-TRACEABILITY.csv",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/CURRENT-REPORTS/TECHNICAL-GROUPS-435.csv",
+        "audit/04-ADAPTER-TECHNICAL-QUALITY/CURRENT-REPORTS/MODEL-COVERAGE-VERIFY.json"
+      ],
+      "tests": [
+        "S04 29 PDP",
+        "S04 đối chiếu 435 nhóm",
+        "S03 kiểm riêng 10 bản ghi kinh doanh"
+      ],
+      "affectedVersion": "C03-NEXT-R02B",
+      "after": null
+    }
+  ]
+}

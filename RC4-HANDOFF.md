@@ -1,0 +1,4 @@
+# RC4 HANDOFF — chỉ chuẩn bị, chưa bắt đầu
+Nguồn tiếp tục: CT-RC3-E-CLOSURE-PARTIAL-SOURCE.zip (sau kiểm toán độc lập), fingerprint d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450. A22/A23/A24 sửa local; Inter 4.1 actual rendered, Playfair còn BLOCKED. Xem báo cáo hồi quy mới và Remaining Live Acceptance. Không chuyển sang RC4 trước chủ shop duyệt.
+
+Giữ toàn bộ 12 OWNER REQUIREMENTS và `RC4-CONSOLIDATED-BACKLOG.json`: RC4-A Dashboard/CRM, B sản phẩm/Excel/media/nguồn/kho, C vốn/tài chính/định giá/lợi nhuận, D Zalo/email/chứng từ/hậu mãi, E bảo mật/backup/recovery, F nghiệm thu quản trị. Không triển khai các hạng mục này. Kiến trúc HTML/CSS/JS/Python build/Cloudflare/GAS/Sheets/Drive giữ nguyên; 187 protected, 181 images, 22 backend, 7 flags false. Không live deployment. Không tự ký owner acceptance.

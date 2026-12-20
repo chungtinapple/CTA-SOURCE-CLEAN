@@ -1,0 +1,30 @@
+[
+  {
+    "id": "S1",
+    "title": "Cloudflare Pages Direct Upload",
+    "url": "https://developers.cloudflare.com/pages/get-started/direct-upload/",
+    "checked": "2026-12-02",
+    "use": "Các tệp dựng sẵn; hỗ trợ kéo thả thư mục/ZIP."
+  },
+  {
+    "id": "S2",
+    "title": "Google Apps Script quotas",
+    "url": "https://developers.google.com/apps-script/guides/services/quotas",
+    "checked": "2026-12-02",
+    "use": "Có hạn mức theo tài khoản, runtime; không bảo đảm miễn phí không giới hạn."
+  },
+  {
+    "id": "S3",
+    "title": "Google MailApp",
+    "url": "https://developers.google.com/apps-script/reference/mail/mail-app",
+    "checked": "2026-12-02",
+    "use": "script.send_mail scope; getRemainingDailyQuota."
+  },
+  {
+    "id": "S4",
+    "title": "Apps Script authorization",
+    "url": "https://developers.google.com/apps-script/guides/services/authorization",
+    "checked": "2026-12-02",
+    "use": "Quyền phụ thuộc người thực thi và cấu hình triển khai."
+  }
+]

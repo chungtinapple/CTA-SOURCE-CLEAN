@@ -1,0 +1,972 @@
+[
+  {
+    "name": "Máy chuẩn 17 triệu",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16800000,
+      "finalMax": 17000000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "batteryId bat_80_84",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16290000,
+      "finalMax": 16490000,
+      "rawTotalDeductionAbs": 510000,
+      "cappedTotalDeductionAbs": 510000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "batteryId bat_under80",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_under80",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15780000,
+      "finalMax": 15980000,
+      "rawTotalDeductionAbs": 1020000,
+      "cappedTotalDeductionAbs": 1020000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "appearanceId app_light",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_light",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16120000,
+      "finalMax": 16320000,
+      "rawTotalDeductionAbs": 680000,
+      "cappedTotalDeductionAbs": 680000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "appearanceId app_heavy",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_heavy",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15100000,
+      "finalMax": 15300000,
+      "rawTotalDeductionAbs": 1700000,
+      "cappedTotalDeductionAbs": 1700000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "partsId part_rep",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_rep",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15950000,
+      "finalMax": 16150000,
+      "rawTotalDeductionAbs": 850000,
+      "cappedTotalDeductionAbs": 850000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "partsId part_unknown",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_unknown",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 14760000,
+      "finalMax": 14960000,
+      "rawTotalDeductionAbs": 2040000,
+      "cappedTotalDeductionAbs": 2040000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "partsId part_severe",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_severe",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 13400000,
+      "finalMax": 13600000,
+      "rawTotalDeductionAbs": 3400000,
+      "cappedTotalDeductionAbs": 3400000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "partsId part_inspect_null",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_inspect_null",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16800000,
+      "finalMax": 17000000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "regionId lla",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "lla",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16300000,
+      "finalMax": 16500000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "regionId other",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "other",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16600000,
+      "finalMax": 16800000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_faceid",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_faceid"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 14250000,
+      "finalMax": 14450000,
+      "rawTotalDeductionAbs": 2550000,
+      "cappedTotalDeductionAbs": 2550000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_truetone",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_truetone"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16460000,
+      "finalMax": 16660000,
+      "rawTotalDeductionAbs": 340000,
+      "cappedTotalDeductionAbs": 340000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_speaker",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_speaker"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16290000,
+      "finalMax": 16490000,
+      "rawTotalDeductionAbs": 510000,
+      "cappedTotalDeductionAbs": 510000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_mic",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_mic"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16290000,
+      "finalMax": 16490000,
+      "rawTotalDeductionAbs": 510000,
+      "cappedTotalDeductionAbs": 510000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_camera",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_camera"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15440000,
+      "finalMax": 15640000,
+      "rawTotalDeductionAbs": 1360000,
+      "cappedTotalDeductionAbs": 1360000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_charge",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_charge"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16290000,
+      "finalMax": 16490000,
+      "rawTotalDeductionAbs": 510000,
+      "cappedTotalDeductionAbs": 510000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_buttons",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_buttons"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16460000,
+      "finalMax": 16660000,
+      "rawTotalDeductionAbs": 340000,
+      "cappedTotalDeductionAbs": 340000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_network",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_network"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15950000,
+      "finalMax": 16150000,
+      "rawTotalDeductionAbs": 850000,
+      "cappedTotalDeductionAbs": 850000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_touch",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_touch"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 14930000,
+      "finalMax": 15130000,
+      "rawTotalDeductionAbs": 1870000,
+      "cappedTotalDeductionAbs": 1870000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lỗi riêng chk_body",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_body"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 16290000,
+      "finalMax": 16490000,
+      "rawTotalDeductionAbs": 510000,
+      "cappedTotalDeductionAbs": 510000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Cộng dồn pin và vỏ",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_light",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 15610000,
+      "finalMax": 15810000,
+      "rawTotalDeductionAbs": 1190000,
+      "cappedTotalDeductionAbs": 1190000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Cộng dồn linh kiện",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_light",
+      "partsId": "part_rep",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 14760000,
+      "finalMax": 14960000,
+      "rawTotalDeductionAbs": 2040000,
+      "cappedTotalDeductionAbs": 2040000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Cộng dồn camera",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_light",
+      "partsId": "part_rep",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_camera"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 13400000,
+      "finalMax": 13600000,
+      "rawTotalDeductionAbs": 3400000,
+      "cappedTotalDeductionAbs": 3400000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Cộng dồn LL/A",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "lla",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_light",
+      "partsId": "part_rep",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_camera"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 12900000,
+      "finalMax": 13100000,
+      "rawTotalDeductionAbs": 3400000,
+      "cappedTotalDeductionAbs": 3400000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Không cộng chồng linh kiện",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_severe",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_faceid",
+        "chk_camera"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 12890000,
+      "finalMax": 13090000,
+      "rawTotalDeductionAbs": 3910000,
+      "cappedTotalDeductionAbs": 3910000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Không cộng chồng vỏ",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_heavy",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_touch",
+        "chk_body"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 14420000,
+      "finalMax": 14620000,
+      "rawTotalDeductionAbs": 2380000,
+      "cappedTotalDeductionAbs": 2380000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Hai nhóm chồng",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_heavy",
+      "partsId": "part_severe",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_faceid",
+        "chk_camera",
+        "chk_touch",
+        "chk_body"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 10510000,
+      "finalMax": 10710000,
+      "rawTotalDeductionAbs": 6290000,
+      "cappedTotalDeductionAbs": 6290000,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Trần 60%",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_under80",
+      "appearanceId": "app_heavy",
+      "partsId": "part_severe",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_faceid",
+        "chk_truetone",
+        "chk_speaker",
+        "chk_mic",
+        "chk_camera",
+        "chk_charge",
+        "chk_buttons",
+        "chk_network",
+        "chk_touch",
+        "chk_body"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 6600000,
+      "finalMax": 6800000,
+      "rawTotalDeductionAbs": 10370000,
+      "cappedTotalDeductionAbs": 10200000,
+      "isDeductionCapped": true,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Từ chối máy khóa",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "reject",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 0,
+      "finalMax": 0,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": true
+    }
+  },
+  {
+    "name": "Máy thiếu giá",
+    "input": {
+      "model": "iPhone SE (2020/2022)",
+      "storage": "512GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 0,
+      "finalMax": 0,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": true,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Máy đời thấp lỗi nặng",
+    "input": {
+      "model": "iPhone SE (2020/2022)",
+      "storage": "64GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_under80",
+      "appearanceId": "app_heavy",
+      "partsId": "part_severe",
+      "tradeId": "sell_cash",
+      "failedChecks": [
+        "chk_faceid",
+        "chk_truetone",
+        "chk_speaker",
+        "chk_mic",
+        "chk_camera",
+        "chk_charge",
+        "chk_buttons",
+        "chk_network",
+        "chk_touch",
+        "chk_body"
+      ],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 0,
+      "finalMax": 0,
+      "rawTotalDeductionAbs": 1098000,
+      "cappedTotalDeductionAbs": 1080000,
+      "isDeductionCapped": true,
+      "belowFloor": true,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Lên đời 13PM sang 15PM",
+    "input": {
+      "model": "iPhone 13 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "trade_up",
+      "failedChecks": [],
+      "upgradeId": "up_15pm_256",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 10100000,
+      "finalMax": 10300000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false,
+      "diffMin": 10900000,
+      "diffMax": 11100000
+    }
+  },
+  {
+    "name": "LL/A đời dưới 14",
+    "input": {
+      "model": "iPhone 13 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "lla",
+      "batteryId": "bat_85_plus",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "expected": {
+      "finalMin": 9600000,
+      "finalMax": 9800000,
+      "rawTotalDeductionAbs": 0,
+      "cappedTotalDeductionAbs": 0,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  },
+  {
+    "name": "Làm tròn VND",
+    "input": {
+      "model": "iPhone 15 Pro Max",
+      "storage": "256GB",
+      "eligibilityId": "clean",
+      "regionId": "vna",
+      "batteryId": "bat_80_84",
+      "appearanceId": "app_99",
+      "partsId": "part_zin",
+      "tradeId": "sell_cash",
+      "failedChecks": [],
+      "upgradeId": "",
+      "deliveryId": "local"
+    },
+    "overrideBase": 17000017,
+    "expected": {
+      "finalMin": 16290016,
+      "finalMax": 16490016,
+      "rawTotalDeductionAbs": 510001,
+      "cappedTotalDeductionAbs": 510001,
+      "isDeductionCapped": false,
+      "belowFloor": false,
+      "isUnpriced": false,
+      "isRejected": false
+    }
+  }
+]

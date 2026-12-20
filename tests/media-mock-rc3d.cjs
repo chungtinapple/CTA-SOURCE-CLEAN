@@ -1,0 +1,8 @@
+'use strict';
+// Per-worker service objects, no reset of the shared in-memory Drive contents.
+module.exports=function(a){const crypto=require('crypto'),db=()=>a.db(),patch=fn=>a.patchDb(fn),owner=()=>({getEmail:()=> 'owner@example.invalid'});
+function blob(v,mime,name){const b=Buffer.from(v);return{getBytes:()=>[...b],getName:()=>name,getContentType:()=>mime,getDataAsString:()=>b.toString()};}
+const props=get=>({getSharingAccess:()=>get().sharing||'PRIVATE',getOwner:owner,getEditors:()=>[],getViewers:()=>[]});
+function file(id){const get=()=>{const r=db().drive.files[id];if(!r)throw Error('NO_FILE');return r;};return{...props(get),getId:()=>id,isTrashed:()=>!!get().trashed,getBlob:()=>blob(Buffer.from(get().base64,'base64'),get().mime,get().name),setSharing(x){patch(d=>d.drive.files[id].sharing=x);return this;},setTrashed(x){patch(d=>d.drive.files[id].trashed=x);return this;}};}
+function folder(id){const get=()=>db().drive.folders[id];return{...props(get),getFilesByName(name){const ids=Object.keys(db().drive.files).filter(k=>{const f=db().drive.files[k];return f.name===name&&f.folder===id&&!f.trashed;});let i=0;return{hasNext:()=>i<ids.length,next:()=>file(ids[i++])};},createFile(b){const key=crypto.randomUUID();patch(d=>d.drive.files[key]={name:b.getName(),mime:b.getContentType(),base64:Buffer.from(b.getBytes()).toString('base64'),sharing:'PRIVATE',folder:id});return file(key);}};}
+a.ctx.Utilities.newBlob=blob;a.ctx.Utilities.base64Decode=s=>[...Buffer.from(s,'base64')];a.ctx.Utilities.base64Encode=b=>Buffer.from(b).toString('base64');a.ctx.DriveApp={Access:{PRIVATE:'PRIVATE'},Permission:{NONE:'NONE'},getFileById:file,getFolderById:folder};};

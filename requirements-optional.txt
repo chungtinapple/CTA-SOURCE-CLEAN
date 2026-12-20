@@ -1,0 +1,2 @@
+# Chỉ cần để chuyển ảnh bằng nap-anh.py, không cần cho xuất bản thông thường.
+Pillow>=11,<13

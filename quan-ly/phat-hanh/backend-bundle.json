@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 2,
+  "prices": {
+    "updatedAt": "2026-12-01T14:33:35+07:00",
+    "tradeIn": {
+      "iPhone SE (2020/2022)": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "64GB",
+        "prices": {
+          "64GB": 1800000,
+          "128GB": 2200000,
+          "256GB": 2600000,
+          "512GB": null,
+          "1TB": null
+        }
+      },
+      "iPhone Xs": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "256GB",
+        "prices": {
+          "64GB": 2400000,
+          "128GB": null,
+          "256GB": 2800000,
+          "512GB": 3000000,
+          "1TB": null
+        }
+      },
+      "iPhone XR": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": 2500000,
+          "128GB": 2900000,
+          "256GB": 3200000,
+          "512GB": null,
+          "1TB": null
+        }
+      },
+      "iPhone 11": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": 3500000,
+          "128GB": 4000000,
+          "256GB": 4400000,
+          "512GB": null,
+          "1TB": null
+        }
+      },
+      "iPhone 11 Pro": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "256GB",
+        "prices": {
+          "64GB": 4300000,
+          "128GB": null,
+          "256GB": 4900000,
+          "512GB": 5300000,
+          "1TB": null
+        }
+      },
+      "iPhone 11 Pro Max": {
+        "tier": 1,
+        "esim14Plus": false,
+        "pop": "256GB",
+        "prices": {
+          "64GB": 5100000,
+          "128GB": null,
+          "256GB": 5800000,
+          "512GB": 6200000,
+          "1TB": null
+        }
+      },
+      "iPhone 12 mini": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": 3500000,
+          "128GB": 4000000,
+          "256GB": 4400000,
+          "512GB": null,
+          "1TB": null
+        }
+      },
+      "iPhone 12": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": 4300000,
+          "128GB": 4800000,
+          "256GB": 5200000,
+          "512GB": null,
+          "1TB": null
+        }
+      },
+      "iPhone 12 Pro": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 6100000,
+          "256GB": 6600000,
+          "512GB": 7000000,
+          "1TB": null
+        }
+      },
+      "iPhone 12 Pro Max": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 7500000,
+          "256GB": 8200000,
+          "512GB": 8700000,
+          "1TB": null
+        }
+      },
+      "iPhone 13 mini": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 4800000,
+          "256GB": 5400000,
+          "512GB": 5900000,
+          "1TB": null
+        }
+      },
+      "iPhone 13": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 5800000,
+          "256GB": 6400000,
+          "512GB": 6900000,
+          "1TB": null
+        }
+      },
+      "iPhone 13 Pro": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 7900000,
+          "256GB": 8600000,
+          "512GB": 9100000,
+          "1TB": 9600000
+        }
+      },
+      "iPhone 13 Pro Max": {
+        "tier": 2,
+        "esim14Plus": false,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 9200000,
+          "256GB": 10000000,
+          "512GB": 10600000,
+          "1TB": 11200000
+        }
+      },
+      "iPhone 14": {
+        "tier": 2,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 7200000,
+          "256GB": 7900000,
+          "512GB": 8400000,
+          "1TB": null
+        }
+      },
+      "iPhone 14 Plus": {
+        "tier": 2,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 8200000,
+          "256GB": 9000000,
+          "512GB": 9600000,
+          "1TB": null
+        }
+      },
+      "iPhone 14 Pro": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 9600000,
+          "256GB": 10500000,
+          "512GB": 11200000,
+          "1TB": 11800000
+        }
+      },
+      "iPhone 14 Pro Max": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 12200000,
+          "256GB": 13200000,
+          "512GB": 14000000,
+          "1TB": 14800000
+        }
+      },
+      "iPhone 15": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 10800000,
+          "256GB": 11700000,
+          "512GB": 12400000,
+          "1TB": null
+        }
+      },
+      "iPhone 15 Plus": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 12200000,
+          "256GB": 13200000,
+          "512GB": 14000000,
+          "1TB": null
+        }
+      },
+      "iPhone 15 Pro": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 14200000,
+          "256GB": 15000000,
+          "512GB": 16200000,
+          "1TB": 17200000
+        }
+      },
+      "iPhone 15 Pro Max": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 17000000,
+          "512GB": 18800000,
+          "1TB": 20000000
+        }
+      },
+      "iPhone 16e": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 11200000,
+          "256GB": 12300000,
+          "512GB": 13500000,
+          "1TB": null
+        }
+      },
+      "iPhone 16": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 14500000,
+          "256GB": 15600000,
+          "512GB": 16800000,
+          "1TB": null
+        }
+      },
+      "iPhone 16 Plus": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 16000000,
+          "256GB": 17200000,
+          "512GB": 18500000,
+          "1TB": null
+        }
+      },
+      "iPhone 16 Pro": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "128GB",
+        "prices": {
+          "64GB": null,
+          "128GB": 17800000,
+          "256GB": 19200000,
+          "512GB": 20800000,
+          "1TB": 22200000
+        }
+      },
+      "iPhone 16 Pro Max": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 21500000,
+          "512GB": 23500000,
+          "1TB": 25000000
+        }
+      },
+      "iPhone 17e": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 14800000,
+          "512GB": 16200000,
+          "1TB": null
+        }
+      },
+      "iPhone Air": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 20800000,
+          "512GB": 22400000,
+          "1TB": 24200000
+        }
+      },
+      "iPhone 17": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 18800000,
+          "512GB": 20200000,
+          "1TB": null
+        }
+      },
+      "iPhone 17 Pro": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 23800000,
+          "512GB": 25800000,
+          "1TB": 27800000
+        }
+      },
+      "iPhone 17 Pro Max": {
+        "tier": 3,
+        "esim14Plus": true,
+        "pop": "256GB",
+        "prices": {
+          "64GB": null,
+          "128GB": null,
+          "256GB": 25900000,
+          "512GB": 29800000,
+          "1TB": 32000000
+        }
+      }
+    },
+    "catalog": {
+      "up_13pm_256": {
+        "price": 12900000,
+        "available": true
+      },
+      "up_14pro_128": {
+        "price": 12500000,
+        "available": true
+      },
+      "up_14pm_256": {
+        "price": 16200000,
+        "available": true
+      },
+      "up_15pm_256": {
+        "price": 21200000,
+        "available": true
+      },
+      "up_16pro_128": {
+        "price": 21500000,
+        "available": true
+      },
+      "up_16pm_256": {
+        "price": 25900000,
+        "available": true
+      },
+      "up_16pm_256_new": {
+        "price": 28500000,
+        "available": true
+      },
+      "up_17_256": {
+        "price": 22900000,
+        "available": true
+      },
+      "up_17pro_256": {
+        "price": 28900000,
+        "available": true
+      },
+      "up_17pm_256": {
+        "price": 33500000,
+        "available": true
+      }
+    }
+  },
+  "products": {
+    "_huongDanThemMay": [
+      "1. Thêm 1 mục vào mảng 'products' bên dưới: {\"id\": \"up_16_128\", \"name\": \"iPhone 16 128GB (99%)\", \"color\": \"Xanh Lưu Ly\", \"battery\": \"Pin 98%+\", \"cond\": \"Lướt đẹp 99%\", \"oldPrice\": null, \"tag\": \"Mới về\", \"group\": \"used\"}.",
+      "2. Chọn 'group': \"new\" (chỉ hiện ở khu MÁY MỚI) hoặc \"used\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.",
+      "3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \"up_16_128\": { \"price\": 17900000, \"available\": true }.",
+      "4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).",
+      "5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\"products-data\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server."
+    ],
+    "products": [
+      {
+        "id": "up_13pm_256",
+        "name": "iPhone 13 Pro Max 256GB (99%)",
+        "color": "Xanh Sierra Blue",
+        "battery": "Pin 88%+",
+        "cond": "Zin keng 99% • Pin 88%+",
+        "oldPrice": null,
+        "tag": "Sẵn hàng",
+        "group": "used"
+      },
+      {
+        "id": "up_14pro_128",
+        "name": "iPhone 14 Pro 128GB (99%)",
+        "color": "Tím Deep Purple",
+        "battery": "Pin 90%+",
+        "cond": "Zin 99% • Pin 90%+",
+        "oldPrice": 13500000,
+        "tag": "Bán chạy",
+        "group": "used"
+      },
+      {
+        "id": "up_14pm_256",
+        "name": "iPhone 14 Pro Max 256GB (99%)",
+        "color": "Tím Deep Purple",
+        "battery": "Pin 89%+",
+        "cond": "Zin 99% • Pin 89%+",
+        "oldPrice": null,
+        "tag": "Sẵn hàng",
+        "group": "used"
+      },
+      {
+        "id": "up_15pm_256",
+        "name": "iPhone 15 Pro Max 256GB (99%)",
+        "color": "Titan tự nhiên",
+        "battery": "Pin 94%+",
+        "cond": "Lướt đẹp 99% • Pin 94%+",
+        "oldPrice": 22500000,
+        "tag": "Đề xuất",
+        "group": "used"
+      },
+      {
+        "id": "up_16pro_128",
+        "name": "iPhone 16 Pro 128GB (Lướt 99%)",
+        "color": "Titan sa mạc",
+        "battery": "Pin 99%",
+        "cond": "Còn BH Apple • Pin 99%",
+        "oldPrice": null,
+        "tag": "Mới về",
+        "group": "used"
+      },
+      {
+        "id": "up_16pm_256",
+        "name": "iPhone 16 Pro Max 256GB (99%)",
+        "color": "Titan sa mạc",
+        "battery": "Pin 98%+",
+        "cond": "Lướt keng • Pin 98%+",
+        "oldPrice": 27200000,
+        "tag": "Hot",
+        "group": "used"
+      },
+      {
+        "id": "up_16pm_256_new",
+        "name": "iPhone 16 Pro Max 256GB (New)",
+        "color": "Titan sa mạc",
+        "battery": "100% (Mới)",
+        "cond": "Mới nguyên seal",
+        "oldPrice": null,
+        "tag": "Giá tốt",
+        "group": "new"
+      },
+      {
+        "id": "up_17_256",
+        "name": "iPhone 17 256GB (New)",
+        "color": "Xanh Băng",
+        "battery": "100% (Mới)",
+        "cond": "Mới nguyên seal",
+        "oldPrice": null,
+        "tag": "Mới về",
+        "group": "new"
+      },
+      {
+        "id": "up_17pro_256",
+        "name": "iPhone 17 Pro 256GB (New)",
+        "color": "Cam Vũ Trụ",
+        "battery": "100% (Mới)",
+        "cond": "Mới nguyên seal",
+        "oldPrice": null,
+        "tag": "Bán chạy",
+        "group": "new"
+      },
+      {
+        "id": "up_17pm_256",
+        "name": "iPhone 17 Pro Max 256GB (New)",
+        "color": "Cam Vũ Trụ",
+        "battery": "100% (Mới)",
+        "cond": "Mới nguyên seal",
+        "oldPrice": null,
+        "tag": "Flagship",
+        "group": "new"
+      }
+    ]
+  },
+  "rules": {
+    "_huongDan": "Nguồn công thức thu cũ được giữ nguyên hệ số. Sau khi sửa có phê duyệt: chạy dung-trang.py; nhập backend-bundle.json và kích hoạt phiên bản trong Sheet. Không dùng gia-han để che giá cũ.",
+    "PRICE_WARN_HOURS": 24,
+    "PRICE_MAX_AGE_HOURS": 48,
+    "SPREAD": 200000,
+    "MIN_TRADE_VALUE": 500000,
+    "TRADE_IN_SUBSIDY": 300000,
+    "REGION_DELTAS": {
+      "vna": 0,
+      "lla_esim14Plus": -500000,
+      "lla_default": -200000,
+      "other": -200000
+    },
+    "DEDUCTION_RATES": {
+      "MAX_TOTAL_DEDUCTION_PCT": 0.6,
+      "BATTERY": {
+        "bat_85_plus": 0,
+        "bat_80_84": 0.03,
+        "bat_under80": 0.06
+      },
+      "APPEARANCE": {
+        "app_99": 0,
+        "app_light": 0.04,
+        "app_heavy": 0.1
+      },
+      "PARTS": {
+        "part_zin": 0,
+        "part_rep": 0.05,
+        "part_unknown": 0.12,
+        "part_severe": 0.2,
+        "part_inspect_null": null
+      },
+      "SELF_CHECKS": {
+        "chk_faceid": 0.15,
+        "chk_truetone": 0.02,
+        "chk_speaker": 0.03,
+        "chk_mic": 0.03,
+        "chk_camera": 0.08,
+        "chk_charge": 0.03,
+        "chk_buttons": 0.02,
+        "chk_network": 0.05,
+        "chk_touch": 0.11,
+        "chk_body": 0.03
+      }
+    },
+    "OVERLAP_RULES": [
+      {
+        "group": "parts",
+        "optionId": "part_severe",
+        "checkIds": [
+          "chk_faceid",
+          "chk_camera"
+        ],
+        "noteText": "Đã tính ở mục Linh kiện"
+      },
+      {
+        "group": "appearance",
+        "optionId": "app_heavy",
+        "checkIds": [
+          "chk_body",
+          "chk_touch"
+        ],
+        "noteText": "Đã tính ở mục Ngoại hình"
+      }
+    ],
+    "TECHCOMBANK_INSTALLMENT": {
+      "IS_PARTNER": false,
+      "TENORS": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "MIN_AMOUNT": 3000000,
+      "FEE_MODE": "UNKNOWN",
+      "FEE_PCT_BY_TENOR_SPEC": {
+        "3": null,
+        "6": null,
+        "9": null,
+        "12": null
+      },
+      "HOTLINE": ""
+    },
+    "LOCAL_AREA_LABEL": "Khu vực được cửa hàng xác nhận",
+    "LOCAL_DELIVERY_LABEL": "Giao/nhận theo lịch và phí được xác nhận",
+    "LOCAL_FEE": 0,
+    "LOCAL_NOTE": "Hẹn giờ và địa điểm giao/nhận qua Zalo",
+    "REMOTE_RECEIVE_NOTE": "",
+    "SHIP_FEE_DEFAULT": 45000,
+    "STOCK_REGION": "VN/A",
+    "GUARANTEE_LINE": "Điều kiện được xác nhận riêng theo chiếc máy",
+    "WARRANTY_TEXT": "Bảo hành theo hồ sơ chiếc đã được cửa hàng duyệt",
+    "WARRANTY_TEXT_NEW": "Đối chiếu tình trạng bảo hành Apple của chiếc thực tế"
+  },
+  "hash": "affafd5ab90957711c9ed6ed1d2f09aa75bd5476d5fc95fb524deff525bb2278",
+  "priceVersion": "P-affafd5ab9095771",
+  "ruleVersion": "R-02baf0584130eea1"
+}

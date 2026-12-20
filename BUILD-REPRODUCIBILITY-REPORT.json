@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0-rc.3.e2.1",
+  "sourceFingerprint": "27d4e4847150ba20e38d8e0a4f53aa5e070ba3812b1c9c05a3b6b7340c5be425",
+  "status": "PASS_TWO_INDEPENDENT_SOURCE_CREATION_ORDERS",
+  "fileCounts": [
+    235,
+    235
+  ],
+  "differences": [],
+  "includesBuildManifest": true,
+  "metadataExceptions": [],
+  "sourceReport": "evidence/rc3e21/final-e21-3/a19-build.json",
+  "sourceReportSha256": "9d9455b6daced97fa9ddef63a8e3249875e98cd82e8ed6980468b0d3997ca2f6",
+  "finalZipRebuild": "Recorded in external CT-RC3-E2.1-VERIFY.json after packaging"
+}

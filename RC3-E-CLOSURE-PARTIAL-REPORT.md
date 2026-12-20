@@ -1,0 +1,7 @@
+# RC3-E CLOSURE — PARTIAL, no RC4
+
+Fingerprint: `d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450`. Parent COMPLETED verified. A22: 336/336 static and 2/2 actual landmark/skip. A23: 8/8 historical stress + 8/8 effective-195; A21 308/308 static, 12/12 interactions, 44/44 header fixtures. A24: 21/21 transaction/validation. Inter actual local render verified; Playfair upright/italic missing U+031B and U+20AB, BLOCKED. The 2 browser CDP FAIL (hidden mobile nodes) retained, two follow-up visible node observations PASS; no claim WCAG/physical/native/CWV.
+
+New full regression 3,499 PASS, 0 FAIL, 0 SKIP, 1 NOT_RUN; separate BI04 118/118; 82 log/result pairs verified; exact 3,500 + 118 historical IDs preserved. Additional audits not counted in main. 187 protected, 181 original images, 22 backend, 5,391 inherited evidence and both HD hero hashes unchanged. Seven commercial flags false; no activation or production. Source code inventory 435 files, 12 additions/modifications, none deleted.
+
+Build 253 resources including manifest, two idempotent rebuilds. Public/Preview 253/253 website hashes identical; preview binds loopback; 9 actual viewport screenshots. This is a PARTIAL handoff, not RC3-E owner approval. See A22/A23/A24, font, performance, accessibility, design acceptance, remaining live and RC4 handoff reports. Do not start RC4 before independent audit and owner decision.

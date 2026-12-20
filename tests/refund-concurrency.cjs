@@ -1,0 +1,14 @@
+'use strict';
+const {Worker,isMainThread,parentPort,workerData}=require('worker_threads');const {make,ROOT}=require('./gas-mock.cjs');const fs=require('fs'),path=require('path'),assert=require('assert');
+if(!isMainThread){const a=make({shared:workerData.shared}),gate=new Int32Array(workerData.shared,0,8);a.setClock(workerData.clock);const nonce=a.authorize();parentPort.postMessage({ready:true});Atomics.wait(gate,2,0);parentPort.postMessage({result:a.call('adminRpc','refund.confirm',workerData.data,nonce)});}
+else (async()=>{const{fixture,rid}=require('./checkout-fixture-adapter.cjs');const tests=[];
+ for(const mode of ['SAME_OPERATION','DISTINCT_PARTIAL','DISTINCT_FULL']){try{
+ const shared=new SharedArrayBuffer(8*1024*1024),gate=new Int32Array(shared,0,8),f=fixture({shared}),o=f.create(),p=f.payment(o,'DEPOSIT');f.receipt(p,2000000);f.a.setClock(f.a.clock()+2*3600000);f.a.authorize();f.a.call('adminRpc','health',{},'LOCAL_NONCE');
+ const data={id:o.id,amount:mode==='DISTINCT_PARTIAL'?1000000:2000000,requestId:rid(),bankRef:'REFUND-'+rid(),checkedInBank:true,note:'Local concurrent refund bank evidence'};let ready=0;const workers=[],results=[];
+ await Promise.all([0,1].map(i=>new Promise((resolve,reject)=>{const d=i&&mode!=='SAME_OPERATION'?{...data,requestId:rid(),bankRef:'REFUND-'+rid()}:data;const w=new Worker(__filename,{workerData:{shared,data:d,clock:f.a.clock()}});workers.push(w);w.on('error',reject);w.on('message',m=>{if(m.ready){ready++;if(ready===2){Atomics.store(gate,2,1);Atomics.notify(gate,2,2);}}else{results.push(m.result);resolve();}});w.on('exit',c=>{if(c)reject(Error('Worker failed '+c));});})));for(const w of workers)await w.terminate();
+ assert.equal(f.a.call('get_','Đơn_Hàng',o.id).refunded,2000000);assert.equal(f.a.call('get_','Kho_Chiếc','TEST-UNIT-1').status,'READY');assert.equal(f.a.call('rows_','Thanh_Toán').filter(r=>r.kind==='REFUND').length,mode==='DISTINCT_PARTIAL'?2:1);assert.deepEqual(f.a.call('consistency_'),[]);
+ if(mode==='SAME_OPERATION')assert.equal(results.filter(r=>r.status==='ALREADY_SAVED').length,1);if(mode==='DISTINCT_FULL')assert.equal(results.filter(r=>!r.ok).length,1);if(mode==='DISTINCT_PARTIAL')assert(results.every(r=>r.ok));
+ tests.push({name:mode,status:'PASS',results:results.map(r=>({ok:r.ok,status:r.status,code:r.code}))});console.log('PASS',mode);
+ }catch(e){tests.push({name:mode,status:'FAIL',error:e.stack});console.log('FAIL',mode,e.message);}}
+ const out={environment:'Two actual Node workers, shared Sheets adapter, Atomics lock; not Google concurrency',passed:tests.filter(t=>t.status==='PASS').length,failed:tests.filter(t=>t.status==='FAIL').length,tests};fs.mkdirSync(path.join(ROOT,'evidence/current'),{recursive:true});fs.writeFileSync(path.join(ROOT,'evidence/current/refund-concurrency.json'),JSON.stringify(out,null,2));process.exitCode=out.failed?1:0;
+})();

@@ -1,0 +1,6 @@
+# A24 — Installation integrity
+Bộ cài cũ thay toàn CSS, chỉ kiểm magic bytes và license sơ bộ. Sửa `tools/install-webfonts.py`: preflight sâu bắt buộc, kiểm regular paths, cặp Playfair đầy đủ, hash input; append CSS bảo toàn nguyên byte gốc, bao gồm kerning/tabular-nums; stage ngoài allowlist, backup/record/payload trước CSS commit cuối, rollback khi lỗi; CLI --rollback kiểm hash trước xóa. `verify-webfonts.py` kiểm family/variable wght/italic/cmap/embedding flag, copyright/OFL metadata và license đầy đủ. Không giảm tập 245 glyph cần thiết. Không đổi CSP, logo hay backend.
+
+21/21 ca test transaction, preflight và negative path PASS (`tests/a24-webfont-installation.py`, `evidence/rc3e_closure/audits/a24-final.json`). Bốn lỗi inject tại mỗi bước replace đều rollback sạch; precommit crash được khôi phục. Inter original binary 352240 byte được giữ nguyên, chỉ hai tệp font/license thêm vào Public. Playfair pair blocked vì thiếu U+031B và U+20AB, không convert hoặc cài.
+
+Cách rollback trên **bản sao nguồn**: `py tools/install-webfonts.py --rollback`, `py tools/dung-trang.py`, `py tools/build-rc2.py`, rồi kiểm thử lại; không rollback production, không sửa báo cáo cũ. Nếu bị kill trước commit mà không có record, script dừng để kiểm tra thủ công, không tự xóa dữ liệu chưa biết. Fingerprint d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450.

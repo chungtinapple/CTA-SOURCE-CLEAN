@@ -1,0 +1,111 @@
+{
+  "_huongDanThemMay": [
+    "1. Thêm 1 mục vào mảng 'products' bên dưới: {\"id\": \"up_16_128\", \"name\": \"iPhone 16 128GB (99%)\", \"color\": \"Xanh Lưu Ly\", \"battery\": \"Pin 98%+\", \"cond\": \"Lướt đẹp 99%\", \"oldPrice\": null, \"tag\": \"Mới về\", \"group\": \"used\"}.",
+    "2. Chọn 'group': \"new\" (chỉ hiện ở khu MÁY MỚI) hoặc \"used\" (chỉ hiện ở khu MÁY CŨ HOT) — mỗi máy chỉ xuất hiện ở MỘT khu.",
+    "3. Mở file gia.json -> mục 'catalog', thêm cùng mã id: \"up_16_128\": { \"price\": 17900000, \"available\": true }.",
+    "4. Chép ảnh sản phẩm tỉ lệ 4:3 hoặc 1:1 định dạng .webp vào images/products/up_16_128.webp (nếu chưa có ảnh, web tự hiện hình minh họa SVG).",
+    "5. (Dự phòng) Đồng bộ mảng sản phẩm vào thẻ <script id=\"products-data\"> trong index.html nếu muốn chạy trực tiếp file HTML không qua server."
+  ],
+  "products": [
+    {
+      "id": "up_13pm_256",
+      "name": "iPhone 13 Pro Max 256GB (99%)",
+      "color": "Xanh Sierra Blue",
+      "battery": "Pin 88%+",
+      "cond": "Zin keng 99% • Pin 88%+",
+      "oldPrice": null,
+      "tag": "Sẵn hàng",
+      "group": "used"
+    },
+    {
+      "id": "up_14pro_128",
+      "name": "iPhone 14 Pro 128GB (99%)",
+      "color": "Tím Deep Purple",
+      "battery": "Pin 90%+",
+      "cond": "Zin 99% • Pin 90%+",
+      "oldPrice": 13500000,
+      "tag": "Bán chạy",
+      "group": "used"
+    },
+    {
+      "id": "up_14pm_256",
+      "name": "iPhone 14 Pro Max 256GB (99%)",
+      "color": "Tím Deep Purple",
+      "battery": "Pin 89%+",
+      "cond": "Zin 99% • Pin 89%+",
+      "oldPrice": null,
+      "tag": "Sẵn hàng",
+      "group": "used"
+    },
+    {
+      "id": "up_15pm_256",
+      "name": "iPhone 15 Pro Max 256GB (99%)",
+      "color": "Titan tự nhiên",
+      "battery": "Pin 94%+",
+      "cond": "Lướt đẹp 99% • Pin 94%+",
+      "oldPrice": 22500000,
+      "tag": "Đề xuất",
+      "group": "used"
+    },
+    {
+      "id": "up_16pro_128",
+      "name": "iPhone 16 Pro 128GB (Lướt 99%)",
+      "color": "Titan sa mạc",
+      "battery": "Pin 99%",
+      "cond": "Còn BH Apple • Pin 99%",
+      "oldPrice": null,
+      "tag": "Mới về",
+      "group": "used"
+    },
+    {
+      "id": "up_16pm_256",
+      "name": "iPhone 16 Pro Max 256GB (99%)",
+      "color": "Titan sa mạc",
+      "battery": "Pin 98%+",
+      "cond": "Lướt keng • Pin 98%+",
+      "oldPrice": 27200000,
+      "tag": "Hot",
+      "group": "used"
+    },
+    {
+      "id": "up_16pm_256_new",
+      "name": "iPhone 16 Pro Max 256GB (New)",
+      "color": "Titan sa mạc",
+      "battery": "100% (Mới)",
+      "cond": "Mới nguyên seal",
+      "oldPrice": null,
+      "tag": "Giá tốt",
+      "group": "new"
+    },
+    {
+      "id": "up_17_256",
+      "name": "iPhone 17 256GB (New)",
+      "color": "Xanh Băng",
+      "battery": "100% (Mới)",
+      "cond": "Mới nguyên seal",
+      "oldPrice": null,
+      "tag": "Mới về",
+      "group": "new"
+    },
+    {
+      "id": "up_17pro_256",
+      "name": "iPhone 17 Pro 256GB (New)",
+      "color": "Cam Vũ Trụ",
+      "battery": "100% (Mới)",
+      "cond": "Mới nguyên seal",
+      "oldPrice": null,
+      "tag": "Bán chạy",
+      "group": "new"
+    },
+    {
+      "id": "up_17pm_256",
+      "name": "iPhone 17 Pro Max 256GB (New)",
+      "color": "Cam Vũ Trụ",
+      "battery": "100% (Mới)",
+      "cond": "Mới nguyên seal",
+      "oldPrice": null,
+      "tag": "Flagship",
+      "group": "new"
+    }
+  ]
+}

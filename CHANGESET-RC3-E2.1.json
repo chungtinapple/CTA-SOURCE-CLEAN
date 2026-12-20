@@ -1,0 +1,149 @@
+{
+  "baseZipSha256": "05657644194037312ac43f9c7fc3862f75b94fcfc7225347c197e6f2120edb1d",
+  "version": "2.0.0-rc.3.e2.1",
+  "sourceFingerprint": "27d4e4847150ba20e38d8e0a4f53aa5e070ba3812b1c9c05a3b6b7340c5be425",
+  "sourceFiles": [
+    {
+      "path": "404.html",
+      "before": "af8001fdd57f9eb388bd1c1da37307d802e77565ca5951a98645b4961e45b9a3",
+      "after": "e72b232e8df62fd39d3c5c9a96b98db90e2f73b21d7ab1988c6dee3d37a88258",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "assets/illustrations/ct-hero-scene.webp",
+      "before": null,
+      "after": "5008f0f0a2443c25506f51831312fb794f5a31e5b8c9d6ab6285297d6059234a",
+      "kind": "ADDED"
+    },
+    {
+      "path": "assets/premium.js",
+      "before": "74a8eaa1b833df2500f827fa90bbfbd1dc7e068fb393ac2e81d08fd9f1c82c31",
+      "after": "ff949ba44281017b268a74f622d9124304b4acdd914288916713ac9a6282bd57",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "assets/refinement-e21.css",
+      "before": null,
+      "after": "a2e82b104346c66e0d6caf4ccb2ce7d681fb9be10315a1feb95a37aca8197b85",
+      "kind": "ADDED"
+    },
+    {
+      "path": "assets/typography.css",
+      "before": null,
+      "after": "509c7166a897a9e275fe654f401a38f59ce29a43ad34617158ee2647bd64dbaf",
+      "kind": "ADDED"
+    },
+    {
+      "path": "bao-hanh.html",
+      "before": "f3f35033181efc7189db4704ecde14d208a072e854e4a8e6f1125323091bb2e1",
+      "after": "fa3e0f618e1760614fced16f6c60a238092f85edb336d6953af21abd7cf90f7e",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "chinh-sach.html",
+      "before": "31101ff94c0cabfcda7372b3ca06eb6c94660ebddfe53d637b3360e436a1c510",
+      "after": "960c1c132a116bb9b8c4dd6d410164c6193dfb20da57fe00f1064154ddaacc90",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "dat-hang.html",
+      "before": "31967e552a0d57114433e3187790d31aecd1dd5361415a72db9ed0407271bcca",
+      "after": "c00c8c9f9189afdf1877caf1d3edf3853da5e22e61c2de69fa56d73d4199b081",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "index.html",
+      "before": "7f77eb2b61e9980516e3ac50c8f1e2076b2066a11b388ab4c2272f8a42c66e1e",
+      "after": "3d57372c6f878a42304ef7cd7e28a965198bf208f55ef06b30e9136b6478e90b",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "iphone.html",
+      "before": "4a4508d6e65e3368185f37c82d9b195111a6ec04afc09efbc4f4886dfad5a796",
+      "after": "3616ab5fb6dbaa55e29f5058a8e4973501fc59f4bbc0f510676bbf4003ed0139",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "lien-he.html",
+      "before": "2e037f471649a93b0313f226a13dc1d65d670a4388dc0902a4096f7fdbf1c413",
+      "after": "4930f9e3d5571f171158175d410126425e66588951ffc611a366e54deb6b5816",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "release.json",
+      "before": "941112436fae74682f33bfab9fcaf5cf4173c60683ff13f7e255800c3292ff54",
+      "after": "e8b2a1ebae70b094d8450f29e761ab8eb2fd82b3aed33a8d3440ecc6beaf6178",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "tests/a19-build.py",
+      "before": null,
+      "after": "b96d5cbae1da32d2e643005fe8ce4f208b58cf2ef8823f2c6d4bf35867ed643e",
+      "kind": "ADDED"
+    },
+    {
+      "path": "tests/fixtures/e2-baseline-ids.json",
+      "before": null,
+      "after": "90b5274583e3b31a1e28e819271d02ea47c32cb0aa70ce93f411ac212e35b671",
+      "kind": "ADDED"
+    },
+    {
+      "path": "tests/fixtures/e21-suite-registry.json",
+      "before": null,
+      "after": "4345696d9fff52d927875e9a55439a6016a71c5a890191bbedc9277f56192f99",
+      "kind": "ADDED"
+    },
+    {
+      "path": "tests/rc3e21-ui.py",
+      "before": null,
+      "after": "bf01ca1eb9fa8f955ac73e0ac6d3844ffec6ee982521108be1b94a84283c09d7",
+      "kind": "ADDED"
+    },
+    {
+      "path": "tests/run-rc3e21.py",
+      "before": null,
+      "after": "470c81dce1f10a916bde6db859796a6da17af414a67a03ac4ddaec7c865af024",
+      "kind": "ADDED"
+    },
+    {
+      "path": "thanh-toan.html",
+      "before": "a16d692f9203223bc95ba6db556d6b1a9b2c00c2833f3281ffe2792d61eb2409",
+      "after": "ec7c769b26347bbdd12790a8e8af18151d3bb8aded9deff6880d8fbfab987f29",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "tools/install-webfonts.py",
+      "before": null,
+      "after": "fbf392037e4c473ffdb1185b488512e61051d97c4b80b15c26d1eaff2e380acf",
+      "kind": "ADDED"
+    },
+    {
+      "path": "tools/mau/home-hero.mau.html",
+      "before": "f75b223e8840b71e6bbfbb8e965aa3d401d4596ff0b1e95033861d8e995d37d6",
+      "after": "6ae57a3acaba67e25c1b1fe1c8775ffebe15e7f145fb73a44da8f63c78f7da4b",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "tools/security-finalize.py",
+      "before": "ebf85d98a5655055ede788589a38dbd7e4e0f8fd8d151dbab938b166654efbc8",
+      "after": "27aec1980ec37ef6b4886fd834ada5d7be90bb3faa45abdcb819bf7917574cfc",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "tools/storefront.py",
+      "before": "058a60aa3fba6ddf3f8395d8869fdcf9b5b9d406f94264a33a20ca5f6b93bbc0",
+      "after": "ec2d08e55e02d91b56b828f87dd3b0842e5f5dcb767983ed9e29ebef06144dc6",
+      "kind": "CHANGED"
+    },
+    {
+      "path": "tra-cuu.html",
+      "before": "25407611cd143177a3574f2111554d9c5562931573bddb66de5a0b6c4f9f57d4",
+      "after": "eda12fc4264235f98477e3deb6e39c2609edca436a54c05e667c218d1e1e60f2",
+      "kind": "CHANGED"
+    }
+  ],
+  "oldTestFilesChanged": [],
+  "excludedGeneratedFixture": "tests/fixtures/payment-view.json",
+  "backendChanged": false,
+  "pricingFormulaChanged": false
+}

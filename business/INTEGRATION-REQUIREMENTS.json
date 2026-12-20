@@ -1,0 +1,2000 @@
+{
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "classificationMeaning": "ALREADY_IMPLEMENTED = code path observed only; not whole requirement complete or live-tested.",
+  "requirements": [
+    {
+      "id": "I01",
+      "requirement": "Thông tin liên hệ/ngân hàng tập trung",
+      "classification": "NEEDS_CONFIGURATION",
+      "phase": "INTEGRATION",
+      "module": "thong-tin.json; Brand.gs; build",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 54,
+          "lineEnd": 57,
+          "anchor": "function defaultConfig_",
+          "excerpt": "function defaultConfig_() {\n  return {leads:false,orders:false,payments:false,policiesApproved:false,liveAcceptance:false,holdMinutes:null,depositVnd:null,\n    storePickup:false,deliveryFeeVnd:null,quoteHoldHours:null,bankVerifiedHash:'',policyVersion:'',unitPhotosEnabled:false,unitPhotoPolicyVersion:'',manualTradeApprovalEnabled:false,manualTradePolicyVersion:'',manualTradeApprovalTypes:[],maxRows:5000};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E01",
+        "E14"
+      ],
+      "observationAndGap": "Bổ sung TikTok và dữ liệu hợp pháp theo allowlist; không đổi số tài khoản.",
+      "acceptanceCriteria": "Cấu hình/hash ngân hàng đồng bộ; không suy pháp nhân từ beneficiary.",
+      "mandatoryTests": "Mọi trang liên hệ; bank hash; public/private; all flags false",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I02",
+      "requirement": "Logo/Inter/màu/slogan",
+      "classification": "NEEDS_OWNER_APPROVAL",
+      "phase": "INTEGRATION",
+      "module": "templates/assets/Admin/Portal/phiếu",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:tools/dung-trang.py",
+          "file": "tools/dung-trang.py",
+          "lineStart": 10,
+          "lineEnd": 15,
+          "anchor": "def ",
+          "excerpt": "def build(root=ROOT):\n    c=load(root/'thong-tin.json');generate_config(root);g=load(root/'gia.json');products=load(root/'products.json')['products'];links=[]\n    (root/'may').mkdir(exist_ok=True)\n    for p in products:\n        pid=p['id'];item=g['catalog'][pid];image=f'../images/products/{pid}.webp'\n        if not (root/'images/products'/f'{pid}.webp').exists():image='../images/icons/apple-touch-icon.png'",
+          "sha256": "963d9fcb23448056f6a9fda05c9358849424fa396585787e83a0e8bf6646f3c7",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E01"
+      ],
+      "observationAndGap": "Dùng masterCT01 được duyệt, không thay181 ảnh gốc.",
+      "acceptanceCriteria": "Nguồn sinh trang có nhận diện được duyệt; dựng lại giữ hash ảnh gốc.",
+      "mandatoryTests": "8viewport;small icons;contrast;build/update/rollback",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I03",
+      "requirement": "Giữ máy, lock, journal và replay",
+      "classification": "ALREADY_IMPLEMENTED",
+      "phase": "RETAIN_AND_REGRESS",
+      "module": "google-apps-script.gs; Ledger.gs",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 105,
+          "lineEnd": 109,
+          "anchor": "function locked_",
+          "excerpt": "function locked_(fn) {\n  const lock = LockService.getScriptLock(); if (!lock.tryLock(5000)) fail_('BUSY');\n  try { recover_(); expireHolds_(); return fn(); } finally { try { SpreadsheetApp.flush(); } finally { lock.releaseLock(); } }\n}\nfunction capability_(obj, token) {",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 82,
+          "lineEnd": 90,
+          "anchor": "function tx_",
+          "excerpt": "function tx_(key, requestHash, actor, build) {\n  const prior = operation_(key);\n  if (prior) { if (prior.hash !== requestHash) fail_('CONFLICT'); if (prior.state !== 'COMMITTED') fail_('PENDING'); return {status:'ALREADY_SAVED',data:prior.result}; }\n  const p = build();\n  const op = {id:key,createdAt:now_(),state:'PREPARED',hash:requestHash,actor:actor || 'PUBLIC',writes:p.writes,result:p.result};\n  put_('Yêu_Cầu_Xử_Lý',op); SpreadsheetApp.flush(); // The entire plan is durable BEFORE the first business write.\n  applyPlan_(op);\n  return {status:'SAVED',data:p.result};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15/A07"
+      ],
+      "observationAndGap": "Đã thấy cơ chế trong mã; không suy đã live hoặc không lỗi.",
+      "acceptanceCriteria": "Cùng chiếc/cùng key không trùng; recovery cùng request.",
+      "mandatoryTests": "F18–21;A05–15;A07 xác định2thứ tự;crash points",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I04",
+      "requirement": "Checkout xác nhận đúng chiếc/giá/hạn",
+      "classification": "ALREADY_IMPLEMENTED",
+      "phase": "RETAIN_AND_REGRESS",
+      "module": "Checkout.gs; Portal.html",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 35,
+          "lineEnd": 56,
+          "anchor": "function validateCheckout_",
+          "excerpt": "function validateCheckout_(d,u,b,c) {\n  // RC3-C A10: only NEW creation reaches this guard. Durable replay is handled\n  // before validation in publicRpc/tx_, including pre-migration operations.\n  if (d.checkoutVersion===undefined) fail_('CHECKOUT_VERSION_REQUIRED');\n  if (d.checkoutVersion!==1) fail_('TERMS_REQUIRED');\n  if (d.termsConsent!==true) fail_('TERMS_REQUIRED');\n  if (!checkoutEnabled_(c)) fail_('FEATURE_DISABLED');\n  if(typeof d.previewId!=='string'||!d.previewId)fail_('PREVIEW_REQUIRED');\n  const id=text_(d.previewId,80,true);\n  if(!/^PV-[A-F0-9]{32}$/.test(id))fail_('PREVIEW_REQUIRED');\n  const raw=CacheService.getScriptCache().get('ct-preview:'+id);\n  if(!raw)fail_('PREVIEW_EXPIRED');\n  const preview=JSON.parse(raw);\n  if(!Number.isFinite(Date.parse(preview.expiresAt))||Date.parse(preview.expiresAt)<=Date.now())fail_('PREVIEW_EXPIRED');\n  if(preview.kind!=='PURCHASE_PREVIEW'||preview.reserved!==false||\n     preview.productId!==u.productId||(d.productId!==undefined&&d.productId!==u.productId)||\n     preview.priceVersion!==b.priceVersion||preview.ruleVersion!==b.ruleVersion||\n     preview.price!==price_(b,u.productId)||preview.fee!==checkoutTerms_(c,d.delivery)||\n     preview.total!==preview.price+preview.fee||\n     preview.unitId!==u.id||preview.delivery!==d.delivery||d.previewFingerprint!==preview.fingerprint||\n     d.policyVersion!==preview.policyVersion||d.ruleVersion!==preview.ruleVersion||\n     checkoutStamp_(u,b,c,d.delivery)!==preview.fingerprint)fail_('OFFER_CHANGED');",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Giữ checkoutVersion1 và tái kiểm trong khóa.",
+      "acceptanceCriteria": "Không tạo mới theo legacy thiếu preview.",
+      "mandatoryTests": "A09–11;price/fee/stock/terms changed;network/replay",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I05",
+      "requirement": "Phí giao theo từng đơn/chuyến",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Checkout.gs; Admin/Portal; fee quote model",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 9,
+          "lineEnd": 13,
+          "anchor": "function checkoutTerms_",
+          "excerpt": "function checkoutTerms_(c,delivery) {\n  if (delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); return 0; }\n  if (delivery === 'DELIVERY') return CTCore.money(c.deliveryFeeVnd,0,5000000);\n  fail_('DELIVERY_NOT_APPROVED');\n}",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 14,
+          "lineEnd": 19,
+          "anchor": "function checkoutStamp_",
+          "excerpt": "function checkoutStamp_(u,b,c,delivery) {\n  return hash_(CTCore.canonical({unit:publicUnit_(u,b),checked:u.checked,updatedAt:u.updatedAt || '',\n    priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,policyVersion:c.policyVersion,\n    holdMinutes:c.holdMinutes,depositVnd:c.depositVnd,delivery,fee:checkoutTerms_(c,delivery)}));\n}\nfunction checkoutPreview_(d,c) {",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E09",
+        "E10"
+      ],
+      "observationAndGap": "Hiện DELIVERY dùng một c.deliveryFeeVnd; chưa coi sheet phí là tính năng backend.",
+      "acceptanceCriteria": "Fee quote có id/expiry/nguồn/phê duyệt; total backend; khách xác nhận lại khi đổi.",
+      "mandatoryTests": "UNKNOWN không thành0;race fee;old QR;no hidden surcharge",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I06",
+      "requirement": "PA-A tỷ lệ/cap và bản chất pháp lý",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "INTEGRATION",
+      "module": "order schema; Payments; terms snapshot",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 54,
+          "lineEnd": 57,
+          "anchor": "function defaultConfig_",
+          "excerpt": "function defaultConfig_() {\n  return {leads:false,orders:false,payments:false,policiesApproved:false,liveAcceptance:false,holdMinutes:null,depositVnd:null,\n    storePickup:false,deliveryFeeVnd:null,quoteHoldHours:null,bankVerifiedHash:'',policyVersion:'',unitPhotosEnabled:false,unitPhotoPolicyVersion:'',manualTradeApprovalEnabled:false,manualTradePolicyVersion:'',manualTradeApprovalTypes:[],maxRows:5000};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E06",
+        "E14"
+      ],
+      "observationAndGap": "Hiện depositTarget lấy một depositVnd; cần legalNature và công thức đã duyệt.",
+      "acceptanceCriteria": "ADVANCE/SECURITY_DEPOSIT riêng; không thu cọc trùng hoặc phạt tự động.",
+      "mandatoryTests": "0/no advance;min cap;revision;F20;late payment;extra penalty outside refund",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I07",
+      "requirement": "Kho/sản phẩm ngoài shop",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "SupplierOffer/Purchase/Inventory/Admin",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 393,
+          "lineEnd": 412,
+          "anchor": "action === 'stock.save'",
+          "excerpt": "  } else if (action === 'stock.save') {\n    const id=text_(d.id,60,true); if (!/^[A-Za-z0-9_-]{3,60}$/.test(id)) fail_('INVALID_UNIT_ID');\n    const prior=get_('Kho_Chiếc',id); if (prior && (prior.orderId || ['RESERVED','SOLD','WARRANTY'].includes(prior.status))) fail_('UNIT_LOCKED');\n    const b=activeBundle_(); if (!b.prices.catalog[d.productId]) fail_('UNKNOWN_PRODUCT');\n    if (!['UNCHECKED','READY','UNAVAILABLE'].includes(d.status)) fail_('INVALID_UNIT_STATUS');\n    const product=b.products.products.find(x=>x.id===d.productId); const capacity=product && product.name.match(/(64GB|128GB|256GB|512GB|1TB)/i); if (capacity && String(d.storage).toUpperCase()!==capacity[1].toUpperCase()) fail_('UNIT_VARIANT_MISMATCH');\n    const photos=d.photos || []; if (!Array.isArray(photos) || photos.length>12 || photos.some(u => typeof u !== 'string' || !/^(images\\/|https:\\/\\/)/.test(u))) fail_('INVALID_PHOTO_URL');\n    if(prior&&prior.productId!==d.productId&&(prior.photoAssets||[]).length)fail_('MEDIA_UNIT_CHANGED');\n    const u={photoAssets:prior?prior.photoAssets||[]:[],mediaRevision:prior?prior.mediaRevision||0:0,id,productId:text_(d.productId,80,true),color:text_(d.color,80,true),storage:text_(d.storage,20,true),battery:text_(d.battery,40,false),\n      condition:text_(d.condition,500,true),repairs:text_(d.repairs,500,false),accessories:text_(d.accessories,300,false),photos,\n      photoKind:d.photoKind === 'ACTUAL' ? 'ACTUAL' : 'ILLUSTRATION',batteryVerified:d.batteryVerified!==false&&!!d.battery,colorVerified:d.colorVerified!==false&&!!d.color,conditionVerified:d.conditionVerified!==false&&!!d.condition,checked:d.checked === true,status:d.status,orderId:'',holdUntil:'',\n      cost:d.cost === '' || d.cost == null ? null : CTCore.money(d.cost,0),location:text_(d.location,100,false),imei:text_(d.imei,20,false),\n      warrantyPolicy:text_(d.warrantyPolicy,500,false),checkedBy:email,updatedAt:stamp,createdAt:prior ? prior.createdAt : stamp};\n    if (u.status === 'READY' && (!u.checked || !u.warrantyPolicy)) fail_('INSPECTION_REQUIRED');\n    writes.push({table:'Kho_Chiếc',data:u});result={id};\n  } else if (action === 'crm.update') {\n    const lead=get_('Leads',d.id);if (!lead) fail_('NOT_FOUND');\n    if (!['NEW','CONTACTED','CONSULTING','APPOINTMENT','QUOTED','WON','LOST'].includes(d.status)) fail_('INVALID_STATUS');\n    lead.status=d.status; lead.owner=email;lead.adminNote=text_(d.note,1000,false);lead.orderId=text_(d.orderId,60,false);if(lead.orderId&&!get_('Đơn_Hàng',lead.orderId))fail_('ORDER_NOT_FOUND');lead.unavailable=d.unavailable===true;lead.lostReason=text_(d.lostReason,300,false);\n    if (d.status !== 'NEW' && !lead.firstContactAt) lead.firstContactAt=stamp;",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E03",
+        "E05"
+      ],
+      "observationAndGap": "orderCreate hiện chỉ READY checked; không đưa máy kho sỉ vào READY để lách.",
+      "acceptanceCriteria": "Nguồn ngoài có states riêng, nhập/kiểm mới READY.",
+      "mandatoryTests": "supplier expired;wrong unit;failed inspection;never fake InStock",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I08",
+      "requirement": "Tiền giữ kho/hoàn/cấn/mất",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "SupplierFunds + RC4-C postings",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E03",
+        "E05",
+        "E06"
+      ],
+      "observationAndGap": "Tách bank money khách và giao dịch kho; không thấy phân hệ hoàn chỉnh trong nguồn đã đọc.",
+      "acceptanceCriteria": "Mã giao dịch kho, căn cứ/cấn/hoàn/phải thu; không tính2lần giá vốn.",
+      "mandatoryTests": "cấn250k;partial/loss/late return;no cash until actual receipt",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I09",
+      "requirement": "Vốn có dấu và ngân sách nhiều đơn",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Finance snapshots/commitments",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E05"
+      ],
+      "observationAndGap": "D2 chỉ workbook, không phải gate kiểm vốn ở orderCreate.",
+      "acceptanceCriteria": "F signed;MAX chỉ hiển thị;Q có căn cứ/mã;không trùng ngân sách.",
+      "mandatoryTests": "D-F01;UNKNOWN;two orders;refund/BH shock;locked snapshot",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I10",
+      "requirement": "Full terms snapshot theo đơn",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "PolicyVersionStore + order immutable snapshot",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 14,
+          "lineEnd": 19,
+          "anchor": "function checkoutStamp_",
+          "excerpt": "function checkoutStamp_(u,b,c,delivery) {\n  return hash_(CTCore.canonical({unit:publicUnit_(u,b),checked:u.checked,updatedAt:u.updatedAt || '',\n    priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,policyVersion:c.policyVersion,\n    holdMinutes:c.holdMinutes,depositVnd:c.depositVnd,delivery,fee:checkoutTerms_(c,delivery)}));\n}\nfunction checkoutPreview_(d,c) {",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E06",
+        "E07",
+        "E08",
+        "E14"
+      ],
+      "observationAndGap": "Đã thấy policyVersion/fingerprint; chưa thấy full content immutable trong orderCreate đọc.",
+      "acceptanceCriteria": "Lưu id/version/hash/nội dung/phạm vi đã đồng ý; đơn cũ không đổi.",
+      "mandatoryTests": "policy edit;old order lookup;revocation;acceptance not inferred",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I11",
+      "requirement": "Ảnh chiếc có duyệt/thu hồi",
+      "classification": "ALREADY_IMPLEMENTED",
+      "phase": "RETAIN_AND_REGRESS",
+      "module": "UnitMedia.gs; Admin; Portal",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/UnitMedia.gs",
+          "file": "integrations/UnitMedia.gs",
+          "lineStart": 41,
+          "lineEnd": 50,
+          "anchor": "function unitPhotoProjection_",
+          "excerpt": "function unitPhotoProjection_(u){\n if(!mediaPublicationEnabled_())return [];\n return (u.photoAssets||[]).filter(p=>mediaPublicAllowed_(u,p)).sort((a,b)=>Number(b.main)-Number(a.main)||(a.order||0)-(b.order||0)||a.id.localeCompare(b.id)).map(p=>({id:p.id,unitId:u.id,productId:u.productId,source:'CONTROLLED_MEDIA',kind:'ACTUAL',description:p.description,angle:p.angle,main:!!p.main,order:p.order,revision:p.revision,createdAt:p.createdAt,approvedAt:p.approvedAt}));\n}\n/** RC3-D1 A14: a durable PLANNED intent owns one of the twelve slots.\n * Count uncommitted reservations, including legacy intents, while holding the\n * same script lock as every media write. A lost response never frees a slot.\n * CANCEL_PENDING keeps its slot until the private file is verified in trash.\n */\nconst CT_UNIT_MEDIA_LIMIT_ = 12;",
+          "sha256": "c5c612615cbf6e6bf9c1b3e342c0e457766aeaf38f8552370a90fcf72c091a07",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Đã có mã projection/intent/capacity; không kiểm lại Drive thật.",
+      "acceptanceCriteria": "Không leak file/IMEI;12chỗ gồm pending;approved retained.",
+      "mandatoryTests": "A14;permission;retry;capacity;revoke/cache limits",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I12",
+      "requirement": "Sổ tiền và giao máy",
+      "classification": "ALREADY_IMPLEMENTED",
+      "phase": "RETAIN_AND_REGRESS",
+      "module": "Payments/Ledger/Accounting",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 430,
+          "lineEnd": 432,
+          "anchor": "action==='refund.confirm'",
+          "excerpt": "  } else if(action==='refund.confirm'){return confirmRefund_(d,email);\n  } else if (action === 'order.fulfill') {\n    const o=get_('Đơn_Hàng',d.id);if(!o)fail_('PAYMENT_REQUIRED');refreshMoney_(o,[]);if(o.paymentStatus!=='PAID'||o.needsResolution||o.eligibleReceived!==o.total||o.paymentLedgerVersion!==2)fail_('PAYMENT_REQUIRED');",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Có code nhận/hoàn/eligible/nhận biết phi tiền mặt;profit=null khi chưa đủ.",
+      "acceptanceCriteria": "Không chuyển thừa thành revenue;không giao unresolved.",
+      "mandatoryTests": "F18–21;A05–07;idempotency;cash vs trade;refund custody",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I13",
+      "requirement": "A16 đóng hồ sơ thanh toán nhất quán",
+      "classification": "NEEDS_CHANGE",
+      "phase": "PRE_INTEGRATION_HARDENING",
+      "module": "google-apps-script.gs;Aftercare.gs",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 445,
+          "lineEnd": 472,
+          "anchor": "action === 'warranty.update'",
+          "excerpt": "  } else if (action === 'warranty.update') {\n    const w=get_('Bảo_Hành',d.id);if (!w) fail_('NOT_FOUND');\n    if (!['RECEIVED','INSPECTING','PROCESSING','RESOLVED','REJECTED','CLOSED'].includes(d.status)) fail_('INVALID_STATUS');\n    const note=text_(d.note,1000,true),o=get_('Đơn_Hàng',w.orderId),u=o&&get_('Kho_Chiếc',o.unitId);\n    const receiving=['RECEIVED','INSPECTING','PROCESSING'].includes(d.status);\n    if(receiving && ['WARRANTY','RETURN'].includes(w.kind)) {\n      // Returns have their own receipt/refund protocol; never bypass it here.\n      if(w.kind==='RETURN')fail_('USE_RETURN_RECEIVE');\n      if(w.physicalState==='RETURNED_TO_CUSTOMER' || ['CLOSED','RESOLVED','REJECTED'].includes(w.status))fail_('WARRANTY_CASE_CLOSED');\n      if(!o || o.status!=='COMPLETED' || !o.completedAt || !u || w.unitId!==u.id || u.orderId!==o.id ||\n          !['SOLD','WARRANTY'].includes(u.status))fail_('WARRANTY_AFTER_DELIVERY_REQUIRED');\n      if(u.status==='WARRANTY' && !w.physicallyReceivedAt && w.physicalState!=='RECEIVED')fail_('WARRANTY_CUSTODY_ACTIVE');\n      if(!w.physicallyReceivedAt && d.physicallyReceived!==true)fail_('PHYSICAL_RECEIPT_REQUIRED');\n      w.physicallyReceivedAt=w.physicallyReceivedAt||stamp;w.receivedBy=w.receivedBy||email;\n      w.physicalState='RECEIVED';u.status='WARRANTY';writes.push({table:'Kho_Chiếc',data:u});\n    }\n    if(['RESOLVED','REJECTED','CLOSED'].includes(d.status) && w.kind==='WARRANTY' &&\n        (w.physicallyReceivedAt || ['RECEIVED','INSPECTING','PROCESSING'].includes(w.status)) && w.physicalState!=='RETURNED_TO_CUSTOMER') {\n      if(d.returnedToCustomer!==true || !o || !o.completedAt || !u || u.orderId!==o.id || w.unitId!==u.id || u.status!=='WARRANTY')fail_('WARRANTY_HANDBACK_REQUIRED');\n      w.physicalState='RETURNED_TO_CUSTOMER';w.returnedToCustomerAt=stamp;w.returnedToCustomerBy=email;\n      u.status='SOLD';writes.push({table:'Kho_Chiếc',data:u});\n    }\n    if(w.kind==='RETURN' && w.returnReceivedAt && ['REJECTED','CLOSED','RESOLVED'].includes(d.status) && (!o || !o.restockedAt))fail_('USE_RETURN_RESTOCK');\n    w.status=d.status;w.revision=(w.revision||1)+1;w.history=w.history || [];w.history.push({at:stamp,status:w.status,note,actor:email,publicNote:text_(d.publicNote,1000,false),role:'SHOP'});\n    writes.push({table:'Bảo_Hành',data:w});\n    // An owner may close an inappropriate request on an old A08 record. Closing\n    // the request never erases money or actual custody; use the common closure gate.\n    if(o && o.status==='PAYMENT_REVIEW' && o.holdExpired && ['CLOSED','REJECTED','RESOLVED'].includes(w.status)) {",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Aftercare.gs",
+          "file": "integrations/Aftercare.gs",
+          "lineStart": 64,
+          "lineEnd": 78,
+          "anchor": "function ownerSupportReply_",
+          "excerpt": "function ownerSupportReply_(d,email){const w=get_('Bảo_Hành',text_(d.id,80,true));if(!w||w.kind==='COVERAGE')fail_('SUPPORT_CASE_NOT_FOUND');\n if(d.revision!==(w.revision||1))fail_('REVISION_CONFLICT');\n const s=!d.status||d.status==='UNCHANGED'?w.status:d.status;if(s!==w.status&&!['REQUESTED','ACKNOWLEDGED','WAITING_CUSTOMER','RESOLVED','REJECTED','CLOSED'].includes(s))fail_('INVALID_STATUS');\n // A message is not evidence of hand-back or refund. Include legacy physical\n // history, not just the current status, when protecting actual obligations.\n const physical=!!(w.returnReceivedAt||w.physicallyReceivedAt||w.physicalState==='RECEIVED'||\n  ['RECEIVED','INSPECTING','PROCESSING','IN_PROGRESS'].includes(w.status)||(w.history||[]).some(h=>['RECEIVED','INSPECTING','PROCESSING','IN_PROGRESS'].includes(h.status)));\n if(physical&&s!==w.status)fail_('USE_PHYSICAL_SUPPORT_WORKFLOW');\n if(['CLOSED','RESOLVED','REJECTED'].includes(w.status)&&s!==w.status)fail_('SUPPORT_CASE_CLOSED');\n const o=get_('Đơn_Hàng',w.orderId);if(!o)fail_('SUPPORT_CASE_NOT_FOUND');\n if(['CLOSED','RESOLVED','REJECTED'].includes(s)&&s!==w.status){refreshMoney_(o,[]);if(o.refundDue>0||o.returnRefundDue>0||o.needsResolution||o.legacyReturnReview)fail_('SUPPORT_FINANCIAL_OBLIGATION_OPEN');}\n w.status=s;w.revision=(w.revision||1)+1;w.updatedAt=now_();\n const p=appendSupportMessage_(w,{at:now_(),status:s,role:'SHOP',actor:email,publicNote:text_(d.publicNote,1000,true),internalNote:text_(d.internalNote,1000,false),sequence:w.revision});\n p.writes.push(auditWrite_('SUPPORT_OWNER_REPLY',w.id,email));return p;\n}",
+          "sha256": "5dc3219aceda1a165b0a73dbfe520f833f2fe32dd51e9e6031ad3bed0f47f2e5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "support.reply có gate tiền;warranty.update đường cũ chưa đồng nhất. Chỉ đọc, chưa sửa.",
+      "acceptanceCriteria": "Chặn mọi đường đóng PAYMENT khi nghĩa vụ còn;không phá A08 hay handback.",
+      "mandatoryTests": "probe A16;revision/auth/replay/journal;physical warranty;A08",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I14",
+      "requirement": "A07 bài thử đồng thời xác định",
+      "classification": "NEEDS_CHANGE",
+      "phase": "PRE_INTEGRATION_HARDENING",
+      "module": "tests/concurrency-rc212.cjs",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 105,
+          "lineEnd": 109,
+          "anchor": "function locked_",
+          "excerpt": "function locked_(fn) {\n  const lock = LockService.getScriptLock(); if (!lock.tryLock(5000)) fail_('BUSY');\n  try { recover_(); expireHolds_(); return fn(); } finally { try { SpreadsheetApp.flush(); } finally { lock.releaseLock(); } }\n}\nfunction capability_(obj, token) {",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 35,
+          "lineEnd": 56,
+          "anchor": "function validateCheckout_",
+          "excerpt": "function validateCheckout_(d,u,b,c) {\n  // RC3-C A10: only NEW creation reaches this guard. Durable replay is handled\n  // before validation in publicRpc/tx_, including pre-migration operations.\n  if (d.checkoutVersion===undefined) fail_('CHECKOUT_VERSION_REQUIRED');\n  if (d.checkoutVersion!==1) fail_('TERMS_REQUIRED');\n  if (d.termsConsent!==true) fail_('TERMS_REQUIRED');\n  if (!checkoutEnabled_(c)) fail_('FEATURE_DISABLED');\n  if(typeof d.previewId!=='string'||!d.previewId)fail_('PREVIEW_REQUIRED');\n  const id=text_(d.previewId,80,true);\n  if(!/^PV-[A-F0-9]{32}$/.test(id))fail_('PREVIEW_REQUIRED');\n  const raw=CacheService.getScriptCache().get('ct-preview:'+id);\n  if(!raw)fail_('PREVIEW_EXPIRED');\n  const preview=JSON.parse(raw);\n  if(!Number.isFinite(Date.parse(preview.expiresAt))||Date.parse(preview.expiresAt)<=Date.now())fail_('PREVIEW_EXPIRED');\n  if(preview.kind!=='PURCHASE_PREVIEW'||preview.reserved!==false||\n     preview.productId!==u.productId||(d.productId!==undefined&&d.productId!==u.productId)||\n     preview.priceVersion!==b.priceVersion||preview.ruleVersion!==b.ruleVersion||\n     preview.price!==price_(b,u.productId)||preview.fee!==checkoutTerms_(c,d.delivery)||\n     preview.total!==preview.price+preview.fee||\n     preview.unitId!==u.id||preview.delivery!==d.delivery||d.previewFingerprint!==preview.fingerprint||\n     d.policyVersion!==preview.policyVersion||d.ruleVersion!==preview.ruleVersion||\n     checkoutStamp_(u,b,c,d.delivery)!==preview.fingerprint)fail_('OFFER_CHANGED');",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Giữ assertion;kiểm cả refund-first/reservation-first và valid preview sau giải phóng.",
+      "acceptanceCriteria": "Không rerun tới PASS;không nới checkout.",
+      "mandatoryTests": "PREVIEW_REQUIRED/UNAVAILABLE theo fixture;cash/stock invariants;new valid purchase",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I15",
+      "requirement": "Hỗ trợ/timeline/phân trang",
+      "classification": "ALREADY_IMPLEMENTED",
+      "phase": "RETAIN_AND_REGRESS",
+      "module": "Aftercare.gs;Admin;Portal",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Aftercare.gs",
+          "file": "integrations/Aftercare.gs",
+          "lineStart": 64,
+          "lineEnd": 78,
+          "anchor": "function ownerSupportReply_",
+          "excerpt": "function ownerSupportReply_(d,email){const w=get_('Bảo_Hành',text_(d.id,80,true));if(!w||w.kind==='COVERAGE')fail_('SUPPORT_CASE_NOT_FOUND');\n if(d.revision!==(w.revision||1))fail_('REVISION_CONFLICT');\n const s=!d.status||d.status==='UNCHANGED'?w.status:d.status;if(s!==w.status&&!['REQUESTED','ACKNOWLEDGED','WAITING_CUSTOMER','RESOLVED','REJECTED','CLOSED'].includes(s))fail_('INVALID_STATUS');\n // A message is not evidence of hand-back or refund. Include legacy physical\n // history, not just the current status, when protecting actual obligations.\n const physical=!!(w.returnReceivedAt||w.physicallyReceivedAt||w.physicalState==='RECEIVED'||\n  ['RECEIVED','INSPECTING','PROCESSING','IN_PROGRESS'].includes(w.status)||(w.history||[]).some(h=>['RECEIVED','INSPECTING','PROCESSING','IN_PROGRESS'].includes(h.status)));\n if(physical&&s!==w.status)fail_('USE_PHYSICAL_SUPPORT_WORKFLOW');\n if(['CLOSED','RESOLVED','REJECTED'].includes(w.status)&&s!==w.status)fail_('SUPPORT_CASE_CLOSED');\n const o=get_('Đơn_Hàng',w.orderId);if(!o)fail_('SUPPORT_CASE_NOT_FOUND');\n if(['CLOSED','RESOLVED','REJECTED'].includes(s)&&s!==w.status){refreshMoney_(o,[]);if(o.refundDue>0||o.returnRefundDue>0||o.needsResolution||o.legacyReturnReview)fail_('SUPPORT_FINANCIAL_OBLIGATION_OPEN');}\n w.status=s;w.revision=(w.revision||1)+1;w.updatedAt=now_();\n const p=appendSupportMessage_(w,{at:now_(),status:s,role:'SHOP',actor:email,publicNote:text_(d.publicNote,1000,true),internalNote:text_(d.internalNote,1000,false),sequence:w.revision});\n p.writes.push(auditWrite_('SUPPORT_OWNER_REPLY',w.id,email));return p;\n}",
+          "sha256": "5dc3219aceda1a165b0a73dbfe520f833f2fe32dd51e9e6031ad3bed0f47f2e5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15/A16"
+      ],
+      "observationAndGap": "A15 có overflow correspondence;không coi support request là custody.",
+      "acceptanceCriteria": "Lịch sử không xóa;owner xử lý hợp lệ khi customer limit đầy.",
+      "mandatoryTests": "A15;pagination;revoked;history conflict;financial gates",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I16",
+      "requirement": "Lịch hẹn, điểm giao, hiện diện",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-D",
+      "module": "Availability/Appointment/Admin mobile",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 54,
+          "lineEnd": 57,
+          "anchor": "function defaultConfig_",
+          "excerpt": "function defaultConfig_() {\n  return {leads:false,orders:false,payments:false,policiesApproved:false,liveAcceptance:false,holdMinutes:null,depositVnd:null,\n    storePickup:false,deliveryFeeVnd:null,quoteHoldHours:null,bankVerifiedHash:'',policyVersion:'',unitPhotosEnabled:false,unitPhotoPolicyVersion:'',manualTradeApprovalEnabled:false,manualTradePolicyVersion:'',manualTradeApprovalTypes:[],maxRows:5000};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E12"
+      ],
+      "observationAndGap": "Phương án D không có live status chỉ vì profile có field.",
+      "acceptanceCriteria": "Owner cập nhật có timestamp/TTL;hết hạn UNKNOWN;không tọa độ/lịch học.",
+      "mandatoryTests": "stale/offline;two appointments;busy when delivering;privacy",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I17",
+      "requirement": "CRM/dashboard/tasks",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-A",
+      "module": "Business.gs;Admin;Leads",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Business.gs",
+          "file": "integrations/Business.gs",
+          "lineStart": 25,
+          "lineEnd": 26,
+          "anchor": "function notificationPlan_",
+          "excerpt": "function notificationPlan_(kind,id,c){if(!extrasReady_()||!c.notifications||!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(c.notificationEmail||''))return[];return[{table:'Tác_Vụ',data:{id:'NOTICE-'+kind+'-'+id,createdAt:now_(),kind:'EMAIL',status:'QUEUED',entityId:id,event:kind,to:c.notificationEmail,attempts:0}}];}\n/** A12: only customer-editable stored values may replace the existing record.",
+          "sha256": "88bfe57dc096f72cbf1b66f15a9491e96a6030c0af58da29bcb01b59938220cf",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E13",
+        "E15"
+      ],
+      "observationAndGap": "Có phiếu/metadata/tác vụ;đầy đủ customer lifecycle/dashboard cần mở rộng.",
+      "acceptanceCriteria": "Không nhầm clickZalo với contact thành công;không tự gộp trùng tên.",
+      "mandatoryTests": "A12;filter/date;pagination;duplicate review;UNKNOWN metrics",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I18",
+      "requirement": "Định giá nội bộ/giá vốn/chi phí",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Pricing decision model;cost ledger",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E04",
+        "E05"
+      ],
+      "observationAndGap": "Giữ giá web gốc;D2 chỉ tham khảo nhập,không tự overwrite.",
+      "acceptanceCriteria": "Các lớp lãi/markup/tax separated;immutable cost events.",
+      "mandatoryTests": "taxUNKNOWN;D2 cases;no order price rewrite;approved loss exception",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I19",
+      "requirement": "KPI M01–M10 và chỉ số tài chính",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-C",
+      "module": "Business metrics/event pipeline",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Business.gs",
+          "file": "integrations/Business.gs",
+          "lineStart": 25,
+          "lineEnd": 26,
+          "anchor": "function notificationPlan_",
+          "excerpt": "function notificationPlan_(kind,id,c){if(!extrasReady_()||!c.notifications||!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(c.notificationEmail||''))return[];return[{table:'Tác_Vụ',data:{id:'NOTICE-'+kind+'-'+id,createdAt:now_(),kind:'EMAIL',status:'QUEUED',entityId:id,event:kind,to:c.notificationEmail,attempts:0}}];}\n/** A12: only customer-editable stored values may replace the existing record.",
+          "sha256": "88bfe57dc096f72cbf1b66f15a9491e96a6030c0af58da29bcb01b59938220cf",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E13",
+        "E15"
+      ],
+      "observationAndGap": "20 KPI tài chính D2 là bổ sung;không thay10KPI M gốc.",
+      "acceptanceCriteria": "Mapping từng chỉ số/nguồn/UNKNOWN;thiếu dữ liệu không hiển thị0.",
+      "mandatoryTests": "privacy-aware events;no fake traffic;conversion denominators;profit gaps",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I20",
+      "requirement": "COD, cước và claim vận chuyển",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "Shipment/CODReceivable + RC4-C",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Checkout.gs",
+          "file": "integrations/Checkout.gs",
+          "lineStart": 9,
+          "lineEnd": 13,
+          "anchor": "function checkoutTerms_",
+          "excerpt": "function checkoutTerms_(c,delivery) {\n  if (delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); return 0; }\n  if (delivery === 'DELIVERY') return CTCore.money(c.deliveryFeeVnd,0,5000000);\n  fail_('DELIVERY_NOT_APPROVED');\n}",
+          "sha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E11"
+      ],
+      "observationAndGap": "Chưa thấy module đối soát hãng hoàn chỉnh;ưu tiên hãng chỉ owner preference.",
+      "acceptanceCriteria": "Bank receipts!=courier collected;claim not cash;track returns correctly.",
+      "mandatoryTests": "lateCOD;lost parcel;partial compensation;return fees;refund customer independent",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I21",
+      "requirement": "Bảo hành theo gói và năng lực",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-D",
+      "module": "Warranty policy;Admin;Aftercare",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 445,
+          "lineEnd": 472,
+          "anchor": "action === 'warranty.update'",
+          "excerpt": "  } else if (action === 'warranty.update') {\n    const w=get_('Bảo_Hành',d.id);if (!w) fail_('NOT_FOUND');\n    if (!['RECEIVED','INSPECTING','PROCESSING','RESOLVED','REJECTED','CLOSED'].includes(d.status)) fail_('INVALID_STATUS');\n    const note=text_(d.note,1000,true),o=get_('Đơn_Hàng',w.orderId),u=o&&get_('Kho_Chiếc',o.unitId);\n    const receiving=['RECEIVED','INSPECTING','PROCESSING'].includes(d.status);\n    if(receiving && ['WARRANTY','RETURN'].includes(w.kind)) {\n      // Returns have their own receipt/refund protocol; never bypass it here.\n      if(w.kind==='RETURN')fail_('USE_RETURN_RECEIVE');\n      if(w.physicalState==='RETURNED_TO_CUSTOMER' || ['CLOSED','RESOLVED','REJECTED'].includes(w.status))fail_('WARRANTY_CASE_CLOSED');\n      if(!o || o.status!=='COMPLETED' || !o.completedAt || !u || w.unitId!==u.id || u.orderId!==o.id ||\n          !['SOLD','WARRANTY'].includes(u.status))fail_('WARRANTY_AFTER_DELIVERY_REQUIRED');\n      if(u.status==='WARRANTY' && !w.physicallyReceivedAt && w.physicalState!=='RECEIVED')fail_('WARRANTY_CUSTODY_ACTIVE');\n      if(!w.physicallyReceivedAt && d.physicallyReceived!==true)fail_('PHYSICAL_RECEIPT_REQUIRED');\n      w.physicallyReceivedAt=w.physicallyReceivedAt||stamp;w.receivedBy=w.receivedBy||email;\n      w.physicalState='RECEIVED';u.status='WARRANTY';writes.push({table:'Kho_Chiếc',data:u});\n    }\n    if(['RESOLVED','REJECTED','CLOSED'].includes(d.status) && w.kind==='WARRANTY' &&\n        (w.physicallyReceivedAt || ['RECEIVED','INSPECTING','PROCESSING'].includes(w.status)) && w.physicalState!=='RETURNED_TO_CUSTOMER') {\n      if(d.returnedToCustomer!==true || !o || !o.completedAt || !u || u.orderId!==o.id || w.unitId!==u.id || u.status!=='WARRANTY')fail_('WARRANTY_HANDBACK_REQUIRED');\n      w.physicalState='RETURNED_TO_CUSTOMER';w.returnedToCustomerAt=stamp;w.returnedToCustomerBy=email;\n      u.status='SOLD';writes.push({table:'Kho_Chiếc',data:u});\n    }\n    if(w.kind==='RETURN' && w.returnReceivedAt && ['REJECTED','CLOSED','RESOLVED'].includes(d.status) && (!o || !o.restockedAt))fail_('USE_RETURN_RESTOCK');\n    w.status=d.status;w.revision=(w.revision||1)+1;w.history=w.history || [];w.history.push({at:stamp,status:w.status,note,actor:email,publicNote:text_(d.publicNote,1000,false),role:'SHOP'});\n    writes.push({table:'Bảo_Hành',data:w});\n    // An owner may close an inappropriate request on an old A08 record. Closing\n    // the request never erases money or actual custody; use the common closure gate.\n    if(o && o.status==='PAYMENT_REVIEW' && o.holdExpired && ['CLOSED','REJECTED','RESOLVED'].includes(w.status)) {",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 168,
+          "lineEnd": 190,
+          "anchor": "function orderCreate_",
+          "excerpt": "function orderCreate_(d,c) {\n  if (!c.orders || !c.policiesApproved || !c.liveAcceptance || !Number.isInteger(c.holdMinutes) || c.holdMinutes < 1 || c.holdMinutes > 1440) fail_('FEATURE_DISABLED');\n  const contact=validateContact_(d), tokenHash=requireCapability_(d), b=activeBundle_(text_(d.priceVersion,40,true));\n  const unit=get_('Kho_Chiếc',text_(d.unitId,60,true));\n  if (!unit || unit.status !== 'READY' || unit.checked !== true || unit.orderId) fail_('UNAVAILABLE');\n  validateCheckout_(d,unit,b,c);\n  const price=price_(b,unit.productId);\n  let fee=0;\n  if (d.delivery === 'STORE') { if (!c.storePickup) fail_('DELIVERY_NOT_APPROVED'); }\n  else if (d.delivery === 'DELIVERY') fee=CTCore.money(c.deliveryFeeVnd,0,5000000);\n  else fail_('DELIVERY_NOT_APPROVED');\n  if (d.expectedPrice !== price || d.expectedTotal !== price+fee) fail_('PRICE_CONFIRM_REQUIRED');\n  const item=b.products.products.find(p => p.id === unit.productId);\n  if (!item) fail_('UNKNOWN_PRODUCT');\n  const id=id_('DH'), until=new Date(Date.now()+c.holdMinutes*60000).toISOString();\n  const o=Object.assign({id,createdAt:now_(),unitId:unit.id,productId:unit.productId,productName:item.name,unitSnapshot:publicUnit_(unit,b),tokenHash,\n    status:'RESERVED',paymentStatus:'UNPAID',price,fee,total:price+fee,tradeCredit:0,subsidy:0,received:0,refunded:0,\n    holdUntil:until,priceVersion:b.priceVersion,ruleVersion:b.ruleVersion,revision:1,acceptedRevision:1,paymentLedgerVersion:2,eligibleReceived:0,needsResolution:false,depositTarget:c.depositVnd==null?null:Math.min(CTCore.money(c.depositVnd,1),price+fee),depositRevision:1,\n    delivery:d.delivery,address:d.delivery === 'DELIVERY' ? text_(d.address,400,true) : '',policyVersion:c.policyVersion,bankVersion:CT_BRAND_.bank.version},contact);\n  unit.status='RESERVED';unit.orderId=id;unit.holdUntil=until;\n  return {writes:[{table:'Kho_Chiếc',data:unit},{table:'Đơn_Hàng',data:o},auditWrite_('ORDER_RESERVED',id),...notificationPlan_('ORDER',id,c)],result:publicOrder_(o)};\n}\n// Payment implementation is in Payments.gs (RC.2).",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E07",
+        "E08"
+      ],
+      "observationAndGap": "Có custody và handback;điều khoản/gói/chi phí/escalation đầy đủ cần đồng bộ.",
+      "acceptanceCriteria": "Không close khi còn custody/tiền;end date theo snapshot đủ căn cứ.",
+      "mandatoryTests": "30/90/180 not default;third-party repair;loaner agreement;A08/A16",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I22",
+      "requirement": "Thông báo/email/sao chép Zalo",
+      "classification": "NEEDS_CONFIGURATION",
+      "phase": "RC4-D",
+      "module": "Storage.tasksRun_;Business.notificationPlan_",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Business.gs",
+          "file": "integrations/Business.gs",
+          "lineStart": 25,
+          "lineEnd": 26,
+          "anchor": "function notificationPlan_",
+          "excerpt": "function notificationPlan_(kind,id,c){if(!extrasReady_()||!c.notifications||!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(c.notificationEmail||''))return[];return[{table:'Tác_Vụ',data:{id:'NOTICE-'+kind+'-'+id,createdAt:now_(),kind:'EMAIL',status:'QUEUED',entityId:id,event:kind,to:c.notificationEmail,attempts:0}}];}\n/** A12: only customer-editable stored values may replace the existing record.",
+          "sha256": "88bfe57dc096f72cbf1b66f15a9491e96a6030c0af58da29bcb01b59938220cf",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E12",
+        "E13"
+      ],
+      "observationAndGap": "Có queue email tùy cờ;cần template/follow-up;không tự gửi Zalo API.",
+      "acceptanceCriteria": "Chống gửi trùng;message truthful;consent and quota.",
+      "mandatoryTests": "retry;quota;delivery failed;wrong recipient;pending vs confirmed",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I23",
+      "requirement": "Backup/restore/archive/privacy",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-E",
+      "module": "Storage.gs;Admin;tools",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Storage.gs",
+          "file": "integrations/Storage.gs",
+          "lineStart": 18,
+          "lineEnd": 22,
+          "anchor": "function snapshot_",
+          "excerpt": "function snapshot_(){const tables={};allTableNames_().forEach(name=>tables[name]={headers:headers_(name),records:rows_(name)});return{format:'CT-SHEET-SNAPSHOT-2',release:CT_RELEASE_,createdAt:now_(),sourceSheetId:ss_().getId(),privacyGeneration:privacyGeneration_(),tables};}\nfunction backupSnapshot_(key){\n const old=get_('Cấu_Hình','artifact:'+key);if(old){if(!['PLANNED','READY'].includes(old.status))fail_('ARTIFACT_INVALIDATED');let file;try{file=artifactFile_(old);}catch(e){if(old.status==='READY'||String(e.message)!=='ARTIFACT_MISSING')throw e;}if(file){old.fileId=file.getId();old.status='READY';put_('Cấu_Hình',old);return{artifactId:old.id,fileId:old.fileId,sha256:old.sha256,url:file.getUrl()};}}\n return privateArtifact_(key,snapshot_(),'BACKUP');\n}",
+          "sha256": "b45e007e061d395221031f1c92cb01e1e9985ce55eaa577c2085162859a6bce5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Storage.gs",
+          "file": "integrations/Storage.gs",
+          "lineStart": 52,
+          "lineEnd": 54,
+          "anchor": "function archivePreview_",
+          "excerpt": "function archivePreview_(d){requireExtras_();const before=text_(d.before,40,true),cut=Date.parse(before);if(!Number.isFinite(cut)||cut>Date.now()-86400000)fail_('ARCHIVE_CUTOFF_INVALID');const operations=rows_('Yêu_Cầu_Xử_Lý').filter(x=>x.state==='COMMITTED'&&Date.parse(x.createdAt)<cut).slice(0,10),logs=rows_('Nhật_Ký_Hệ_Thống').filter(x=>x.event!=='SUPPORT_CORRESPONDENCE'&&Date.parse(x.createdAt)<cut).slice(0,20);const result={before,operations,logs,financialRecordsRemoved:0};result.previewHash=hash_(JSON.stringify(result));return result;}\nfunction archiveApply_(d,email){const p=archivePreview_(d);if(p.previewHash!==d.previewHash||d.confirm!==true)fail_('PREVIEW_CHANGED');const artifact=privateArtifact_('ARCHIVE-'+p.previewHash,{format:'CT-ARCHIVE-2',privacyGeneration:privacyGeneration_(),before:p.before,operations:p.operations,logs:p.logs},'ARCHIVE'),writes=[];for(const op of p.operations){writes.push({table:'Chống_Trùng_Lưu_Trữ',data:{id:op.id,createdAt:op.createdAt,state:'COMMITTED',hash:op.hash,actor:op.actor,result:op.result,accessHashes:[...new Set((op.writes||[]).filter(w=>w.data&&w.data.tokenHash).map(w=>w.data.tokenHash))],archiveId:artifact.artifactId}},{table:'Yêu_Cầu_Xử_Lý',data:{id:op.id},remove:true});}for(const l of p.logs)writes.push({table:'Nhật_Ký_Hệ_Thống',data:{id:l.id},remove:true});writes.push(auditWrite_('ARCHIVE_VERIFIED',artifact.artifactId,email));return{writes,result:{...artifact,operations:p.operations.length,logs:p.logs.length,bankReceiptAndRefundLedgerRetained:true}};}\nfunction privacyPreview_(d){",
+          "sha256": "b45e007e061d395221031f1c92cb01e1e9985ce55eaa577c2085162859a6bce5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Storage.gs",
+          "file": "integrations/Storage.gs",
+          "lineStart": 67,
+          "lineEnd": 74,
+          "anchor": "function privacyApply_",
+          "excerpt": "function privacyApply_(d,email){\n const p=privacyPreview_(d);if(d.previewHash!==p.previewHash||d.confirm!==true||d.purgeManagedCopies!==true||text_(d.evidence,500,true).length<8)fail_('PRIVACY_CONFIRMATION_REQUIRED');const writes=[];\n for(const item of p.items){let r=get_(item.table,item.id);r=redactCustomer_(r,'');r.anonymizedAt=now_();if(item.table==='Leads')r.status='ANONYMIZED';if(item.table==='Ảnh_Riêng'){r.status='PURGE_PENDING';writes.push({table:'Tác_Vụ',data:{id:'PURGE-'+r.id,createdAt:now_(),kind:'PURGE',status:'QUEUED',photoId:r.id,fileId:r.fileId,filename:r.filename}});}writes.push({table:item.table,data:r});}\n for(const id of p.artifacts){const a=get_('Cấu_Hình',id);a.status='INVALIDATED';a.invalidatedAt=now_();writes.push({table:'Cấu_Hình',data:a},{table:'Tác_Vụ',data:{id:'PURGE-'+hash_(id),createdAt:now_(),kind:'PURGE',status:'QUEUED',artifactId:id,fileId:a.fileId,filename:a.filename}});}\n writes.push({table:'Cấu_Hình',data:{id:'privacy-generation',updatedAt:now_(),generation:p.privacyGeneration+1}},auditWrite_('CUSTOMER_ANONYMIZED',p.leadId,email));if(writes.length>85)fail_('PRIVACY_BATCH_REVIEW_REQUIRED');\n return{writes,result:{id:p.leadId,status:'ANONYMIZED_COPIES_PENDING',redactedRecords:p.items.length,invalidatedArtifacts:p.artifacts.length,permanentTrashAndUnmanagedCopiesRequireOwner:true}};\n}\nfunction tasksRun_(){",
+          "sha256": "b45e007e061d395221031f1c92cb01e1e9985ce55eaa577c2085162859a6bce5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E14",
+        "E15"
+      ],
+      "observationAndGap": "Có mã, còn quy mô/Google history/external backups và lifecycle evidence.",
+      "acceptanceCriteria": "Restore môi trường riêng,cờfalse,dedupe/ledger giữ;không hứa xóa mọi bản sao.",
+      "mandatoryTests": "backup corruption;retention;archive dedupe;privacy vs legal retention;restore",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I24",
+      "requirement": "SEO/accessibility/performance",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC3-E",
+      "module": "templates/assets/metadata/noindex",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:tools/dung-trang.py",
+          "file": "tools/dung-trang.py",
+          "lineStart": 10,
+          "lineEnd": 15,
+          "anchor": "def ",
+          "excerpt": "def build(root=ROOT):\n    c=load(root/'thong-tin.json');generate_config(root);g=load(root/'gia.json');products=load(root/'products.json')['products'];links=[]\n    (root/'may').mkdir(exist_ok=True)\n    for p in products:\n        pid=p['id'];item=g['catalog'][pid];image=f'../images/products/{pid}.webp'\n        if not (root/'images/products'/f'{pid}.webp').exists():image='../images/icons/apple-touch-icon.png'",
+          "sha256": "963d9fcb23448056f6a9fda05c9358849424fa396585787e83a0e8bf6646f3c7",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E01",
+        "E14",
+        "E15"
+      ],
+      "observationAndGap": "Không hoàn thành chỉ vì trang chủ đã đẹp;không tạo Lighthouse giả.",
+      "acceptanceCriteria": "M20 I-B;8viewport;keyboard/contrast;no fake offers;noindex theo gate.",
+      "mandatoryTests": "rebuild;all journeys;devices;real network measurements",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I25",
+      "requirement": "Nghiệm thu Google/CF/QR/thiết bị",
+      "classification": "NEEDS_LIVE_ACCEPTANCE",
+      "phase": "PRE_RELEASE_AND_RC4-F",
+      "module": "Owner service acceptance checklist",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 54,
+          "lineEnd": 57,
+          "anchor": "function defaultConfig_",
+          "excerpt": "function defaultConfig_() {\n  return {leads:false,orders:false,payments:false,policiesApproved:false,liveAcceptance:false,holdMinutes:null,depositVnd:null,\n    storePickup:false,deliveryFeeVnd:null,quoteHoldHours:null,bankVerifiedHash:'',policyVersion:'',unitPhotosEnabled:false,unitPhotoPolicyVersion:'',manualTradeApprovalEnabled:false,manualTradePolicyVersion:'',manualTradeApprovalTypes:[],maxRows:5000};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 105,
+          "lineEnd": 109,
+          "anchor": "function locked_",
+          "excerpt": "function locked_(fn) {\n  const lock = LockService.getScriptLock(); if (!lock.tryLock(5000)) fail_('BUSY');\n  try { recover_(); expireHolds_(); return fn(); } finally { try { SpreadsheetApp.flush(); } finally { lock.releaseLock(); } }\n}\nfunction capability_(obj, token) {",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Không tự nhận cloud/bank/physical VERIFIED chỉ từ static/local.",
+      "acceptanceCriteria": "Owner từng gate bằng chứng;không OTP,password hoặc chuyển tiền thật bởiAI.",
+      "mandatoryTests": "auth/CORS/CSP/quota;QR app beneficiary;real devices;restore",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I26",
+      "requirement": "Pháp lý/website/nhãn hiệu/công bố",
+      "classification": "NEEDS_OWNER_APPROVAL",
+      "phase": "PRE_COMMERCIAL",
+      "module": "Business profile legal/allowlist",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/google-apps-script.gs",
+          "file": "integrations/google-apps-script.gs",
+          "lineStart": 54,
+          "lineEnd": 57,
+          "anchor": "function defaultConfig_",
+          "excerpt": "function defaultConfig_() {\n  return {leads:false,orders:false,payments:false,policiesApproved:false,liveAcceptance:false,holdMinutes:null,depositVnd:null,\n    storePickup:false,deliveryFeeVnd:null,quoteHoldHours:null,bankVerifiedHash:'',policyVersion:'',unitPhotosEnabled:false,unitPhotoPolicyVersion:'',manualTradeApprovalEnabled:false,manualTradePolicyVersion:'',manualTradeApprovalTypes:[],maxRows:5000};\n}",
+          "sha256": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E14"
+      ],
+      "observationAndGap": "Không đăng ký/nộp hồ sơ thay;việc tuân thủ không phải lựa chọn bỏ qua.",
+      "acceptanceCriteria": "Chủ thể/địa chỉ/chứng từ/thuế/pháp lý xác nhận;terms được duyệt.",
+      "mandatoryTests": "missing legal blocks release;no fake authorized badge;privacy deny default",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "I27",
+      "requirement": "Nghiệm thu quản trị toàn hệ thống",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-F",
+      "module": "Admin end-to-end and release gate",
+      "sourceEvidence": [
+        {
+          "sourceId": "RC3-D1:integrations/Storage.gs",
+          "file": "integrations/Storage.gs",
+          "lineStart": 18,
+          "lineEnd": 22,
+          "anchor": "function snapshot_",
+          "excerpt": "function snapshot_(){const tables={};allTableNames_().forEach(name=>tables[name]={headers:headers_(name),records:rows_(name)});return{format:'CT-SHEET-SNAPSHOT-2',release:CT_RELEASE_,createdAt:now_(),sourceSheetId:ss_().getId(),privacyGeneration:privacyGeneration_(),tables};}\nfunction backupSnapshot_(key){\n const old=get_('Cấu_Hình','artifact:'+key);if(old){if(!['PLANNED','READY'].includes(old.status))fail_('ARTIFACT_INVALIDATED');let file;try{file=artifactFile_(old);}catch(e){if(old.status==='READY'||String(e.message)!=='ARTIFACT_MISSING')throw e;}if(file){old.fileId=file.getId();old.status='READY';put_('Cấu_Hình',old);return{artifactId:old.id,fileId:old.fileId,sha256:old.sha256,url:file.getUrl()};}}\n return privateArtifact_(key,snapshot_(),'BACKUP');\n}",
+          "sha256": "b45e007e061d395221031f1c92cb01e1e9985ce55eaa577c2085162859a6bce5",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        },
+        {
+          "sourceId": "RC3-D1:integrations/Accounting.gs",
+          "file": "integrations/Accounting.gs",
+          "lineStart": 22,
+          "lineEnd": 39,
+          "anchor": "function accountingSummary_",
+          "excerpt": "function accountingSummary_(o,entries){\n  const sales=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='SALE_COMPLETED'),returns=entries.filter(x=>x.kind==='ACCOUNTING'&&x.decision==='RETURN_ACCEPTED');\n  if(sales.length>1||returns.length>1||returns.length&&!sales.length)fail_('ACCOUNTING_INCONSISTENT');\n  const sale=sales[0],rev=returns[0],wasSold=!!o.completedAt||['COMPLETED','RETURNED','RETURN_REFUND_PENDING'].includes(o.status);\n  if(!sale)return{recognizedRevenue:wasSold?null:0,recognizedCost:wasSold?null:0,recordedGrossMargin:wasSold?null:0,profit:null,accountingStatus:wasSold?'LEGACY_REVIEW_REQUIRED':'NOT_COMPLETED',cashConsideration:0,tradeConsideration:0,retainedReturnConsideration:null};\n  if(sale.orderId!==o.id||sale.saleValue!==sale.cashConsideration+sale.tradeConsideration||sale.saleValue!==sale.productValue+sale.deliveryValue||sale.revision!==o.revision)fail_('ACCOUNTING_INCONSISTENT');\n  ['saleValue','cashConsideration','tradeConsideration','productValue','deliveryValue'].forEach(k=>nonnegativeMoney_(sale[k]));\n  if(sale.costSnapshot!==null)nonnegativeMoney_(sale.costSnapshot);\n  if(rev&&(rev.saleEventId!==sale.id||rev.saleValue!==sale.saleValue||rev.costSnapshot!==sale.costSnapshot))fail_('ACCOUNTING_INCONSISTENT');\n  const recognized=rev?0:sale.saleValue,cost=rev?0:sale.costSnapshot;\n  return{recognizedRevenue:recognized,recognizedCost:cost,recordedGrossMargin:cost===null?null:recognized-cost,profit:null,\n    accountingStatus:rev?'RETURN_REVERSED':cost===null?'COST_MISSING':'RECORDED_NOT_FINAL_PROFIT',cashConsideration:sale.cashConsideration,tradeConsideration:sale.tradeConsideration,\n    retainedReturnConsideration:rev?rev.retainedConsideration:0,\n    accountingNote:'Báo cáo nội bộ, không thay kế toán pháp định. Lãi gộp chỉ trừ giá vốn đã ghi; lợi nhuận ròng chưa xác nhận khi chưa đủ chi phí.'};\n}\nfunction cashClassification_(o,entries){\n  let late=0,reference=0,excess=0,other=0;\n  for(const p of entries.filter(x=>x.kind==='RECEIPT')){const n=receiptBalances_(p).unallocated,reasons=p.reasons||[];",
+          "sha256": "4446ea68aaf2f1035d00035b10e1b9d531ba36b791f91f1ceb26e66b74ba0a0b",
+          "observation": "STATIC_READ_ONLY; NOT_EXECUTED_THIS_TURN"
+        }
+      ],
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "observationAndGap": "Chuẩn bị backlog,không triển khai hoặc báo RC4 xong trong E.",
+      "acceptanceCriteria": "Một chủ shop làm được quy trình từ nhận nhu cầu đến hoàn/BH,không nhậpJSON thường ngày.",
+      "mandatoryTests": "mobile E2E;all previous regressions;new adversarial;rollback;live gates",
+      "currentRun": "NOT_RUN",
+      "owner": "DEVELOPER_LATER_AND_OWNER_ACCEPTANCE",
+      "productionModified": false
+    },
+    {
+      "id": "OA-I01",
+      "requirement": "Nguồn cá nhân Facebook",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "Suppliers / Acquisition",
+      "sourceDecisionIds": [
+        "E03"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Chỉ candidate trước xác minh; nguồn cá nhân không tự hợp pháp.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I02",
+      "requirement": "Nguồn gốc/quyền sở hữu",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "Unit intake",
+      "sourceDecisionIds": [
+        "E03"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Chặn khóa/nghi vấn; IMEI riêng tư; không nhận vì tool báo zin.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I03",
+      "requirement": "Giá nhập từng chiếc",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-B",
+      "module": "Purchase cost",
+      "sourceDecisionIds": [
+        "E04"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Giá có chứng từ/phụ phí; sửa có journal, không public.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa hồ sơ Inventory theo chiếc; bổ sung lịch sử giá vốn/nguồn và kiểm chi phí. Không dựng hệ kho thứ hai."
+    },
+    {
+      "id": "OA-I04",
+      "requirement": "Mục tiêu500k",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Pricing model",
+      "sourceDecisionIds": [
+        "E04"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Metric được duyệt; lãi góp khác net; thực thiếu trảUNKNOWN.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I05",
+      "requirement": "Cảnh báo dưới mục tiêu",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Pricing guard",
+      "sourceDecisionIds": [
+        "E04"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Không tự giảm dưới hòa vốn; ngoại lệ có lýdo/duyệt.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I06",
+      "requirement": "Quỹ theo nghĩa vụ",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Cash forecast",
+      "sourceDecisionIds": [
+        "E05"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "F giữdấu; overlap không trừ2lần; 2m không mặc định đủ.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I07",
+      "requirement": "Vay gia đình",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Funding ledger",
+      "sourceDecisionIds": [
+        "E05"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Tách đề nghị/đồngý/thựcnhận/nợ/trả; không lấy lời hứa làm cash.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I08",
+      "requirement": "Nhập vượt vốn",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Acquisition gate",
+      "sourceDecisionIds": [
+        "E05"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "MAX(0,N-F); haiđơn cùngsnapshot không tranh ngân sách.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I09",
+      "requirement": "Trả trước200–300k",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Order / Payments",
+      "sourceDecisionIds": [
+        "E06"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Tách tiềnkhách/tiềnkho và bảnchất; refund/snapshot đúng, giữF18–F21.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I10",
+      "requirement": "Tồn sau hủy",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-B",
+      "module": "Cancelled order resale",
+      "sourceDecisionIds": [
+        "E08"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "KhôngREADY khi còn tranhchấp/quyền giữ/kiểm; hoàn không chờbán.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa hoàn/hủy và quyền giữ của RC3-D1; bổ sung phân loại hàng sau hủy, tuổi tồn, giá vốn và tái niêm yết có kiểm."
+    },
+    {
+      "id": "OA-I11",
+      "requirement": "Thời hạnBH đã duyệt",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Warranty / Policy versions",
+      "sourceDecisionIds": [
+        "E07"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Theo từngđơn/chiếc; không hồi tố giảm quyền.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa Warranty/Aftercare; bổ sung gói và snapshot thời hạn theo từng chiếc."
+    },
+    {
+      "id": "OA-I12",
+      "requirement": "BH6tháng có điều kiện",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-D",
+      "module": "Warranty capacity",
+      "sourceDecisionIds": [
+        "E07"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "months6 không tựdays180; khôngpublish khi thiếugate.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I13",
+      "requirement": "Đổi lỗi7ngày",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-D",
+      "module": "Aftercare",
+      "sourceDecisionIds": [
+        "E08"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "A/B/C tách; không đóng quyền sau7ngày; thiếu máy có giải pháp.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa RETURN/Refund state machines; bổ sung chính sách đổi lỗi7ngày và trường hợp không có máy thay."
+    },
+    {
+      "id": "OA-I14",
+      "requirement": "Đổi tự nguyện",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-D",
+      "module": "Returns / Difference",
+      "sourceDecisionIds": [
+        "E08"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Đánhgiá/thỏa thuận/chênhlệch/vốn; không phí bấtngờ.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I15",
+      "requirement": "Thu cũ ngay phạmvi đầu",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "TradeIn.gs reuse",
+      "sourceDecisionIds": [
+        "E08"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Kếthừa revision/quote; no lock/ownership bypass; chưakíchhoạt.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa định giá, lead revision, approved quote, eligibility và ledger đã có; chỉ thêm điều kiện đầu ra/vốn/phạm vi mới. Không viết lại công thức thu cũ."
+    },
+    {
+      "id": "OA-I16",
+      "requirement": "Chi Honda Future",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Delivery expense",
+      "sourceDecisionIds": [
+        "E09"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Ba chặng và công; tiêuhao thựcUNKNOWN, khôngmặc định xeđời.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I17",
+      "requirement": "Miễn phí<10km",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Fee quote",
+      "sourceDecisionIds": [
+        "E10"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "9.999/10/10.001, đo đường; đúng10 pending; khôngtự0khiUNKNOWN.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I18",
+      "requirement": "GiáGrab thamkhảo",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Manual fee quote",
+      "sourceDecisionIds": [
+        "E10"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Bằngchứng/hạn/gói; tựgiao khôngbảo hiểmGrab; khôngAPI trái quyền.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I19",
+      "requirement": "Tiềnmặt",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Cash receipt / ledger",
+      "sourceDecisionIds": [
+        "E09"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Đếm/chứng từ/đốisoát, chốngtrùng; khôngảnhchụp làmPAID.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I20",
+      "requirement": "Chuyển khoản sau kiểm",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Delivery inspection state",
+      "sourceDecisionIds": [
+        "E09"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "E-C24: tách vậnchuyển/kiểm khỏi fulfill; khôngPAID giả.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I21",
+      "requirement": "COD và đối soát",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-C",
+      "module": "Carrier receivable",
+      "sourceDecisionIds": [
+        "E11"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Hãng giữ khôngcash; tách phí/bồi thường/refund; gate riêng.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I22",
+      "requirement": "Máy trần",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Product/unit included items",
+      "sourceDecisionIds": [
+        "E03"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Ảnh+text đồngbộ theochiếc, ngoại lệ khôngxóa catalog.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default",
+        "Máy trần không hiện hộp/cáp như đồ được nhận; ngoại lệ per-unit không xóa danh mục phụ kiện."
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I23",
+      "requirement": "Chăm sóc7–10ngày",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-A/RC4-D",
+      "module": "CRM task",
+      "sourceDecisionIds": [
+        "E12"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Đơnhoànthành tạo1task; retry khôngtrùng; marketing riêng.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I24",
+      "requirement": "Đăng đa kênh",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-B",
+      "module": "Listing registry",
+      "sourceDecisionIds": [
+        "E13"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Một unitId/priceversion/status; sold/reserved cập nhật tấtcả kênh.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I25",
+      "requirement": "TikTok/livestream",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-D",
+      "module": "Content approvals",
+      "sourceDecisionIds": [
+        "E13"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Xác thực đúng nền tảng, consent, khôngđăng tựđộng/khách giả.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I26",
+      "requirement": "Marketing KPI",
+      "classification": "NEW_FEATURE_REQUIRED",
+      "phase": "RC4-A/RC4-C",
+      "module": "Attribution",
+      "sourceDecisionIds": [
+        "E13"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Khôngview=doanhthu; CAC theođơn/qualified, UNKNOWN nếu chưathu.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I27",
+      "requirement": "Hiển thị chính sách",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC3-E",
+      "module": "Policy pages",
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Chỉ approved+capable+public phép; không camkết6m giả.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa template/trang chính sách; bổ sung bản công bố được duyệt, không tạo trang song song mâu thuẫn."
+    },
+    {
+      "id": "OA-I28",
+      "requirement": "Snapshot cam kết",
+      "classification": "NEEDS_CHANGE",
+      "phase": "INTEGRATION",
+      "module": "Checkout terms store",
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Content/hash/version/consent lưu bấtbiến, phí thay preview mới.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa lock, journal, idempotency, phân quyền và dữ liệu hiện hành; bổ sung đúng module đã nêu, không tạo nguồn giá hoặc sổ tiền thứ hai."
+    },
+    {
+      "id": "OA-I29",
+      "requirement": "TMĐT đầy đủ",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC3-E/RC4-F",
+      "module": "E2E acceptance",
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "Khôngxóa chức năngđể gọi hoànthành; accessibility/SEO/performance thật.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa toàn bộ RC3-A/B/C/D1, bổ sung các hành trình còn thiếu và nghiệm thu; không hạ xuống danh thiếp Zalo.",
+      "additionalAcceptanceCriteria": [
+        "OA-LEGAL-GUEST-ACCESS: xác nhận thiết kế truy xuất hợp đồng/mua thuận tiện phù hợp Điều12 Luật122/2025; chưa nghiệm thu pháp lý, không tự xóa guest checkout."
+      ]
+    },
+    {
+      "id": "OA-I30",
+      "requirement": "Kích hoạt riêng chức năng",
+      "classification": "NEEDS_CHANGE",
+      "phase": "RC4-E/RC4-F",
+      "module": "Release gates",
+      "sourceDecisionIds": [
+        "E15"
+      ],
+      "source": "OWNER-20261205-G2G5",
+      "status": "NOT_IMPLEMENTED",
+      "dependencies": [
+        "OWNER_POLICY_SCOPE_APPROVAL",
+        "FINANCIAL_LEGAL_SERVICE_GATES",
+        "A16",
+        "A07"
+      ],
+      "acceptanceCriteria": "leads/orders/payment/COD/BH gate riêng, mặcđịnhfalse; log rollback.",
+      "mandatoryTests": [
+        "happy path",
+        "missing/UNKNOWN inputs",
+        "forbidden transition",
+        "retry/replay and concurrency as applicable",
+        "privacy deny-by-default"
+      ],
+      "productionModified": false,
+      "reusePlan": "Kế thừa feature flags và release gate; bổ sung tách phê duyệt nội dung/khả năng/công bố/kích hoạt theo chức năng."
+    },
+    {
+      "id": "FINAL-I01",
+      "checkpoint": "RC3-E1",
+      "requirement": "Design System và trang chủ — Design tokens, typography, màu sắc, component system, header, footer, hero, trang chủ, điều hướng desktop/mobile.",
+      "classification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "phase": "RC3-E1",
+      "module": "Nguồn template/CSS/JS/Python hiện có; không chỉ chỉnh ban-dang.",
+      "sourceDecisionIds": [
+        "E01-STYLE",
+        "E15",
+        "DESIGN-LOCK"
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "OWNER-20261205-FINAL-DESIGN",
+          "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+          "lineStart": 282,
+          "lineEnd": 356,
+          "quote": "RC3-E được mở rộng thành:\n\nCT PREMIUM COMMERCE REDESIGN — MOBILE UX, SEO, PERFORMANCE & ACCESSIBILITY.\n\nChia thành năm checkpoint:\n\n### RC3-E1 — Design System và trang chủ\n\n- Design tokens.\n- Typography.\n- Màu sắc.\n- Component system.\n- Header.\n- Footer.\n- Hero.\n- Trang chủ.\n- Điều hướng desktop/mobile.\n\n### RC3-E2 — Danh mục và chi tiết iPhone\n\n- Catalog.\n- Tìm kiếm.\n- Bộ lọc.\n- So sánh.\n- Thẻ sản phẩm.\n- Trang chi tiết từng chiếc.\n- Thư viện ảnh.\n- Tình trạng.\n- Giá.\n- Pin.\n- Phụ kiện.\n- Nguồn hàng.\n\n### RC3-E3 — Thu cũ và mua hàng\n\n- Trade-in từng bước.\n- Báo giá.\n- Giỏ hàng.\n- Checkout.\n- Thanh toán.\n- Phí giao.\n- Xác nhận chính sách.\n- Đối soát.\n- Trải nghiệm mobile-first.\n\n### RC3-E4 — Tra cứu và hậu mãi\n\n- Tra cứu đơn.\n- Bảo hành.\n- Đổi trả.\n- Hoàn tiền.\n- Hỗ trợ.\n- FAQ.\n- Chính sách.\n- Liên hệ.\n\n### RC3-E5 — Nghiệm thu tổng thể\n\n- Responsive.\n- Accessibility.\n- SEO.\n- Performance.\n- Core Web Vitals.\n- Reduced motion.\n- Trạng thái loading/empty/error/unavailable.\n- Kiểm thử chức năng.\n- Kiểm thử hồi quy.\n- Chụp ảnh website thực tế.\n- Đối chiếu với ảnh thiết kế đã duyệt.\n\nKhông bỏ các yêu cầu RC3-E cũ.\n\nKhông làm mất phạm vi RC.4.\n\nTrong lượt này chỉ bổ sung thiết kế vào hồ sơ và backlog, chưa lập trình RC3-E.",
+          "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+        }
+      ],
+      "dependencies": [
+        "OWNER_FINAL_CHECKPOINT_CONFIRMED",
+        "A16_FIXED",
+        "A07_STABLE",
+        "BUSINESS_INTEGRATION_ACCEPTED"
+      ],
+      "acceptanceCriteria": "Chốt tokens theo màu chủ shop; logo01 nguyên bản; Inter; Playfair chỉ sau mẫu dấu Việt và phê duyệt. Header/hero sát bố cục ảnh, không nhập nội dung thương mại giả.",
+      "mandatoryTests": "Bằng chứng website thật; dữ liệu không giả; hồi quy tài chính/quyền; dựng lại; CRC/hash/manifest.",
+      "currentRun": "NOT_RUN",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "productionModified": false,
+      "handoffRule": "Đóng gói riêng và chủ shop xác nhận tải trước checkpoint tiếp."
+    },
+    {
+      "id": "FINAL-I02",
+      "checkpoint": "RC3-E2",
+      "requirement": "Danh mục và chi tiết iPhone — Catalog, tìm kiếm, bộ lọc, so sánh, product card, chi tiết từng chiếc, thư viện ảnh, tình trạng, giá, pin, phụ kiện, nguồn công khai.",
+      "classification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "phase": "RC3-E2",
+      "module": "Nguồn sinh trang và assets catalog/product; ảnh từng chiếc/API đã có.",
+      "sourceDecisionIds": [
+        "E01-STYLE",
+        "E15",
+        "DESIGN-LOCK"
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "OWNER-20261205-FINAL-DESIGN",
+          "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+          "lineStart": 282,
+          "lineEnd": 356,
+          "quote": "RC3-E được mở rộng thành:\n\nCT PREMIUM COMMERCE REDESIGN — MOBILE UX, SEO, PERFORMANCE & ACCESSIBILITY.\n\nChia thành năm checkpoint:\n\n### RC3-E1 — Design System và trang chủ\n\n- Design tokens.\n- Typography.\n- Màu sắc.\n- Component system.\n- Header.\n- Footer.\n- Hero.\n- Trang chủ.\n- Điều hướng desktop/mobile.\n\n### RC3-E2 — Danh mục và chi tiết iPhone\n\n- Catalog.\n- Tìm kiếm.\n- Bộ lọc.\n- So sánh.\n- Thẻ sản phẩm.\n- Trang chi tiết từng chiếc.\n- Thư viện ảnh.\n- Tình trạng.\n- Giá.\n- Pin.\n- Phụ kiện.\n- Nguồn hàng.\n\n### RC3-E3 — Thu cũ và mua hàng\n\n- Trade-in từng bước.\n- Báo giá.\n- Giỏ hàng.\n- Checkout.\n- Thanh toán.\n- Phí giao.\n- Xác nhận chính sách.\n- Đối soát.\n- Trải nghiệm mobile-first.\n\n### RC3-E4 — Tra cứu và hậu mãi\n\n- Tra cứu đơn.\n- Bảo hành.\n- Đổi trả.\n- Hoàn tiền.\n- Hỗ trợ.\n- FAQ.\n- Chính sách.\n- Liên hệ.\n\n### RC3-E5 — Nghiệm thu tổng thể\n\n- Responsive.\n- Accessibility.\n- SEO.\n- Performance.\n- Core Web Vitals.\n- Reduced motion.\n- Trạng thái loading/empty/error/unavailable.\n- Kiểm thử chức năng.\n- Kiểm thử hồi quy.\n- Chụp ảnh website thực tế.\n- Đối chiếu với ảnh thiết kế đã duyệt.\n\nKhông bỏ các yêu cầu RC3-E cũ.\n\nKhông làm mất phạm vi RC.4.\n\nTrong lượt này chỉ bổ sung thiết kế vào hồ sơ và backlog, chưa lập trình RC3-E.",
+          "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+        }
+      ],
+      "dependencies": [
+        "OWNER_FINAL_CHECKPOINT_CONFIRMED",
+        "A16_FIXED",
+        "A07_STABLE",
+        "BUSINESS_INTEGRATION_ACCEPTED",
+        "RC3-E1_CHECKPOINT_ACCEPTED"
+      ],
+      "acceptanceCriteria": "Bảo toàn A09 cùng chiếc READY, hạn dữ liệu; sidebar desktop/drawer mobile; ảnh mẫu/ảnh thật tách; không fake badges/stock/price.",
+      "mandatoryTests": "Bằng chứng website thật; dữ liệu không giả; hồi quy tài chính/quyền; dựng lại; CRC/hash/manifest.",
+      "currentRun": "NOT_RUN",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "productionModified": false,
+      "handoffRule": "Đóng gói riêng và chủ shop xác nhận tải trước checkpoint tiếp."
+    },
+    {
+      "id": "FINAL-I03",
+      "checkpoint": "RC3-E3",
+      "requirement": "Thu cũ và mua hàng — Trade-in từng bước, báo giá, giỏ hàng, checkout, thanh toán, phí giao, xác nhận chính sách, đối soát, mobile-first.",
+      "classification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "phase": "RC3-E3",
+      "module": "Giữ Core/TradeIn/Checkout/Portal/Payments, lock/journal/idempotency/recovery; bổ sung đúng khoảng cách đã xác định.",
+      "sourceDecisionIds": [
+        "E01-STYLE",
+        "E15",
+        "DESIGN-LOCK"
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "OWNER-20261205-FINAL-DESIGN",
+          "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+          "lineStart": 282,
+          "lineEnd": 356,
+          "quote": "RC3-E được mở rộng thành:\n\nCT PREMIUM COMMERCE REDESIGN — MOBILE UX, SEO, PERFORMANCE & ACCESSIBILITY.\n\nChia thành năm checkpoint:\n\n### RC3-E1 — Design System và trang chủ\n\n- Design tokens.\n- Typography.\n- Màu sắc.\n- Component system.\n- Header.\n- Footer.\n- Hero.\n- Trang chủ.\n- Điều hướng desktop/mobile.\n\n### RC3-E2 — Danh mục và chi tiết iPhone\n\n- Catalog.\n- Tìm kiếm.\n- Bộ lọc.\n- So sánh.\n- Thẻ sản phẩm.\n- Trang chi tiết từng chiếc.\n- Thư viện ảnh.\n- Tình trạng.\n- Giá.\n- Pin.\n- Phụ kiện.\n- Nguồn hàng.\n\n### RC3-E3 — Thu cũ và mua hàng\n\n- Trade-in từng bước.\n- Báo giá.\n- Giỏ hàng.\n- Checkout.\n- Thanh toán.\n- Phí giao.\n- Xác nhận chính sách.\n- Đối soát.\n- Trải nghiệm mobile-first.\n\n### RC3-E4 — Tra cứu và hậu mãi\n\n- Tra cứu đơn.\n- Bảo hành.\n- Đổi trả.\n- Hoàn tiền.\n- Hỗ trợ.\n- FAQ.\n- Chính sách.\n- Liên hệ.\n\n### RC3-E5 — Nghiệm thu tổng thể\n\n- Responsive.\n- Accessibility.\n- SEO.\n- Performance.\n- Core Web Vitals.\n- Reduced motion.\n- Trạng thái loading/empty/error/unavailable.\n- Kiểm thử chức năng.\n- Kiểm thử hồi quy.\n- Chụp ảnh website thực tế.\n- Đối chiếu với ảnh thiết kế đã duyệt.\n\nKhông bỏ các yêu cầu RC3-E cũ.\n\nKhông làm mất phạm vi RC.4.\n\nTrong lượt này chỉ bổ sung thiết kế vào hồ sơ và backlog, chưa lập trình RC3-E.",
+          "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+        }
+      ],
+      "dependencies": [
+        "OWNER_FINAL_CHECKPOINT_CONFIRMED",
+        "A16_FIXED",
+        "A07_STABLE",
+        "BUSINESS_INTEGRATION_ACCEPTED",
+        "RC3-E2_CHECKPOINT_ACCEPTED"
+      ],
+      "acceptanceCriteria": "Giỏ không giữ kho/không cấp quyền; preview backend mới xác nhận; điều khoản snapshot; phí UNKNOWN chặn; kiểm máy→trả tiền→đối soát→bàn giao; không PAID giả.",
+      "mandatoryTests": "Bằng chứng website thật; dữ liệu không giả; hồi quy tài chính/quyền; dựng lại; CRC/hash/manifest.",
+      "currentRun": "NOT_RUN",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "productionModified": false,
+      "handoffRule": "Đóng gói riêng và chủ shop xác nhận tải trước checkpoint tiếp."
+    },
+    {
+      "id": "FINAL-I04",
+      "checkpoint": "RC3-E4",
+      "requirement": "Tra cứu và hậu mãi — Tra cứu đơn, bảo hành, đổi trả, hoàn tiền, hỗ trợ, FAQ, chính sách, liên hệ.",
+      "classification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "phase": "RC3-E4",
+      "module": "Portal/Aftercare/trang chính sách và nội dung theo config đã duyệt.",
+      "sourceDecisionIds": [
+        "E01-STYLE",
+        "E15",
+        "DESIGN-LOCK"
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "OWNER-20261205-FINAL-DESIGN",
+          "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+          "lineStart": 282,
+          "lineEnd": 356,
+          "quote": "RC3-E được mở rộng thành:\n\nCT PREMIUM COMMERCE REDESIGN — MOBILE UX, SEO, PERFORMANCE & ACCESSIBILITY.\n\nChia thành năm checkpoint:\n\n### RC3-E1 — Design System và trang chủ\n\n- Design tokens.\n- Typography.\n- Màu sắc.\n- Component system.\n- Header.\n- Footer.\n- Hero.\n- Trang chủ.\n- Điều hướng desktop/mobile.\n\n### RC3-E2 — Danh mục và chi tiết iPhone\n\n- Catalog.\n- Tìm kiếm.\n- Bộ lọc.\n- So sánh.\n- Thẻ sản phẩm.\n- Trang chi tiết từng chiếc.\n- Thư viện ảnh.\n- Tình trạng.\n- Giá.\n- Pin.\n- Phụ kiện.\n- Nguồn hàng.\n\n### RC3-E3 — Thu cũ và mua hàng\n\n- Trade-in từng bước.\n- Báo giá.\n- Giỏ hàng.\n- Checkout.\n- Thanh toán.\n- Phí giao.\n- Xác nhận chính sách.\n- Đối soát.\n- Trải nghiệm mobile-first.\n\n### RC3-E4 — Tra cứu và hậu mãi\n\n- Tra cứu đơn.\n- Bảo hành.\n- Đổi trả.\n- Hoàn tiền.\n- Hỗ trợ.\n- FAQ.\n- Chính sách.\n- Liên hệ.\n\n### RC3-E5 — Nghiệm thu tổng thể\n\n- Responsive.\n- Accessibility.\n- SEO.\n- Performance.\n- Core Web Vitals.\n- Reduced motion.\n- Trạng thái loading/empty/error/unavailable.\n- Kiểm thử chức năng.\n- Kiểm thử hồi quy.\n- Chụp ảnh website thực tế.\n- Đối chiếu với ảnh thiết kế đã duyệt.\n\nKhông bỏ các yêu cầu RC3-E cũ.\n\nKhông làm mất phạm vi RC.4.\n\nTrong lượt này chỉ bổ sung thiết kế vào hồ sơ và backlog, chưa lập trình RC3-E.",
+          "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+        }
+      ],
+      "dependencies": [
+        "OWNER_FINAL_CHECKPOINT_CONFIRMED",
+        "A16_FIXED",
+        "A07_STABLE",
+        "BUSINESS_INTEGRATION_ACCEPTED",
+        "RC3-E3_CHECKPOINT_ACCEPTED"
+      ],
+      "acceptanceCriteria": "Giữ capability, thu hồi quyền, không truy cập chéo; hỗ trợ chưa xác minh không tạo nghĩa vụ vật lý; chưa đủ năng lực không công bố6 tháng đang hiệu lực.",
+      "mandatoryTests": "Bằng chứng website thật; dữ liệu không giả; hồi quy tài chính/quyền; dựng lại; CRC/hash/manifest.",
+      "currentRun": "NOT_RUN",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "productionModified": false,
+      "handoffRule": "Đóng gói riêng và chủ shop xác nhận tải trước checkpoint tiếp."
+    },
+    {
+      "id": "FINAL-I05",
+      "checkpoint": "RC3-E5",
+      "requirement": "Nghiệm thu tổng thể — Responsive, accessibility, SEO, performance, Core Web Vitals, reduced motion, loading/empty/error/unavailable, chức năng/hồi quy, ảnh website thật, so tham chiếu.",
+      "classification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "phase": "RC3-E5",
+      "module": "Bộ kiểm thử/trình duyệt/build có sẵn; đo và lưu môi trường/bằng chứng.",
+      "sourceDecisionIds": [
+        "E01-STYLE",
+        "E15",
+        "DESIGN-LOCK"
+      ],
+      "sourceEvidence": [
+        {
+          "sourceId": "OWNER-20261205-FINAL-DESIGN",
+          "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+          "lineStart": 282,
+          "lineEnd": 356,
+          "quote": "RC3-E được mở rộng thành:\n\nCT PREMIUM COMMERCE REDESIGN — MOBILE UX, SEO, PERFORMANCE & ACCESSIBILITY.\n\nChia thành năm checkpoint:\n\n### RC3-E1 — Design System và trang chủ\n\n- Design tokens.\n- Typography.\n- Màu sắc.\n- Component system.\n- Header.\n- Footer.\n- Hero.\n- Trang chủ.\n- Điều hướng desktop/mobile.\n\n### RC3-E2 — Danh mục và chi tiết iPhone\n\n- Catalog.\n- Tìm kiếm.\n- Bộ lọc.\n- So sánh.\n- Thẻ sản phẩm.\n- Trang chi tiết từng chiếc.\n- Thư viện ảnh.\n- Tình trạng.\n- Giá.\n- Pin.\n- Phụ kiện.\n- Nguồn hàng.\n\n### RC3-E3 — Thu cũ và mua hàng\n\n- Trade-in từng bước.\n- Báo giá.\n- Giỏ hàng.\n- Checkout.\n- Thanh toán.\n- Phí giao.\n- Xác nhận chính sách.\n- Đối soát.\n- Trải nghiệm mobile-first.\n\n### RC3-E4 — Tra cứu và hậu mãi\n\n- Tra cứu đơn.\n- Bảo hành.\n- Đổi trả.\n- Hoàn tiền.\n- Hỗ trợ.\n- FAQ.\n- Chính sách.\n- Liên hệ.\n\n### RC3-E5 — Nghiệm thu tổng thể\n\n- Responsive.\n- Accessibility.\n- SEO.\n- Performance.\n- Core Web Vitals.\n- Reduced motion.\n- Trạng thái loading/empty/error/unavailable.\n- Kiểm thử chức năng.\n- Kiểm thử hồi quy.\n- Chụp ảnh website thực tế.\n- Đối chiếu với ảnh thiết kế đã duyệt.\n\nKhông bỏ các yêu cầu RC3-E cũ.\n\nKhông làm mất phạm vi RC.4.\n\nTrong lượt này chỉ bổ sung thiết kế vào hồ sơ và backlog, chưa lập trình RC3-E.",
+          "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+        }
+      ],
+      "dependencies": [
+        "OWNER_FINAL_CHECKPOINT_CONFIRMED",
+        "A16_FIXED",
+        "A07_STABLE",
+        "BUSINESS_INTEGRATION_ACCEPTED",
+        "RC3-E4_CHECKPOINT_ACCEPTED"
+      ],
+      "acceptanceCriteria": "8 độ rộng; thực chứng trước/sau; không mockup thay website; source→build giữ UI; production và dịch vụ thật tách trạng thái.",
+      "mandatoryTests": "Bằng chứng website thật; dữ liệu không giả; hồi quy tài chính/quyền; dựng lại; CRC/hash/manifest.",
+      "currentRun": "NOT_RUN",
+      "status": "PLANNED_NOT_IMPLEMENTED",
+      "productionModified": false,
+      "handoffRule": "Đóng gói riêng và chủ shop xác nhận tải trước checkpoint tiếp."
+    }
+  ],
+  "finalOverlaySource": "OWNER-20261205-FINAL-DESIGN",
+  "decisionOverlays": [
+    {
+      "ids": [
+        "I05",
+        "OA-I17"
+      ],
+      "decision": "P05",
+      "rule": "<10 free, >=10 manual GrabExpress reference, origin unknown; data fee unknown blocks."
+    },
+    {
+      "finding": "E-C13",
+      "decision": "P02,P03",
+      "rule": "Advance credited to price; 200k preferred,300k justified and disclosed; supplier hold separate; cancellation refund principle subject terms/legal."
+    },
+    {
+      "finding": "E-C15",
+      "rule": "Immutable approved content/version/hash/consent; no retroactive rights reduction."
+    },
+    {
+      "finding": "E-C16",
+      "rule": "External source not READY; sourcing→owned→checked→READY remains mandatory."
+    },
+    {
+      "finding": "E-C24",
+      "rule": "Prepare/transport/inspection distinct from paid handover; no fake PAID. Cash and bank after inspection retained."
+    }
+  ]
+}

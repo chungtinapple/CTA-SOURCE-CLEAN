@@ -1,0 +1,79 @@
+{
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "designName": "CT PREMIUM COMMERCE",
+  "style": "LUXURY MINIMAL × MODERN COMMERCE",
+  "ownerDecision": {
+    "id": "FA-14",
+    "decisionId": "DESIGN-LOCK",
+    "parentId": "E01,E15",
+    "source": {
+      "sourceId": "OWNER-20261205-FINAL-DESIGN",
+      "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+      "lineStart": 209,
+      "lineEnd": 253,
+      "quote": "Tên thiết kế:\n\nCT PREMIUM COMMERCE.\n\nTôi chính thức chọn hình ảnh concept được đính kèm.\n\nĐây là sự kết hợp giữa Luxury Minimal và Modern Commerce.\n\nTôi muốn giao diện thực tế giữ sát:\n\n- Thanh thông tin trên cùng màu đỏ rượu vang.\n- Header nền sáng, logo, tìm kiếm và điều hướng rõ ràng.\n- Hero iPhone lớn, sang trọng, nền trắng ngà.\n- Typography cao cấp.\n- Khoảng trắng và bố cục thoáng.\n- Thẻ sản phẩm đồng nhất, hình ảnh nổi bật.\n- Giá bán và tình trạng máy dễ nhìn.\n- Nút hành động màu Burgundy.\n- Bộ lọc bên trái trên desktop.\n- Bộ lọc dạng drawer trên điện thoại.\n- Trang chi tiết sản phẩm tối ưu mobile.\n- Thanh mua hàng và tư vấn Zalo thuận tiện.\n- Các khối thu cũ đổi mới, bảo hành và chăm sóc khách.\n\nGiữ nguyên Logo CT Monogram 01 từ Brand Kit.\n\nKhông sử dụng logo minh họa trong ảnh thay cho logo đã chọn.\n\nKhông tự sao chép dữ liệu thương mại trong ảnh.\n\nKhông tự áp dụng:\n\n- Bảo hành 12 tháng.\n- Miễn phí giao toàn quốc.\n- Tư vấn 24/7.\n- Trợ giá thu cũ 5 triệu.\n- Giá bán minh họa.\n- Nhân viên giả.\n- Hàng tồn giả.\n- Pin hoặc tình trạng máy giả.\n- Danh mục iPad, Mac, Apple Watch, AirPods nếu chưa thực sự kinh doanh.\n\nẢnh chỉ được duyệt về phong cách và bố cục.\n\nDữ liệu và chính sách thực tế phải lấy từ hồ sơ được xác nhận và các điều kiện đã đáp ứng.",
+      "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+    },
+    "ownerResponse": "Tên thiết kế:\n\nCT PREMIUM COMMERCE.\n\nTôi chính thức chọn hình ảnh concept được đính kèm.\n\nĐây là sự kết hợp giữa Luxury Minimal và Modern Commerce.\n\nTôi muốn giao diện thực tế giữ sát:\n\n- Thanh thông tin trên cùng màu đỏ rượu vang.\n- Header nền sáng, logo, tìm kiếm và điều hướng rõ ràng.\n- Hero iPhone lớn, sang trọng, nền trắng ngà.\n- Typography cao cấp.\n- Khoảng trắng và bố cục thoáng.\n- Thẻ sản phẩm đồng nhất, hình ảnh nổi bật.\n- Giá bán và tình trạng máy dễ nhìn.\n- Nút hành động màu Burgundy.\n- Bộ lọc bên trái trên desktop.\n- Bộ lọc dạng drawer trên điện thoại.\n- Trang chi tiết sản phẩm tối ưu mobile.\n- Thanh mua hàng và tư vấn Zalo thuận tiện.\n- Các khối thu cũ đổi mới, bảo hành và chăm sóc khách.\n\nGiữ nguyên Logo CT Monogram 01 từ Brand Kit.\n\nKhông sử dụng logo minh họa trong ảnh thay cho logo đã chọn.\n\nKhông tự sao chép dữ liệu thương mại trong ảnh.\n\nKhông tự áp dụng:\n\n- Bảo hành 12 tháng.\n- Miễn phí giao toàn quốc.\n- Tư vấn 24/7.\n- Trợ giá thu cũ 5 triệu.\n- Giá bán minh họa.\n- Nhân viên giả.\n- Hàng tồn giả.\n- Pin hoặc tình trạng máy giả.\n- Danh mục iPad, Mac, Apple Watch, AirPods nếu chưa thực sự kinh doanh.\n\nẢnh chỉ được duyệt về phong cách và bố cục.\n\nDữ liệu và chính sách thực tế phải lấy từ hồ sơ được xác nhận và các điều kiện đã đáp ứng.",
+    "normalizedValue": {
+      "name": "CT PREMIUM COMMERCE",
+      "referenceSha256": "002f5e2a32e2d0d094dc2cf46721930f3f1f0fe53bc240fda3e547e549a753fa",
+      "scope": "STYLE_AND_LAYOUT_ONLY",
+      "logoSource": "CT-BRAND-KIT.zip/01 CT Monogram",
+      "commercialDataFromImageAllowed": false,
+      "websiteImplemented": false
+    },
+    "approvalStatus": "OWNER_APPROVED_DESIGN_REFERENCE",
+    "scope": "Ảnh đính kèm là tham chiếu chính thức; không phải website đã xây dựng.",
+    "conditions": "Logo gốc thắng logo minh họa; mã màu chữ chủ shop thắng mã màu in trong ảnh; tiêu đề Playfair chưa chốt.",
+    "remainingDetailsStatus": "PENDING_DETAIL_OR_EVIDENCE",
+    "informationClass": "OWNER_SELECTED_DIRECTION",
+    "recordedAt": "2026-12-05",
+    "datePrecision": "DATE_ONLY",
+    "ownerMessageTimestamp": "NOT_PROVIDED",
+    "effectiveAt": null,
+    "publicationStatus": "NOT_AUTHORIZED",
+    "implementationStatus": "NOT_IMPLEMENTED_THIS_TURN",
+    "feasibilityStatus": "NOT_VERIFIED",
+    "version": "OWNER-APPROVAL.FINAL-RECORDED.1"
+  },
+  "reference": {
+    "file": "design/CT-PREMIUM-COMMERCE-APPROVED-REFERENCE.webp",
+    "source": "User attachment ./sample-source/image.webp",
+    "sha256": "002f5e2a32e2d0d094dc2cf46721930f3f1f0fe53bc240fda3e547e549a753fa",
+    "bytes": 158674,
+    "actualFormat": "WEBP",
+    "width": 1448,
+    "height": 1086,
+    "copiedByteIdentical": true,
+    "redrawn": false
+  },
+  "scopeApproved": [
+    "STYLE",
+    "LAYOUT",
+    "REFERENCE_DIRECTION"
+  ],
+  "notApprovedFromImage": [
+    "COMMERCIAL_CLAIMS",
+    "PRODUCT_PRICES",
+    "STOCK",
+    "BATTERY_CONDITION",
+    "STAFF_IDENTITY",
+    "EXTRA_CATEGORIES",
+    "ILLUSTRATIVE_LOGO",
+    "ILLUSTRATIVE_HEX_VALUES",
+    "FINAL_HEADLINE_FONT"
+  ],
+  "paletteAuthority": "E01-COLOR explicit hex values override swatches/text embedded in mockup",
+  "logoAuthority": "01 — CT Monogram original Brand Kit; never replace with image illustration",
+  "primaryTypography": "Inter",
+  "headlineTypography": {
+    "candidate": "Playfair Display",
+    "status": "RESEARCH_ALLOWED_NOT_FINAL",
+    "vietnameseProofDone": false
+  },
+  "referenceIsMockup": true,
+  "websiteImplemented": false,
+  "commercialPublicationAllowed": false,
+  "productionEdited": false
+}

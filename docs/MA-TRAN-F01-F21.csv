@@ -1,0 +1,22 @@
+﻿ID,Hạng mục,Trạng thái,Bằng chứng,Giới hạn
+F01,Xác nhận phiếu đã lưu,LOCAL_PASS,Backend 51; mạng 13; browser 46,Không dùng HTTP 200 làm xác nhận. Google thật chưa nghiệm thu.
+F02,"Chống trùng, phiên bản phiếu",PARTIAL,Business B01–B03; backend; admin UI AU03–04,Backend sửa phiên bản; giao diện sửa liên hệ/ghi chú. Sửa mọi lựa chọn tình trạng ngay trên phiếu còn thiếu.
+F03,Giá hết hạn,LOCAL_PASS,Backend; browser; UI product-open-tab-price-expiry,"Ẩn số quá 48 giờ, kiểm giá máy chủ. Không gia hạn giá nguồn để chụp ảnh."
+F04,CSV và dữ liệu giá,LOCAL_PASS,Tools 20,"Chặn 0/0tr/101tr, dữ liệu thiếu, phục hồi từ 0."
+F05,Giữ báo giá 24 giờ,LOCAL_PASS_POLICY_OFF,Business B04–B05,"Duyệt có căn cứ, bản chốt bất biến, chính sách mặc định tắt."
+F06,Định giá phía nhận,LOCAL_PASS,Pricing 35; backend; browser,"Giữ công thức gốc; kiểm mẫu, dung lượng, phiên bản."
+F07,Phiếu đủ căn cứ và ảnh,LOCAL_PASS_WITH_LIMITS,Business B12–B17; Portal,"Ảnh riêng tư có hạn/type/size/count. Chưa thử Drive thật; chỉ kiểm magic bytes, không phải trình quét virus."
+F08,"Mất phản hồi, phục hồi thao tác",LOCAL_PASS_WITH_LIMITS,Network 13; Business B03; Admin AU03,Lưu key/hash/capability; chưa chứng minh lưu qua reload trên HTTPS/thiết bị thật.
+F09,"Preview, sao lưu, phục hồi",LOCAL_PASS,Tools 20; Business B07–B11,"Nguồn và nghiệp vụ tách riêng; phục hồi Sheets sang sổ mới, giao dịch tắt."
+F10,JSON chậm vẫn có danh mục,LOCAL_PASS,Browser fallback,"Dữ liệu nhúng hiển thị ngay, không dùng giá quá hạn chốt đơn."
+F11,Không báo xanh giả,LOCAL_PASS_WITH_BLOCKERS,Validation logs; native BLOCKED,Giữ 108 ca lịch sử bị lỗi fixture; không cộng vào số đạt.
+F12,Tìm kiếm và lọc,PARTIAL,Browser; UI combined/search,Kết hợp dòng/loại/dung lượng/màu/pin/giá. Tồn đã xác minh chỉ lấy từ nơi nhận khi được bật; chưa thử Google thật.
+F13,"Ảnh, responsive, tiếp cận",PARTIAL,UI 98; Admin 18; browser fallback,"8 độ rộng, focus, vùng bấm chính. Chưa kiểm đầy đủ tương phản/WCAG/đọc màn hình/iPhone vật lý."
+F14,Nội dung và chính sách,PARTIAL_OWNER_GATE,Generated pages; config validation,Không tự bịa địa chỉ/phí/bảo hành. Nội dung pháp lý và chính sách thương mại phải duyệt.
+F15,Quyền riêng tư,PARTIAL,Business B23–B25,"Ẩn danh xuyên bản ghi/journal và vô hiệu sao lưu quản lý. Xóa vĩnh viễn thùng rác, bản tải xuống và lịch sử Google cần quy trình chủ shop."
+F16,Trang sản phẩm tĩnh,LOCAL_PASS,10 pages; UI; public smoke,"Nguồn sinh thống nhất, nội dung trước JS không coi giá số là giá còn hạn; noindex mặc định."
+F17,"Kho chiếc, giữ đơn",LOCAL_PASS,Backend 51; worker 2,"Khóa, journal, phục hồi; chưa kiểm đồng thời trên Google thật."
+F18,Tiền chênh lệch không thành đã trả,LOCAL_PASS,Payments F18-01…05,"Tách received/eligibleReceived, CASE riêng, cấm giao khi còn chênh lệch."
+F19,Hoàn đủ tiền giải phóng đúng kho,LOCAL_PASS,Payments F19; Financial P19; worker refunds 3,Hoàn một phần giữ kho; đủ tiền đóng đúng đơn; không mở chiếc của đơn khác; phục hồi 8 điểm ghi.
+F20,Không thu cọc lần hai,LOCAL_PASS,Payments F20-01…03,Số cọc còn thiếu theo revision; đủ cọc chỉ thanh toán dư còn lại; dùng lại hướng dẫn còn hiệu lực.
+F21,QR cũ và tiền đến muộn,LOCAL_PASS,Payments F21-01…06; Financial P22,"Kiểm snapshot/revision/bank/expiry. Tiền thật vẫn ghi, QR cũ chuyển kiểm tra. Có hoàn khoản dư sau giao máy."

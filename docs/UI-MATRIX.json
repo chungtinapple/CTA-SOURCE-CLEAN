@@ -1,0 +1,110 @@
+[
+  [
+    "01",
+    "Phong cách cửa hàng",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "storefront.css, screenshot home"
+  ],
+  [
+    "02–03",
+    "Tên thương hiệu / ngôn ngữ khách hàng",
+    "ĐÃ KIỂM MẪU TRANG CHÍNH",
+    "UI copy checks; chưa chứng nhận quét mọi trạng thái lỗi"
+  ],
+  [
+    "04",
+    "Chức năng chưa bật",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "Trang hỗ trợ không biểu mẫu/QR; backend fail closed"
+  ],
+  [
+    "05",
+    "Header / điều hướng",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "Không menu trùng, series cuộn có chủ đích"
+  ],
+  [
+    "06",
+    "Màn đầu trang chủ",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "Hai hành động chính, hero gọn, danh mục ngay sau bộ lọc"
+  ],
+  [
+    "07",
+    "Thẻ sản phẩm",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "Lưới đồng đều, ảnh tỷ lệ cố định, CTA thống nhất"
+  ],
+  [
+    "08",
+    "Chi tiết sản phẩm",
+    "ĐÃ TRIỂN KHAI / THỬ CỤC BỘ",
+    "390px có giá / tư vấn trong màn đầu"
+  ],
+  [
+    "09",
+    "Ảnh từng chiếc",
+    "MỘT PHẦN",
+    "Có photos/photoKind; thiếu bộ quản lý đầy đủ ảnh chính, mô tả từng ảnh và duyệt công khai riêng"
+  ],
+  [
+    "10",
+    "Tìm kiếm / bộ lọc",
+    "ĐÃ THỬ CỤC BỘ, LIVE CHƯA XÁC MINH",
+    "Lọc kết hợp; tồn thật phụ thuộc endpoint và thời hạn snapshot"
+  ],
+  [
+    "11–12",
+    "Chính sách / footer",
+    "ĐÃ TRIỂN KHAI, CHỜ CHỦ SHOP DUYỆT",
+    "Không suy ra pháp nhân từ người thụ hưởng"
+  ],
+  [
+    "13",
+    "Định giá / phiếu",
+    "ĐÃ GIỮ VÀ THỬ HỒI QUY",
+    "Công thức không đổi; còn cần thử in/tải ảnh trên điện thoại thật"
+  ],
+  [
+    "14",
+    "Thanh toán",
+    "ĐÃ THỬ MÔ PHỎNG",
+    "QR thật từ dữ liệu thử, không mở tiền thật"
+  ],
+  [
+    "15",
+    "SEO",
+    "MỘT PHẦN / TẮT INDEX",
+    "Title/meta riêng; domain/chính sách chưa duyệt"
+  ],
+  [
+    "16",
+    "Design tokens",
+    "ĐÃ TRIỂN KHAI",
+    "CSS chung + templates; không đưa framework"
+  ],
+  [
+    "17",
+    "Responsive / accessibility",
+    "MỘT PHẦN",
+    "8 viewport; chưa chứng nhận WCAG, Lighthouse hoặc Safari"
+  ],
+  [
+    "18",
+    "Không mất UI khi sinh lại",
+    "ĐÃ THỬ CỤC BỘ",
+    "dung-trang → dong-goi → public smoke"
+  ],
+  [
+    "19",
+    "Ảnh trước/sau",
+    "ĐÃ CÓ",
+    "6 trước + ít nhất 6 sau cùng clock/dữ liệu/viewport"
+  ],
+  [
+    "20",
+    "Nghiệm thu toàn bộ I-B",
+    "CHƯA ĐÓNG TOÀN BỘ",
+    "Các giới hạn 09/15/17 và mọi trạng thái động còn mở"
+  ]
+]

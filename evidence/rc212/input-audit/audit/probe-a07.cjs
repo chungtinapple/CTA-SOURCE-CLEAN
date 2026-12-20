@@ -1,0 +1,6 @@
+'use strict';
+const {setup}=require(process.argv[2]);const assert=require('node:assert/strict');
+const x=setup();const state=()=>{const o=x.read(),u=x.unit();return {order:o.status,payment:o.paymentStatus,received:o.received,refunded:o.refunded,net:o.netReceived,refundDue:o.refundDue,needsResolution:o.needsResolution,holdExpired:o.holdExpired,depositRemaining:o.depositTarget==null?null:x.f.pub('order.get',{id:x.o.id,accessKey:x.o.data.accessKey}).data?.depositRemaining,stock:u.status,stockOrder:u.orderId}};
+x.money(1000000,{referenceMatches:false});x.f.a.setClock(x.f.a.clock()+31*60000);x.f.pub('order.get',{id:x.o.id,accessKey:x.o.data.accessKey});const before=state();assert.equal(before.order,'PAYMENT_REVIEW');assert.equal(before.stock,'RESERVED');
+x.refund(1000000,{purpose:'EXCESS'});const after=state();assert.equal(after.net,0);assert.equal(after.needsResolution,false);const health=x.ok('health');
+const failed=after.stock!=='READY'||after.order!=='EXPIRED';const workaround=x.raw('order.cancel',{id:x.o.id,note:'LOCAL TEST manual cancellation'});const final=state();console.log(JSON.stringify({id:'A07',status:failed?'FAIL':'PASS',expected:'Expired fully refunded order releases its own reserved stock regardless of refund purpose',before,after,health,workaround:{ok:workaround.ok,status:workaround.status},final},null,2));process.exitCode=failed?1:0;

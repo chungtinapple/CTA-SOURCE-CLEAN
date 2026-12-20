@@ -1,0 +1,2 @@
+# Legacy calculation source
+`tools/mau/legacy-application.mau.html` retains CP5 application source. `dung-trang.py` injects current unchanged price/rule/catalog JSON, runs inherited generation, then `bplus.py` writes legacy runtime as `dinh-gia.html` and B+ reference storefront as home/catalog/29 ref pages. Commercial PDP `may/up_*.html`, backend and authority checks remain inherited. Read-only reference IDs `ref_...` never become productId in checkout. Historical tests hardcoded to old root UI require a scoped route/selector migration; assertions must not be loosened.

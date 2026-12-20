@@ -1,0 +1,1003 @@
+{
+  "version": "2.0.0-rc.3.d.business.3",
+  "sourceRequirementFile": "business/INTEGRATION-REQUIREMENTS.json",
+  "sourceRequirementCount": 62,
+  "sourceFindingCount": 42,
+  "statusNote": "Local verified control is not full completion of future RC3-E/RC4 scope or live activation.",
+  "requirements": [
+    {
+      "id": "I01",
+      "requirement": "Thông tin liên hệ/ngân hàng tập trung",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CONFIGURATION",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "thong-tin.json;tools/common.py;integrations/Brand.gs",
+      "testSuites": [
+        "bi01"
+      ],
+      "note": "Bổ sung TikTok và dữ liệu hợp pháp theo allowlist; không đổi số tài khoản.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi01.json"
+      ]
+    },
+    {
+      "id": "I02",
+      "requirement": "Logo/Inter/màu/slogan",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_OWNER_APPROVAL",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "templates/assets/Admin/Portal/phiếu",
+      "testSuites": [],
+      "note": "Brand assets integrated only; design overhaul and typography proof RC3-E, publication pending.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I03",
+      "requirement": "Giữ máy, lock, journal và replay",
+      "sourcePhase": "RETAIN_AND_REGRESS",
+      "sourceClassification": "ALREADY_IMPLEMENTED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "google-apps-script.gs;Payments.gs",
+      "testSuites": [
+        "a07-deterministic",
+        "bi-concurrency"
+      ],
+      "note": "Đã thấy cơ chế trong mã; không suy đã live hoặc không lỗi.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a07-deterministic.json",
+        "evidence/bi05-final/final-2/bi-concurrency.json"
+      ]
+    },
+    {
+      "id": "I04",
+      "requirement": "Checkout xác nhận đúng chiếc/giá/hạn",
+      "sourcePhase": "RETAIN_AND_REGRESS",
+      "sourceClassification": "ALREADY_IMPLEMENTED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "Checkout.gs;IntegrationPolicy.gs",
+      "testSuites": [
+        "bi01",
+        "bi03"
+      ],
+      "note": "Giữ checkoutVersion1 và tái kiểm trong khóa.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi01.json",
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "I05",
+      "requirement": "Phí giao theo từng đơn/chuyến",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationDelivery.gs",
+      "testSuites": [
+        "bi03"
+      ],
+      "note": "Hiện DELIVERY dùng một c.deliveryFeeVnd; chưa coi sheet phí là tính năng backend.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "I06",
+      "requirement": "PA-A tỷ lệ/cap và bản chất pháp lý",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationPolicy.gs;IntegrationSupply.gs",
+      "testSuites": [
+        "bi01",
+        "bi02"
+      ],
+      "note": "Original proposal PA-A percent/cap is superseded by FINAL P02/P03 advance200/300k conditions, no forfeiture; old ID kept for traceability.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi01.json",
+        "evidence/bi05-final/final-2/bi02.json"
+      ]
+    },
+    {
+      "id": "I07",
+      "requirement": "Kho/sản phẩm ngoài shop",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "SupplierOffer/Purchase/Inventory/Admin",
+      "testSuites": [],
+      "note": "Source state/ownership guards present; supplier acquisition/admin inventory RC4-B.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationSupply.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi02.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "I08",
+      "requirement": "Tiền giữ kho/hoàn/cấn/mất",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "SupplierFunds + RC4-C postings",
+      "testSuites": [],
+      "note": "Supplier money events recorded; full procurement/debts RC4-B/C.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationSupply.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi02.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "I09",
+      "requirement": "Vốn có dấu và ngân sách nhiều đơn",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Finance snapshots/commitments",
+      "testSuites": [],
+      "note": "Signed capital with authority/evidence and locks; full finance dashboard RC4-C.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationSupply.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi02.json",
+          "evidence/bi05-final/final-2/bi-concurrency.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "I10",
+      "requirement": "Full terms snapshot theo đơn",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationPolicy.gs",
+      "testSuites": [
+        "bi01",
+        "a17"
+      ],
+      "note": "Đã thấy policyVersion/fingerprint; chưa thấy full content immutable trong orderCreate đọc.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi01.json",
+        "evidence/bi05-final/final-2/a17.json"
+      ]
+    },
+    {
+      "id": "I11",
+      "requirement": "Ảnh chiếc có duyệt/thu hồi",
+      "sourcePhase": "RETAIN_AND_REGRESS",
+      "sourceClassification": "ALREADY_IMPLEMENTED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "UnitMedia.gs",
+      "testSuites": [
+        "a14",
+        "media-aftercare-rc3d"
+      ],
+      "note": "Đã có mã projection/intent/capacity; không kiểm lại Drive thật.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a14.json",
+        "evidence/bi05-final/final-2/media-aftercare-rc3d.json"
+      ]
+    },
+    {
+      "id": "I12",
+      "requirement": "Sổ tiền và giao máy",
+      "sourcePhase": "RETAIN_AND_REGRESS",
+      "sourceClassification": "ALREADY_IMPLEMENTED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "Ledger.gs;Payments.gs;IntegrationDelivery.gs",
+      "testSuites": [
+        "a17",
+        "bi05-regressions"
+      ],
+      "note": "Có code nhận/hoàn/eligible/nhận biết phi tiền mặt;profit=null khi chưa đủ.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a17.json",
+        "evidence/bi05-final/final-2/bi05-regressions.json"
+      ]
+    },
+    {
+      "id": "I13",
+      "requirement": "A16 đóng hồ sơ thanh toán nhất quán",
+      "sourcePhase": "PRE_INTEGRATION_HARDENING",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "Aftercare.gs;google-apps-script.gs",
+      "testSuites": [
+        "a16"
+      ],
+      "note": "support.reply có gate tiền;warranty.update đường cũ chưa đồng nhất. Chỉ đọc, chưa sửa.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a16.json"
+      ]
+    },
+    {
+      "id": "I14",
+      "requirement": "A07 bài thử đồng thời xác định",
+      "sourcePhase": "PRE_INTEGRATION_HARDENING",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "tests/a07-deterministic.cjs",
+      "testSuites": [
+        "a07-deterministic"
+      ],
+      "note": "Giữ assertion;kiểm cả refund-first/reservation-first và valid preview sau giải phóng.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a07-deterministic.json"
+      ]
+    },
+    {
+      "id": "I15",
+      "requirement": "Hỗ trợ/timeline/phân trang",
+      "sourcePhase": "RETAIN_AND_REGRESS",
+      "sourceClassification": "ALREADY_IMPLEMENTED",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "Aftercare.gs",
+      "testSuites": [
+        "a15"
+      ],
+      "note": "A15 có overflow correspondence;không coi support request là custody.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a15.json"
+      ]
+    },
+    {
+      "id": "I16",
+      "requirement": "Lịch hẹn, điểm giao, hiện diện",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Availability/Appointment/Admin mobile",
+      "testSuites": [],
+      "note": "Phương án D không có live status chỉ vì profile có field.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I17",
+      "requirement": "CRM/dashboard/tasks",
+      "sourcePhase": "RC4-A",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC4-A",
+      "implementationFiles": "Business.gs;Admin;Leads",
+      "testSuites": [],
+      "note": "Có phiếu/metadata/tác vụ;đầy đủ customer lifecycle/dashboard cần mở rộng.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I18",
+      "requirement": "Định giá nội bộ/giá vốn/chi phí",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Pricing decision model;cost ledger",
+      "testSuites": [],
+      "note": "Giữ giá web gốc;D2 chỉ tham khảo nhập,không tự overwrite.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I19",
+      "requirement": "KPI M01–M10 và chỉ số tài chính",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Business metrics/event pipeline",
+      "testSuites": [],
+      "note": "20 KPI tài chính D2 là bổ sung;không thay10KPI M gốc.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I20",
+      "requirement": "COD, cước và claim vận chuyển",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-B",
+      "implementationFiles": "Shipment/CODReceivable + RC4-C",
+      "testSuites": [],
+      "note": "Chưa thấy module đối soát hãng hoàn chỉnh;ưu tiên hãng chỉ owner preference.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I21",
+      "requirement": "Bảo hành theo gói và năng lực",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Warranty policy;Admin;Aftercare",
+      "testSuites": [],
+      "note": "Original-order warranty snapshot/calendar months; capability and component policy still pending; full warranty admin RC4-D.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationAftercare.gs;IntegrationLegacyAftercare.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi04.json",
+          "evidence/bi05-final/final-2/reconciled-bi04-bi04.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "I22",
+      "requirement": "Thông báo/email/sao chép Zalo",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEEDS_CONFIGURATION",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Storage.tasksRun_;Business.notificationPlan_",
+      "testSuites": [],
+      "note": "Có queue email tùy cờ;cần template/follow-up;không tự gửi Zalo API.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I23",
+      "requirement": "Backup/restore/archive/privacy",
+      "sourcePhase": "RC4-E",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Storage.gs;Admin;tools",
+      "testSuites": [],
+      "note": "Restore gates off, archive/ledger/recovery tests; full privacy lifecycle RC4-E.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I24",
+      "requirement": "SEO/accessibility/performance",
+      "sourcePhase": "RC3-E",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC3-E",
+      "implementationFiles": "templates/assets/metadata/noindex",
+      "testSuites": [],
+      "note": "Không hoàn thành chỉ vì trang chủ đã đẹp;không tạo Lighthouse giả.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I25",
+      "requirement": "Nghiệm thu Google/CF/QR/thiết bị",
+      "sourcePhase": "PRE_RELEASE_AND_RC4-F",
+      "sourceClassification": "NEEDS_LIVE_ACCEPTANCE",
+      "status": "WAITING_REAL_WORLD_EVIDENCE_NO_ACTIVATION",
+      "implementationFiles": "Owner service acceptance checklist",
+      "testSuites": [],
+      "note": "Không tự nhận cloud/bank/physical VERIFIED chỉ từ static/local.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I26",
+      "requirement": "Pháp lý/website/nhãn hiệu/công bố",
+      "sourcePhase": "PRE_COMMERCIAL",
+      "sourceClassification": "NEEDS_OWNER_APPROVAL",
+      "status": "WAITING_REAL_WORLD_EVIDENCE_NO_ACTIVATION",
+      "implementationFiles": "Business profile legal/allowlist",
+      "testSuites": [],
+      "note": "Không đăng ký/nộp hồ sơ thay;việc tuân thủ không phải lựa chọn bỏ qua.",
+      "liveAccepted": false
+    },
+    {
+      "id": "I27",
+      "requirement": "Nghiệm thu quản trị toàn hệ thống",
+      "sourcePhase": "RC4-F",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-F",
+      "implementationFiles": "Admin end-to-end and release gate",
+      "testSuites": [],
+      "note": "Chuẩn bị backlog,không triển khai hoặc báo RC4 xong trong E.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I01",
+      "requirement": "Nguồn cá nhân Facebook",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-B",
+      "implementationFiles": "Suppliers / Acquisition",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I02",
+      "requirement": "Nguồn gốc/quyền sở hữu",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Unit intake",
+      "testSuites": [],
+      "note": "Ownership evidence and physical checks enforced; real documents NOT VERIFIED.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationSupply.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi02.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "OA-I03",
+      "requirement": "Giá nhập từng chiếc",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC4-B",
+      "implementationFiles": "Purchase cost",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I04",
+      "requirement": "Mục tiêu500k",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Pricing model",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I05",
+      "requirement": "Cảnh báo dưới mục tiêu",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Pricing guard",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I06",
+      "requirement": "Quỹ theo nghĩa vụ",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Cash forecast",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I07",
+      "requirement": "Vay gia đình",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Funding ledger",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I08",
+      "requirement": "Nhập vượt vốn",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Acquisition gate",
+      "testSuites": [],
+      "note": "Insufficient/UNKNOWN capital blocks; no loans issued.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationSupply.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi02.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "OA-I09",
+      "requirement": "Trả trước200–300k",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationSupply.gs",
+      "testSuites": [
+        "bi02"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi02.json"
+      ]
+    },
+    {
+      "id": "OA-I10",
+      "requirement": "Tồn sau hủy",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Cancelled order resale",
+      "testSuites": [],
+      "note": "Canceled physical custody/reinspection/financial close guarded; cross-channel relisting admin RC4-B.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "Payments.gs;IntegrationAftercare.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi05-regressions.json",
+          "evidence/bi05-final/final-2/bi04.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "OA-I11",
+      "requirement": "Thời hạnBH đã duyệt",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "Warranty / Policy versions",
+      "testSuites": [],
+      "note": "Warranty term frozen with capability; 6months NOT ACTIVE.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationAftercare.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi04.json",
+          "evidence/bi05-final/final-2/reconciliation-safety.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "OA-I12",
+      "requirement": "BH6tháng có điều kiện",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Warranty capacity",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I13",
+      "requirement": "Đổi lỗi7ngày",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Aftercare",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I14",
+      "requirement": "Đổi tự nguyện",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Returns / Difference",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I15",
+      "requirement": "Thu cũ ngay phạmvi đầu",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "PARTIAL_IMPLEMENTATION_REMAINDER_PRESERVED",
+      "implementationFiles": "TradeIn.gs reuse",
+      "testSuites": [],
+      "note": "Trade assessment/consent/actual transfer/capital safety implemented; UX and full acquisition lifecycle later.",
+      "liveAccepted": false,
+      "verifiedControlSubset": {
+        "files": "IntegrationAftercare.gs;IntegrationLegacyAftercare.gs",
+        "evidence": [
+          "evidence/bi05-final/final-2/bi04.json",
+          "evidence/bi05-final/final-2/reconciled-bi04-bi04.json"
+        ],
+        "scope": "Existing BI safety controls only; original wider requirement remains partial/conditional."
+      }
+    },
+    {
+      "id": "OA-I16",
+      "requirement": "Chi Honda Future",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Delivery expense",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I17",
+      "requirement": "Miễn phí<10km",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationDelivery.gs",
+      "testSuites": [
+        "bi03"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "OA-I18",
+      "requirement": "GiáGrab thamkhảo",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationDelivery.gs",
+      "testSuites": [
+        "bi03"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "OA-I19",
+      "requirement": "Tiềnmặt",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationDelivery.gs;Payments.gs",
+      "testSuites": [
+        "a17",
+        "bi03"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/a17.json",
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "OA-I20",
+      "requirement": "Chuyển khoản sau kiểm",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationDelivery.gs",
+      "testSuites": [
+        "bi03"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi03.json"
+      ]
+    },
+    {
+      "id": "OA-I21",
+      "requirement": "COD và đối soát",
+      "sourcePhase": "RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-C",
+      "implementationFiles": "Carrier receivable",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I22",
+      "requirement": "Máy trần",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "google-apps-script.gs:publicUnit_;Portal.html",
+      "testSuites": [
+        "backend",
+        "bi01"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/backend.json",
+        "evidence/bi05-final/final-2/bi01.json"
+      ]
+    },
+    {
+      "id": "OA-I23",
+      "requirement": "Chăm sóc7–10ngày",
+      "sourcePhase": "RC4-A/RC4-D",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-A/RC4-D",
+      "implementationFiles": "CRM task",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I24",
+      "requirement": "Đăng đa kênh",
+      "sourcePhase": "RC4-B",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-B",
+      "implementationFiles": "Listing registry",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I25",
+      "requirement": "TikTok/livestream",
+      "sourcePhase": "RC4-D",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-D",
+      "implementationFiles": "Content approvals",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I26",
+      "requirement": "Marketing KPI",
+      "sourcePhase": "RC4-A/RC4-C",
+      "sourceClassification": "NEW_FEATURE_REQUIRED",
+      "status": "DEFERRED_TO_RC4-A/RC4-C",
+      "implementationFiles": "Attribution",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I27",
+      "requirement": "Hiển thị chính sách",
+      "sourcePhase": "RC3-E",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC3-E",
+      "implementationFiles": "Policy pages",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I28",
+      "requirement": "Snapshot cam kết",
+      "sourcePhase": "INTEGRATION",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "IMPLEMENTED_LOCAL_VERIFIED_NOT_LIVE",
+      "implementationFiles": "IntegrationPolicy.gs",
+      "testSuites": [
+        "bi01"
+      ],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false,
+      "evidence": [
+        "evidence/bi05-final/final-2/bi01.json"
+      ]
+    },
+    {
+      "id": "OA-I29",
+      "requirement": "TMĐT đầy đủ",
+      "sourcePhase": "RC3-E/RC4-F",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC3-E/RC4-F",
+      "implementationFiles": "E2E acceptance",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "OA-I30",
+      "requirement": "Kích hoạt riêng chức năng",
+      "sourcePhase": "RC4-E/RC4-F",
+      "sourceClassification": "NEEDS_CHANGE",
+      "status": "DEFERRED_TO_RC4-E/RC4-F",
+      "implementationFiles": "Release gates",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "FINAL-I01",
+      "requirement": "Design System và trang chủ — Design tokens, typography, màu sắc, component system, header, footer, hero, trang chủ, điều hướng desktop/mobile.",
+      "sourcePhase": "RC3-E1",
+      "sourceClassification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "status": "DEFERRED_TO_RC3-E1",
+      "implementationFiles": "Nguồn template/CSS/JS/Python hiện có; không chỉ chỉnh ban-dang.",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "FINAL-I02",
+      "requirement": "Danh mục và chi tiết iPhone — Catalog, tìm kiếm, bộ lọc, so sánh, product card, chi tiết từng chiếc, thư viện ảnh, tình trạng, giá, pin, phụ kiện, nguồn công khai.",
+      "sourcePhase": "RC3-E2",
+      "sourceClassification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "status": "DEFERRED_TO_RC3-E2",
+      "implementationFiles": "Nguồn sinh trang và assets catalog/product; ảnh từng chiếc/API đã có.",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "FINAL-I03",
+      "requirement": "Thu cũ và mua hàng — Trade-in từng bước, báo giá, giỏ hàng, checkout, thanh toán, phí giao, xác nhận chính sách, đối soát, mobile-first.",
+      "sourcePhase": "RC3-E3",
+      "sourceClassification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "status": "DEFERRED_TO_RC3-E3",
+      "implementationFiles": "Giữ Core/TradeIn/Checkout/Portal/Payments, lock/journal/idempotency/recovery; bổ sung đúng khoảng cách đã xác định.",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "FINAL-I04",
+      "requirement": "Tra cứu và hậu mãi — Tra cứu đơn, bảo hành, đổi trả, hoàn tiền, hỗ trợ, FAQ, chính sách, liên hệ.",
+      "sourcePhase": "RC3-E4",
+      "sourceClassification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "status": "DEFERRED_TO_RC3-E4",
+      "implementationFiles": "Portal/Aftercare/trang chính sách và nội dung theo config đã duyệt.",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    },
+    {
+      "id": "FINAL-I05",
+      "requirement": "Nghiệm thu tổng thể — Responsive, accessibility, SEO, performance, Core Web Vitals, reduced motion, loading/empty/error/unavailable, chức năng/hồi quy, ảnh website thật, so tham chiếu.",
+      "sourcePhase": "RC3-E5",
+      "sourceClassification": "NEEDS_CHANGE_AND_ACCEPTANCE",
+      "status": "DEFERRED_TO_RC3-E5",
+      "implementationFiles": "Bộ kiểm thử/trình duyệt/build có sẵn; đo và lưu môi trường/bằng chứng.",
+      "testSuites": [],
+      "note": "See source requirement and original approval.",
+      "liveAccepted": false
+    }
+  ],
+  "ownerAddendum": [
+    {
+      "id": "OWNER-REQ-01",
+      "ownerVerbatim": "Quản lý bằng điện thoại và laptop.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-F",
+      "acceptanceCriteria": "Thao tác cốt lõi Admin đọc/ghi đúng ở 390px và 1366px, giữ quyền chủ shop, không chồng nút; kiểm thử trên thiết bị thật riêng.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-02",
+      "ownerVerbatim": "Khách mua hàng không cần tài khoản, nhưng phải bảo vệ quyền tra cứu đơn hàng và thông tin cá nhân.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC3-E3/RC3-E4/RC4-E",
+      "acceptanceCriteria": "Guest checkout giữ capability không đoán được; kiểm tra truy cập chéo, thu hồi, mất phản hồi; mã đơn/số điện thoại đơn lẻ không cấp quyền.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-03",
+      "ownerVerbatim": "Thông báo qua Zalo, email và Dashboard.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-D",
+      "acceptanceCriteria": "Ghi kết quả gửi và trạng thái chưa chắc; không gửi trùng khi retry; chỉ thử sandbox sau duyệt provider, quyền và chi phí.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-04",
+      "ownerVerbatim": "Đăng sản phẩm trực tiếp và nhập Excel hàng loạt.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B",
+      "acceptanceCriteria": "Biểu mẫu và import có preview, validate, quyền duyệt, rollback và nhật ký; giữ danh tính từng chiếc và không sửa giá trái phép.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-05",
+      "ownerVerbatim": "Tải ảnh và video sản phẩm.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-E",
+      "acceptanceCriteria": "Quyền riêng tư, dung lượng, MIME/nội dung, thời hạn lưu và thu hồi; ảnh thật gắn đúng chiếc. Video/storage/quota cần duyệt phương án.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-06",
+      "ownerVerbatim": "Hỗ trợ tính giá đề xuất và nhập giá thủ công.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-C",
+      "acceptanceCriteria": "Tách giá gợi ý với giá đã duyệt; nguồn, thời hạn, vốn và rủi ro có căn cứ; không thay công thức định giá gốc.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-07",
+      "ownerVerbatim": "Tạo đầy đủ phiếu bán hàng, phiếu bàn giao và phiếu bảo hành.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-D",
+      "acceptanceCriteria": "Mã đơn, chiếc, giá, điều khoản snapshot, phiên bản chứng từ và trạng thái thật; không tạo hóa đơn pháp định giả.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-08",
+      "ownerVerbatim": "Giao diện quản trị chuyên nghiệp, đầy đủ nhưng dễ sử dụng.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-F",
+      "acceptanceCriteria": "Hành trình một người vận hành bằng biểu mẫu có nhãn, tìm kiếm, filter, trạng thái loading/error và bảo vệ thao tác nguy hiểm.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-09",
+      "ownerVerbatim": "Chưa mua tên miền.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "PRE_RELEASE/RC3-E5",
+      "acceptanceCriteria": "Giữ domain UNKNOWN và noindex; không tự đăng ký hoặc tạo URL thật giả; canonical chỉ sau xác nhận tên miền.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-10",
+      "ownerVerbatim": "AI nghiên cứu và đề xuất chi phí vận hành; chưa được tự mua dịch vụ.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-F/PRE_RELEASE",
+      "acceptanceCriteria": "Nêu nguồn, ngày, quota và chi phí định kỳ/biến đổi; tách đề xuất khỏi quyết định; không gọi hành động mua.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-11",
+      "ownerVerbatim": "Tài liệu hướng dẫn chi tiết và video nếu công cụ thực sự hỗ trợ.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-F/FINAL",
+      "acceptanceCriteria": "Hướng dẫn thao tác và phục hồi có ảnh website thực; video chỉ bàn giao khi có tệp phát được, không hứa quay nếu không có công cụ.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-12",
+      "ownerVerbatim": "AI phải hỏi chủ shop trước khi thực hiện thay đổi lớn.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "ALL_FUTURE_PHASES",
+      "acceptanceCriteria": "Thay kiến trúc, dịch vụ, chi phí, phạm vi hoặc cam kết lớn phải có bản đề xuất và xác nhận lưu; sửa lỗi đã giao không suy thành duyệt thay đổi lớn.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    }
+  ],
+  "designCriteriaPreserved": 28,
+  "sourceFingerprint": "d9a2c1971e59fd44706687952807aeb20a264db757dacb2e939b015709af9d59",
+  "evidenceAuthority": "REGRESSION-TEST-RESULTS.json",
+  "technicalAddendum": [
+    {
+      "id": "A18",
+      "status": "LOCAL_VERIFIED",
+      "module": "IntegrationPayments.gs;google-apps-script.gs;Admin.html",
+      "evidence": "evidence/bi05-final/final-2/a18.json"
+    },
+    {
+      "id": "BI04_RECONCILIATION",
+      "status": "LOCAL_VERIFIED_WITH_EXPLICIT_API_ADAPTATIONS",
+      "caseMapping": "evidence/reconciliation/CHECKPOINT-TEST-MAPPING.json"
+    }
+  ]
+}

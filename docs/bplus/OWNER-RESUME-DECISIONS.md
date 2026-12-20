@@ -1,0 +1,2 @@
+# Owner implementation authority
+Current MASTER RESUME ORDER explicitly authorizes B+ implementation and bounded refinement. Existing A01–A05 retained. Prior responses mention A06/A07/A08, but the locally supplied canonical update stops at A05; no missing numbered decision is fabricated. Current order is stored under scope-qualified RESUME-20261210, not Fanpage A01–A12 or legacy QA A01–A31. Protected changes still require separate explicit approval. Recovery remains closed.

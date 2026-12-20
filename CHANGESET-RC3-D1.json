@@ -1,0 +1,735 @@
+{
+  "version": "2.0.0-rc.3.d1",
+  "comparedTo": {
+    "file": "CT-RC3-D.zip",
+    "sha256": "9c1a47002c1c7f3492b6a9cdf4d71d332efbecba2682216fc517db75fbed7aea"
+  },
+  "sourceFingerprint": "b7e28c116565544ec7217730e9869ee3373c6aa6bdf63e514dbf1942f22156dd",
+  "new": [
+    "BASELINE-2269-MAPPING.json",
+    "RELEASE-NOTES-RC3-D1.md",
+    "docs/RC3-D1-AUDIT8.md",
+    "evidence/rc3d1/DATA-PRESERVATION.json",
+    "evidence/rc3d1/a14-run.log",
+    "evidence/rc3d1/a14.json",
+    "evidence/rc3d1/a15-run.log",
+    "evidence/rc3d1/a15.json",
+    "evidence/rc3d1/acceptance/a07-ui.json",
+    "evidence/rc3d1/acceptance/a08-concurrency.json",
+    "evidence/rc3d1/acceptance/a08.json",
+    "evidence/rc3d1/acceptance/a09.json",
+    "evidence/rc3d1/acceptance/a10.json",
+    "evidence/rc3d1/acceptance/a11.json",
+    "evidence/rc3d1/acceptance/a14.json",
+    "evidence/rc3d1/acceptance/a15.json",
+    "evidence/rc3d1/acceptance/accounting-rc21.json",
+    "evidence/rc3d1/acceptance/admin-finance-rc21.json",
+    "evidence/rc3d1/acceptance/admin-ui.cjs.json",
+    "evidence/rc3d1/acceptance/archive_smoke.json",
+    "evidence/rc3d1/acceptance/audit7-rc3d.json",
+    "evidence/rc3d1/acceptance/backend.json",
+    "evidence/rc3d1/acceptance/browser.json",
+    "evidence/rc3d1/acceptance/business-integrated.json",
+    "evidence/rc3d1/acceptance/business-rc2.json",
+    "evidence/rc3d1/acceptance/catalog-rc3a.json",
+    "evidence/rc3d1/acceptance/catalog-ui-rc3a.json",
+    "evidence/rc3d1/acceptance/checkout-concurrency-rc3b.json",
+    "evidence/rc3d1/acceptance/checkout-rc3b.json",
+    "evidence/rc3d1/acceptance/concurrency-rc212.json",
+    "evidence/rc3d1/acceptance/concurrency-rc3d.json",
+    "evidence/rc3d1/acceptance/concurrency-rc3d1.json",
+    "evidence/rc3d1/acceptance/concurrency.json",
+    "evidence/rc3d1/acceptance/financial-concurrency-rc21.json",
+    "evidence/rc3d1/acceptance/financial-extra.json",
+    "evidence/rc3d1/acceptance/financial-rc21.json",
+    "evidence/rc3d1/acceptance/financial-rc212.json",
+    "evidence/rc3d1/acceptance/logs/a07-ui.log",
+    "evidence/rc3d1/acceptance/logs/a08-concurrency.log",
+    "evidence/rc3d1/acceptance/logs/a08.log",
+    "evidence/rc3d1/acceptance/logs/a09.log",
+    "evidence/rc3d1/acceptance/logs/a10.log",
+    "evidence/rc3d1/acceptance/logs/a11.log",
+    "evidence/rc3d1/acceptance/logs/a14.log",
+    "evidence/rc3d1/acceptance/logs/a15.log",
+    "evidence/rc3d1/acceptance/logs/accounting-rc21.log",
+    "evidence/rc3d1/acceptance/logs/admin-finance-rc21.log",
+    "evidence/rc3d1/acceptance/logs/admin-ui.cjs.log",
+    "evidence/rc3d1/acceptance/logs/archive_smoke.log",
+    "evidence/rc3d1/acceptance/logs/audit7-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/backend.log",
+    "evidence/rc3d1/acceptance/logs/browser.log",
+    "evidence/rc3d1/acceptance/logs/business-integrated.log",
+    "evidence/rc3d1/acceptance/logs/business-rc2.log",
+    "evidence/rc3d1/acceptance/logs/catalog-rc3a.log",
+    "evidence/rc3d1/acceptance/logs/catalog-ui-rc3a.log",
+    "evidence/rc3d1/acceptance/logs/checkout-concurrency-rc3b.log",
+    "evidence/rc3d1/acceptance/logs/checkout-rc3b.log",
+    "evidence/rc3d1/acceptance/logs/concurrency-rc212.log",
+    "evidence/rc3d1/acceptance/logs/concurrency-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/concurrency-rc3d1.log",
+    "evidence/rc3d1/acceptance/logs/concurrency.log",
+    "evidence/rc3d1/acceptance/logs/financial-concurrency-rc21.log",
+    "evidence/rc3d1/acceptance/logs/financial-extra.log",
+    "evidence/rc3d1/acceptance/logs/financial-rc21.log",
+    "evidence/rc3d1/acceptance/logs/financial-rc212.log",
+    "evidence/rc3d1/acceptance/logs/media-aftercare-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/media-product-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/network.log",
+    "evidence/rc3d1/acceptance/logs/payment-concurrency-rc2.log",
+    "evidence/rc3d1/acceptance/logs/payments-final.log",
+    "evidence/rc3d1/acceptance/logs/payments-rc2.log",
+    "evidence/rc3d1/acceptance/logs/pricing.log",
+    "evidence/rc3d1/acceptance/logs/product-checkout-ui-rc3b.log",
+    "evidence/rc3d1/acceptance/logs/qr-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/qr.log",
+    "evidence/rc3d1/acceptance/logs/rc3d-ui.log",
+    "evidence/rc3d1/acceptance/logs/rc3d1-ui.log",
+    "evidence/rc3d1/acceptance/logs/rebuild-rc3a.log",
+    "evidence/rc3d1/acceptance/logs/rebuild-rc3b.log",
+    "evidence/rc3d1/acceptance/logs/rebuild-rc3c.log",
+    "evidence/rc3d1/acceptance/logs/rebuild-rc3d.log",
+    "evidence/rc3d1/acceptance/logs/refund-concurrency.log",
+    "evidence/rc3d1/acceptance/logs/release-rc212.log",
+    "evidence/rc3d1/acceptance/logs/static.log",
+    "evidence/rc3d1/acceptance/logs/tools.log",
+    "evidence/rc3d1/acceptance/logs/trade-concurrency-rc3c.log",
+    "evidence/rc3d1/acceptance/logs/trade-wizard-rc3c.log",
+    "evidence/rc3d1/acceptance/logs/tradein-rc3c.log",
+    "evidence/rc3d1/acceptance/logs/tradein-ui-rc3c.log",
+    "evidence/rc3d1/acceptance/logs/ui-proof.log",
+    "evidence/rc3d1/acceptance/media-aftercare-rc3d.json",
+    "evidence/rc3d1/acceptance/media-product-rc3d.json",
+    "evidence/rc3d1/acceptance/network.json",
+    "evidence/rc3d1/acceptance/payment-concurrency-rc2.json",
+    "evidence/rc3d1/acceptance/payments-final.json",
+    "evidence/rc3d1/acceptance/payments-rc2.json",
+    "evidence/rc3d1/acceptance/pricing.json",
+    "evidence/rc3d1/acceptance/product-checkout-ui-rc3b.json",
+    "evidence/rc3d1/acceptance/qr-rc3d.json",
+    "evidence/rc3d1/acceptance/qr.json",
+    "evidence/rc3d1/acceptance/rc3d-ui.json",
+    "evidence/rc3d1/acceptance/rc3d1-ui.json",
+    "evidence/rc3d1/acceptance/rebuild-rc3a.json",
+    "evidence/rc3d1/acceptance/rebuild-rc3b.json",
+    "evidence/rc3d1/acceptance/rebuild-rc3c.json",
+    "evidence/rc3d1/acceptance/rebuild-rc3d.json",
+    "evidence/rc3d1/acceptance/refund-concurrency.json",
+    "evidence/rc3d1/acceptance/release-rc212.json",
+    "evidence/rc3d1/acceptance/tools.json",
+    "evidence/rc3d1/acceptance/trade-concurrency-rc3c.json",
+    "evidence/rc3d1/acceptance/trade-wizard-rc3c.json",
+    "evidence/rc3d1/acceptance/tradein-rc3c.json",
+    "evidence/rc3d1/acceptance/tradein-ui-rc3c.json",
+    "evidence/rc3d1/acceptance/ui-proof.json",
+    "evidence/rc3d1/acceptance/validation-all.json",
+    "evidence/rc3d1/acceptance/validation-archive.json",
+    "evidence/rc3d1/after/probe-a14.json",
+    "evidence/rc3d1/after/probe-a15.json",
+    "evidence/rc3d1/all-run.log",
+    "evidence/rc3d1/archive-run.log",
+    "evidence/rc3d1/archive-smoke.json",
+    "evidence/rc3d1/audit8-input/A05-A06-original.log",
+    "evidence/rc3d1/audit8-input/A07-original.log",
+    "evidence/rc3d1/audit8-input/A08-original.log",
+    "evidence/rc3d1/audit8-input/A09-original.log",
+    "evidence/rc3d1/audit8-input/A10-original.log",
+    "evidence/rc3d1/audit8-input/A11-original.log",
+    "evidence/rc3d1/audit8-input/A12-original.log",
+    "evidence/rc3d1/audit8-input/A12.log",
+    "evidence/rc3d1/audit8-input/A13-original.log",
+    "evidence/rc3d1/audit8-input/A13.log",
+    "evidence/rc3d1/audit8-input/AUDIT-MANIFEST.json",
+    "evidence/rc3d1/audit8-input/F18-F21-original.log",
+    "evidence/rc3d1/audit8-input/a14.json",
+    "evidence/rc3d1/audit8-input/a15.json",
+    "evidence/rc3d1/audit8-input/all.log",
+    "evidence/rc3d1/audit8-input/archive.log",
+    "evidence/rc3d1/audit8-input/audit-summary.md",
+    "evidence/rc3d1/audit8-input/baseline-ids.json",
+    "evidence/rc3d1/audit8-input/integrity.json",
+    "evidence/rc3d1/audit8-input/preservation.json",
+    "evidence/rc3d1/audit8-input/probe-a14.cjs",
+    "evidence/rc3d1/audit8-input/probe-a15.cjs",
+    "evidence/rc3d1/audit8-input/probes.json",
+    "evidence/rc3d1/audit8-input/qr-check.json",
+    "evidence/rc3d1/audit8-input/rebuild.json",
+    "evidence/rc3d1/audit8-input/rebuild.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a07-ui.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a08-concurrency.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a08.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a09.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a10.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/a11.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/accounting-rc21.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/admin-finance-rc21.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/admin-ui.cjs.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/archive_smoke.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/audit7-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/backend.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/browser.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/business-integrated.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/business-rc2.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/catalog-rc3a.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/catalog-ui-rc3a.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/checkout-concurrency-rc3b.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/checkout-rc3b.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/concurrency-rc212.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/concurrency-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/concurrency.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/financial-concurrency-rc21.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/financial-extra.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/financial-rc21.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/financial-rc212.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/media-aftercare-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/media-product-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/network.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/payment-concurrency-rc2.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/payments-final.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/payments-rc2.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/pricing.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/product-checkout-ui-rc3b.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/qr-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/qr.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/rc3d-ui.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/rebuild-rc3a.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/rebuild-rc3b.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/rebuild-rc3c.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/rebuild-rc3d.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/refund-concurrency.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/release-rc212.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/static.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/tools.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/trade-concurrency-rc3c.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/trade-wizard-rc3c.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/tradein-rc3c.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/tradein-ui-rc3c.log",
+    "evidence/rc3d1/audit8-input/rerun/logs/ui-proof.log",
+    "evidence/rc3d1/audit8-input/rerun/results/a07-ui.json",
+    "evidence/rc3d1/audit8-input/rerun/results/a08-concurrency.json",
+    "evidence/rc3d1/audit8-input/rerun/results/a08.json",
+    "evidence/rc3d1/audit8-input/rerun/results/a09.json",
+    "evidence/rc3d1/audit8-input/rerun/results/a10.json",
+    "evidence/rc3d1/audit8-input/rerun/results/a11.json",
+    "evidence/rc3d1/audit8-input/rerun/results/accounting-rc21.json",
+    "evidence/rc3d1/audit8-input/rerun/results/admin-finance-rc21.json",
+    "evidence/rc3d1/audit8-input/rerun/results/admin-ui.cjs.json",
+    "evidence/rc3d1/audit8-input/rerun/results/archive_smoke.json",
+    "evidence/rc3d1/audit8-input/rerun/results/audit7-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/backend.json",
+    "evidence/rc3d1/audit8-input/rerun/results/browser.json",
+    "evidence/rc3d1/audit8-input/rerun/results/business-integrated.json",
+    "evidence/rc3d1/audit8-input/rerun/results/business-rc2.json",
+    "evidence/rc3d1/audit8-input/rerun/results/catalog-rc3a.json",
+    "evidence/rc3d1/audit8-input/rerun/results/catalog-ui-rc3a.json",
+    "evidence/rc3d1/audit8-input/rerun/results/checkout-concurrency-rc3b.json",
+    "evidence/rc3d1/audit8-input/rerun/results/checkout-rc3b.json",
+    "evidence/rc3d1/audit8-input/rerun/results/concurrency-rc212.json",
+    "evidence/rc3d1/audit8-input/rerun/results/concurrency-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/concurrency.json",
+    "evidence/rc3d1/audit8-input/rerun/results/financial-concurrency-rc21.json",
+    "evidence/rc3d1/audit8-input/rerun/results/financial-extra.json",
+    "evidence/rc3d1/audit8-input/rerun/results/financial-rc21.json",
+    "evidence/rc3d1/audit8-input/rerun/results/financial-rc212.json",
+    "evidence/rc3d1/audit8-input/rerun/results/media-aftercare-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/media-product-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/network.json",
+    "evidence/rc3d1/audit8-input/rerun/results/payment-concurrency-rc2.json",
+    "evidence/rc3d1/audit8-input/rerun/results/payments-final.json",
+    "evidence/rc3d1/audit8-input/rerun/results/payments-rc2.json",
+    "evidence/rc3d1/audit8-input/rerun/results/pricing.json",
+    "evidence/rc3d1/audit8-input/rerun/results/product-checkout-ui-rc3b.json",
+    "evidence/rc3d1/audit8-input/rerun/results/qr-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/qr.json",
+    "evidence/rc3d1/audit8-input/rerun/results/rc3d-ui.json",
+    "evidence/rc3d1/audit8-input/rerun/results/rebuild-rc3a.json",
+    "evidence/rc3d1/audit8-input/rerun/results/rebuild-rc3b.json",
+    "evidence/rc3d1/audit8-input/rerun/results/rebuild-rc3c.json",
+    "evidence/rc3d1/audit8-input/rerun/results/rebuild-rc3d.json",
+    "evidence/rc3d1/audit8-input/rerun/results/refund-concurrency.json",
+    "evidence/rc3d1/audit8-input/rerun/results/release-rc212.json",
+    "evidence/rc3d1/audit8-input/rerun/results/tools.json",
+    "evidence/rc3d1/audit8-input/rerun/results/trade-concurrency-rc3c.json",
+    "evidence/rc3d1/audit8-input/rerun/results/trade-wizard-rc3c.json",
+    "evidence/rc3d1/audit8-input/rerun/results/tradein-rc3c.json",
+    "evidence/rc3d1/audit8-input/rerun/results/tradein-ui-rc3c.json",
+    "evidence/rc3d1/audit8-input/rerun/results/ui-proof.json",
+    "evidence/rc3d1/audit8-input/rerun/validation-all.json",
+    "evidence/rc3d1/audit8-input/rerun/validation-archive.json",
+    "evidence/rc3d1/audit8-input/sidecar-hashes.json",
+    "evidence/rc3d1/before/admin-status-collision.json",
+    "evidence/rc3d1/before/new-tests-fixture-setup.log",
+    "evidence/rc3d1/before/probe-a14.json",
+    "evidence/rc3d1/before/probe-a14.log",
+    "evidence/rc3d1/before/probe-a15.json",
+    "evidence/rc3d1/before/probe-a15.log",
+    "evidence/rc3d1/before/ui-history-pagination-first-run.json",
+    "evidence/rc3d1/before/ui-history-pagination-first-run.log",
+    "evidence/rc3d1/concurrency-rc3d1.json",
+    "evidence/rc3d1/concurrency-run.log",
+    "evidence/rc3d1/probes-final-source/A05-A06.log",
+    "evidence/rc3d1/probes-final-source/A07.log",
+    "evidence/rc3d1/probes-final-source/A08.log",
+    "evidence/rc3d1/probes-final-source/A09.log",
+    "evidence/rc3d1/probes-final-source/A10.log",
+    "evidence/rc3d1/probes-final-source/A11.log",
+    "evidence/rc3d1/probes-final-source/A12.log",
+    "evidence/rc3d1/probes-final-source/A13.log",
+    "evidence/rc3d1/probes-final-source/AUDIT8-PROBE-RESULTS.json",
+    "evidence/rc3d1/probes-final-source/F18-F21.log",
+    "evidence/rc3d1/probes-final-source/PROBE-RESULTS.json",
+    "evidence/rc3d1/probes-final-source/a14.json",
+    "evidence/rc3d1/probes-final-source/a14.log",
+    "evidence/rc3d1/probes-final-source/a15.json",
+    "evidence/rc3d1/probes-final-source/a15.log",
+    "evidence/rc3d1/probes-previous-run.log",
+    "evidence/rc3d1/public-independent-extraction.json",
+    "evidence/rc3d1/rc3d1-ui.json",
+    "evidence/rc3d1/reference-rc3d/RECOVERY-STATE.md",
+    "evidence/rc3d1/reference-rc3d/REQUIREMENTS-TRACEABILITY.json",
+    "evidence/rc3d1/reference-rc3d/TASK-STATUS.json",
+    "evidence/rc3d1/reference-rc3d/TEST-RESULTS.json",
+    "evidence/rc3d1/screens/390-customer-history.png",
+    "evidence/rc3d1/screens/390-owner-closed-history.png",
+    "evidence/rc3d1/ui-run.log",
+    "tests/a14.cjs",
+    "tests/a15.cjs",
+    "tests/concurrency-rc3d1.cjs",
+    "tests/rc3d1-helpers.cjs",
+    "tests/rc3d1-ui-bridge.cjs",
+    "tests/rc3d1-ui.py"
+  ],
+  "modified": [
+    {
+      "path": "RECOVERY-STATE.md",
+      "before": "cf980275402c4d995e46861f0d13ff6d2a336a1444795c56a760b7b0f103d9cc",
+      "after": "1b8196a3a694344128b0e0937588a13c4de6a09cbb5df5b1e531403b5393e3a3"
+    },
+    {
+      "path": "REQUIREMENTS-TRACEABILITY.json",
+      "before": "5b687d3173c8923abbeb453c356adcca7add3fe0acf96c7bdbc1c5a1993479fe",
+      "after": "530c3db66baa9da7191800ddc88463bdde21f5b0240d6bd58526e21fae3864a3"
+    },
+    {
+      "path": "TASK-STATUS.json",
+      "before": "1a9813a22f9a3c0ac0e68e24507deca713594d64d5dc73eacb3375a525f0d635",
+      "after": "ff00c72a05db83bdc7e47f95e7b85d4161de08cac7cb3e9a7c0d1e4c86ce03ee"
+    },
+    {
+      "path": "TEST-RESULTS.json",
+      "before": "3dca1d14df6dbd7027141e73dd7a9529e8ca64311632208732511d93a0bd1cb4",
+      "after": "c86d51af677fe4ee0305fddf5d92fc984917823896dca85c391754d695e42b28"
+    },
+    {
+      "path": "ban-dang/BUILD-MANIFEST.json",
+      "before": "8761da174a09cabaf1d78cb342db715dd0b9c63a2f009c435a829e42133dddad",
+      "after": "fd6cd30c44e837e5e0fe094bef63f35ed87eb81cdc5673abb7b4cfbfe5cd3572"
+    },
+    {
+      "path": "ban-dang/release.json",
+      "before": "f1bb55443a4a04fe49f1f1ddac88d97674060cd877c24f3540f48770ad14cb5e",
+      "after": "d543d3b35950a86e9978d4efe2d0946ce8c7844e0890529e650b22a2fd1bb08f"
+    },
+    {
+      "path": "evidence/network-tests.json",
+      "before": "9cad31a1f65e16835030fa664fd1b63a2dc0fbe29e05616effc2f07c1794d7b4",
+      "after": "dad969d8ea0537fe891e5ad9eac261e932e34738bc7717073924f90f356eb550"
+    },
+    {
+      "path": "evidence/rc21/screens/390x844-ledger-before.png",
+      "before": "6dfc5fda3f3d7c72f16f8a8d3e81ad4e3f6cf8ebd53084c0ea88a033982c1bce",
+      "after": "e01753a0fec2f411391a814b6103827eb92d0c6fea994cb8c38c46e416a326f3"
+    },
+    {
+      "path": "evidence/rc21/screens/390x844-legacy-return-review.png",
+      "before": "54efbb7144520199386d1ca2dbb61d189ea9c0982ce16f7e4a143d59d2b7d77e",
+      "after": "5bf73ebdb5a87b93cd545029cac5ffc2a22c520072d7fe7523b7be74d278b699"
+    },
+    {
+      "path": "evidence/rc21/screens/390x844-refund-purpose.png",
+      "before": "f18a3ce4b2a21a5f97ee8d9155bf22755b75b199057558690b9349f167477756",
+      "after": "ac7e3902c4ae38877c11d263411a2c8c8266b27889fcb23026b15f649d975394"
+    },
+    {
+      "path": "evidence/rc212/release-rc212.json",
+      "before": "ab8cabcf48cbe260bc8656ecabe48cca90814d0d5b9da720d4f06de6dd1f87b6",
+      "after": "1d435440b6b09ac5bc2d4f6d771cc46b2e47775ba673eebd75273c5960f91f18"
+    },
+    {
+      "path": "evidence/rc212/screens/390x844-a07-owner-closure.png",
+      "before": "06c248b8491b447936b69aad96d62074484e07c3fc81222dc30dda05854c3c6a",
+      "after": "b6edb8139af72381f5efdf241a886b5423cc8b0974bb358939b3581c2a1b9435"
+    },
+    {
+      "path": "evidence/rc3a/a08-concurrency.json",
+      "before": "ceaa7cd4eecd128c6db21d6a222085ef84b59bac38778bd57566e0003ad35ca9",
+      "after": "495d801864bc7586c0ca6831207bcdfb7a909ae97f232b69542b387995b00c59"
+    },
+    {
+      "path": "evidence/rc3a/a08.json",
+      "before": "0a594affeac000e9c187ebdda1eadfad8f1b7057bd23e547c274fdda9e54a304",
+      "after": "86701df9e4989441fef558ddf88487fa1b9f9e8e3f03b8b36e8a68099bee8d41"
+    },
+    {
+      "path": "evidence/rc3a/catalog-rc3a.json",
+      "before": "5663f966d8ec9ae98be3b7f06847dbcc6b0c8138df36fbd0cee4e54d2cbcb55d",
+      "after": "e048bd049eaa4c65051a989c4195f4d66bceca6a3589cd9dcac095e2f1511fd4"
+    },
+    {
+      "path": "evidence/rc3a/catalog-ui-rc3a.json",
+      "before": "c58c904dbcb6acde2caf2dada7cfd0f2dca7a6d8dea61d328d021e93e8ae8eb1",
+      "after": "92aca3239b73d2bee969725495c37db59b00675784d5f2af5f251d84854f4780"
+    },
+    {
+      "path": "evidence/rc3a/rebuild-rc3a.json",
+      "before": "66c65f499655fbc1a86c78140e52590875f2e55bcee0f2a14513c9272317bc90",
+      "after": "45f613799c014e55b716c45550f96a65dabfaaef9c882977faa2e11cf041d412"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/1024x768-home.png",
+      "before": "db9f36a6614770700e0322200d3c02267d89a93823e5896f9405760e38a58538",
+      "after": "5abbffa732bc153cd7fee88c7cdf18ea39ff526662ad7a141625d2d259ac6047"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/1366x768-home.png",
+      "before": "17a8427fbcf7a83b62f3aa0baede9758bf23182f5a58d181ac5b785669a12a00",
+      "after": "4d82b653ce450c82df53021932f0318dae77cb34df21142c2c5807ebcb76e601"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/1440-shared-header.png",
+      "before": "1762d97801c921102ef7a3c38a15a7d14d5616f90ba9cd67ce6149b8f78b626a",
+      "after": "5e7462da1f2dddced46d53de776a32b521a1bf4afa27d9a4db74138bbc58def5"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/1440x1000-home.png",
+      "before": "d3ddc917adaee539fb1d7b461ea5e474ed6f675b0d53cd025fc7021ae9cae911",
+      "after": "a5b0282666993fac8cc9253c90b4fd5aa58643c9aae8da567a631c4048edc6e2"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/1440x1000-no-verified-stock.png",
+      "before": "937a8732a34d3b148ee2b93190041ab71772d9a5745884002f63489a39fc01fa",
+      "after": "a1ba10bc9a31e290eb31444b74699822d3f261867634c75e9a0919cf16cac5c8"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/360x640-home.png",
+      "before": "3b6efb21274c0210a423ef507117c4898d3e8a9603fb558bc17c6b29716ef1ff",
+      "after": "6ea1eb95e69f5fc12aa2594ed5adcb3588b3233914a77b527c5072b0492fe2c0"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/390x844-home.png",
+      "before": "9991ec20826a712c60420cce494ba3bfeda4d3efe7ae9cf6ba571bc031ef7e82",
+      "after": "adcc5b606d670ea7b328c5ca5bab0037224071e7ad776e855909c68a955624bf"
+    },
+    {
+      "path": "evidence/rc3a/screens/after/768x1024-home.png",
+      "before": "2fa35245daec00a53e1ba6f81c77cf90996b308ab83c43eefe756ddc957b8f13",
+      "after": "b70c2197880ab062756c73b8d3170bd86755aa14625a89039590c407bc0cc4a7"
+    },
+    {
+      "path": "evidence/rc3b/product-checkout-ui-rc3b.json",
+      "before": "961d2e3be110f48869e931cffe5f4ecd35170e177ba16218085e0f193632ae3d",
+      "after": "c2986268ecf71596f04ead3d609359689bbbfc553e4d40e307d4a669551b65ac"
+    },
+    {
+      "path": "evidence/rc3b/rebuild-rc3b.json",
+      "before": "6fb701fcf6fb39899cd936d6301a767ad4e93b3c92b2517ac0e935d15b7cdda5",
+      "after": "3f9844b9531d440bf378223d52a64cc388537be3289d4e9b3242be956ecf1a56"
+    },
+    {
+      "path": "evidence/rc3b/screens/1440-product-consultation.png",
+      "before": "5e7462da1f2dddced46d53de776a32b521a1bf4afa27d9a4db74138bbc58def5",
+      "after": "1762d97801c921102ef7a3c38a15a7d14d5616f90ba9cd67ce6149b8f78b626a"
+    },
+    {
+      "path": "evidence/rc3b/screens/390-a09-no-false-match.png",
+      "before": "19fadd4a5ce47ec7f097cf51de4aadc5c0a60f65d73af5f748df22267e2585bc",
+      "after": "b0f6dc96dfc77d156e71f2e96fc37965313d31f6f77ab8e6779c99a4b053d372"
+    },
+    {
+      "path": "evidence/rc3b/screens/390-checkout-success-synthetic.png",
+      "before": "f704b9d873a6394b31e0e9d2da2c716284769135255ee678c64c05c82eef6141",
+      "after": "ded4f56a4037ea54e8670778671a3418ea428eee2646370f78dca6372267a465"
+    },
+    {
+      "path": "evidence/rc3b/screens/390-product-consultation.png",
+      "before": "1c9e808f0f08ff7d2cdbf709e79f055814f51829e36f263ed5ec99bf1215c479",
+      "after": "221f600b23a8fd248ca9a3853f4b05c5a9f6bc47a6f281457e96140b39e3b5e1"
+    },
+    {
+      "path": "evidence/rc3b/screens/390-product-verified-synthetic.png",
+      "before": "88481c406fbf1c1c1b1bafbc1c5e4d471284059782d705dbfbd081bd96a0aa2a",
+      "after": "04b50ca2304bbc561cbe30a2ac9c601d23687b50685d8ede2a020f7c2f9daefb"
+    },
+    {
+      "path": "evidence/rc3c/a11.json",
+      "before": "e0252399e732394d43d0c1bdf5b93296c6f88aa545bcb37ca017d50061c36d52",
+      "after": "ad1c642d3fee736d338d0e589dae1e91c5c24806a6e456af7f70728c4fbae7bd"
+    },
+    {
+      "path": "evidence/rc3c/screens/1440-quote-history.png",
+      "before": "64bbe47a11baae09d9faa287b4f29924b1d55039a510b771ffef654fb9438936",
+      "after": "d39a60686552660c9480902a2670cce9743d14095377759dcd290af197e647a7"
+    },
+    {
+      "path": "evidence/rc3c/screens/1440-trade-editor-preview.png",
+      "before": "06ae6f434d7c5861254e1e287cb10634b12874e201bb809d68207b3f9aa415bb",
+      "after": "363595d8c5c21ec4da81c2e51ccf9dc1cc117df6be4bd36d375921bdee88f98a"
+    },
+    {
+      "path": "evidence/rc3c/screens/1440-wizard-step-7.png",
+      "before": "399b756f0779b991b175c04963b9aa3720fb6e2e45a0d1ed74af0f0d28aff237",
+      "after": "dc941ad4a1bc6086c0a46cc2609d73edfbe9d4902baff2fe6d92f6df107c1fe0"
+    },
+    {
+      "path": "evidence/rc3c/screens/390-quote-history.png",
+      "before": "d8f59125a6cbf5701096ea97d8dfdce2fa1224fefa1b438039c1987184f30297",
+      "after": "541c4fc917f914a0b6f1fae805d5f03bf9ed032b45718a0d297ee31f16dbfc7a"
+    },
+    {
+      "path": "evidence/rc3c/screens/390-trade-editor-preview.png",
+      "before": "fce702db2a0b7ae6d4392c7aa87e697009a35f43b84f3e336beeb1d495a20160",
+      "after": "03fd5ec1733218e3179612bcb3a65d3c535b85f3179f2d2041534afe67193fd7"
+    },
+    {
+      "path": "evidence/rc3c/screens/390-wizard-step-7.png",
+      "before": "468a208287e478657d501ff4313905a41a3ee91f03ff4364dbd3c79cb29774db",
+      "after": "d382b971500affbed3d44b571ef15ad6abe410b125d18321d384663a187ca48e"
+    },
+    {
+      "path": "evidence/rc3c/screens/LOCAL-TEST-trade-ticket.png",
+      "before": "7795042be94374f333f8108edb66ac68fdf9530a0287781517739e348217f2f8",
+      "after": "9900eb6ab810ce1c024d9617fd1d82e87c0f3f0ea6974fa36de6b6f4749f6f19"
+    },
+    {
+      "path": "evidence/rc3d/screens/1440-admin-inspection.png",
+      "before": "d4078dffd8a7f444a5463a51678df8e0f5f6adac97e521735b655881f2f32d23",
+      "after": "b3e2f6e01dd421083394acca3e9112e40202f0825197338cf66d168c410487dd"
+    },
+    {
+      "path": "evidence/rc3d/screens/1440-admin-media.png",
+      "before": "b63366fe20270674cf7b5d21550e0f4e743e7604bc0f92328ad30f6d2028d512",
+      "after": "214d5bbf88ec98033f74a9738697955de65a7dbf00ec0ce500136393c1f8753f"
+    },
+    {
+      "path": "evidence/rc3d/screens/1440-payment.png",
+      "before": "c28710b023b8f0809bf1a772a0eb3961f8a8b595ee46ead1afc4bce9f4ccccb3",
+      "after": "49f81fe8b57dffb047a97e3a16339794ff1761ec33ee2d74ea7118d57501f0f7"
+    },
+    {
+      "path": "evidence/rc3d/screens/1440-support-thread.png",
+      "before": "520e370b6fbc6c1d287d9ff861d1ce4153af82295690f083c86cdb02280e0c92",
+      "after": "b3113b00b75719ff6483feca44561a6c7d336e6aa47d9492d52f20354725d5c4"
+    },
+    {
+      "path": "evidence/rc3d/screens/390-admin-inspection.png",
+      "before": "47aeb12e530ead03d9dac1fdd8c98eb46f9d2697d0c9be0243135c9fd936071a",
+      "after": "8dc003fbf7d8412ebdcd3a451fe4870a75180b96a17aec19470a6da3bcef60cb"
+    },
+    {
+      "path": "evidence/rc3d/screens/390-admin-media.png",
+      "before": "7c2859a6cf67dc3b42747a1f1577f6be5cd7fd09b3e55f779f47a772d099029f",
+      "after": "017e7620fe0a9d3601cad898861a33db16e41eefc4cfbdb26578bd3accd2e64c"
+    },
+    {
+      "path": "evidence/rc3d/screens/390-payment.png",
+      "before": "30c6f755b1ec852aeab73a913a6bbedddc42b1a55018844b5e859138e3c3c817",
+      "after": "9990ab327aeaa99e6d9694bfbcfe9ecdcd6e5aa557327b1fd5f92fb23e8ddd4d"
+    },
+    {
+      "path": "evidence/rc3d/screens/390-support-thread.png",
+      "before": "970bee1d040d671abf73d9b8321c387c5992c1cf05fd7bf973e13fb3bc8e93fc",
+      "after": "d54e6c5cb27443a0f1c3bb60012988309fa766794a2f0fe0879235ff992db06d"
+    },
+    {
+      "path": "evidence/screens/1366x768_detail.png",
+      "before": "710967f8b29ca50b7fee924b64a34a586b092feebe2ebd2105e4f821c3ce5166",
+      "after": "8ccad9ab84da60d6d9170266920da1430aeb0815e4fe44d5999328aa5182e8ed"
+    },
+    {
+      "path": "evidence/screens/1920x1080_detail.png",
+      "before": "e964b680307bb13b7152f4f61d334ae4594a84b49f58ad72c83e7972b6bc5917",
+      "after": "9e28f9b941460de0184a026371c91608cc1532a79aa1d94b791476860a8c74c0"
+    },
+    {
+      "path": "evidence/screens/360x640_form.png",
+      "before": "b75af746a6c65c90fd83f25e7665964c3acc74a439ad7cc969bf1b637d2a37a2",
+      "after": "4b7b85cb82328301fdd911f395b8ee8492ef70c556be17a2618201a2e014f5ad"
+    },
+    {
+      "path": "evidence/screens/360x640_home.png",
+      "before": "a0b103acaa1ad041b665b310a3ec55bacf594f335f7e0582f5eb567f26d01b15",
+      "after": "6ea1eb95e69f5fc12aa2594ed5adcb3588b3233914a77b527c5072b0492fe2c0"
+    },
+    {
+      "path": "evidence/screens/390x844_catalog.png",
+      "before": "25bd4e130935d5ccdc8d1e38d24783526676cd2d992ba865c201996fa4461850",
+      "after": "5ab5e2529c086f43aeda4eae779d7e1cb338966408832c1a1c3f7bcc8454d62f"
+    },
+    {
+      "path": "evidence/screens/390x844_detail.png",
+      "before": "549eb51b2a4c88a6c98eea7bb159e6f64e196b83e5704df73efcd724ca14dda1",
+      "after": "f755e38e8cd9bfe534d51e9d9be05301cb205149e37fbe0101108205cc4f3a0a"
+    },
+    {
+      "path": "evidence/screens/390x844_home.png",
+      "before": "7fd10ed1052cf06a4d12e2858f1bdfcd18a14c1760431ec0882d20efcc54621f",
+      "after": "94007b2c788c027d6f12ac9e05ab348d2031c65092edba0da8f39bb81ba6fa9d"
+    },
+    {
+      "path": "evidence/screens/412x915_catalog.png",
+      "before": "633de860bb40bb5a50194595c427e3eb468b232d2c5b3e5c6efc2b071b188885",
+      "after": "d8e5b11adc403093a12629ecc5a0aab12a2b6906e8122f65ea4a74014c374c7d"
+    },
+    {
+      "path": "evidence/screens/412x915_detail.png",
+      "before": "1a0cf2174aca51b5d2f48d508135b0cbd2556a4fce196ccdf3e2fb3e62fcec18",
+      "after": "d0b7f96933fe06f97e3442613d03a6ca28935c83591b8c6f47442388602b15a8"
+    },
+    {
+      "path": "evidence/screens/412x915_form.png",
+      "before": "bd244610fc9f1fc021bd40b5acabb52d026bd6b689cfea6a99da7c55f6b0826c",
+      "after": "0085238aeb2780e2a960e264495dccd5fe30934e9d002627dfd8f4ca0bf892ea"
+    },
+    {
+      "path": "evidence/screens/412x915_home.png",
+      "before": "9713b30d519f38aaa8e7c2b0bb22cd391e6402aa9554445c2331c92be5f3ff52",
+      "after": "6d9f31e668f8642081728eb21bfff7a083b002be8785d783b0f32bd110afdb41"
+    },
+    {
+      "path": "evidence/screens/768x1024_detail.png",
+      "before": "d7b44ac6b974b3f37c4fba89b453649908dd1c0594ac2c37f9739b4ce5a5b4ad",
+      "after": "6222c73cf7b1a3bcb60aa0db4cdcdb2a3dbf4fb3f8e09f7adec35dd184276969"
+    },
+    {
+      "path": "evidence/screens/768x1024_home.png",
+      "before": "2fa35245daec00a53e1ba6f81c77cf90996b308ab83c43eefe756ddc957b8f13",
+      "after": "b70c2197880ab062756c73b8d3170bd86755aa14625a89039590c407bc0cc4a7"
+    },
+    {
+      "path": "evidence/screens/768x1024_quote.png",
+      "before": "ad3b2dddf9ffb032bd4471153e43e75ad62c2cc74179398931fe692e99e4272d",
+      "after": "b52bd32ef23325799676d2f41338a90987b4a8c8f3cc1e0160eb3e983c2d62a7"
+    },
+    {
+      "path": "evidence/screens/admin-reconciliation.png",
+      "before": "48625f26aecba9da235816a0cd4a312855ef6281ca2442b80c4add20dda195e5",
+      "after": "dbc83bbc39207bb9863ddc4bdbfe18971c430ca118455e7e82af0a20c77247d6"
+    },
+    {
+      "path": "evidence/screens/portal-payment.png",
+      "before": "47f4603c7e525d939dab17cdadebc8271fcc00cc781e2c4d723f65c03bf27c74",
+      "after": "7a1515c4d6fc1144f9e265d544dc17bbdf29f518c72b0b24485214ba27b5270a"
+    },
+    {
+      "path": "evidence/ui/after/1024x768_home.png",
+      "before": "5abbffa732bc153cd7fee88c7cdf18ea39ff526662ad7a141625d2d259ac6047",
+      "after": "1b8db96aa084cf2c4af1131a966ca633e768fe3438c1e1be74cdb94c7ae3657d"
+    },
+    {
+      "path": "evidence/ui/after/1440x1000_product.png",
+      "before": "1762d97801c921102ef7a3c38a15a7d14d5616f90ba9cd67ce6149b8f78b626a",
+      "after": "5e7462da1f2dddced46d53de776a32b521a1bf4afa27d9a4db74138bbc58def5"
+    },
+    {
+      "path": "evidence/ui/after/1440x1000_search.png",
+      "before": "daa473eb006ee008294d446665b19a676f81a99f3972b618c4ef02b712ef21e9",
+      "after": "974ffab7ecc52f791016cd4465890150c92c40ba33238e684a47aaaf806a756f"
+    },
+    {
+      "path": "evidence/ui/after/1920x1080_home.png",
+      "before": "ad46801ec45180a759f3d3cbd37aa720236b12b2a3d69a82946c3c909cc4d61d",
+      "after": "c2744f30dc8e53b169f309578014e187fd8b3ed557a00effae8a7b38aebe59ea"
+    },
+    {
+      "path": "evidence/ui/after/360x640_home.png",
+      "before": "6ea1eb95e69f5fc12aa2594ed5adcb3588b3233914a77b527c5072b0492fe2c0",
+      "after": "299417bc86b46f02d7164d8257ac4c189a5bafb32f7289ed67c57cf928a64808"
+    },
+    {
+      "path": "evidence/ui/after/390x844_admin-crm.png",
+      "before": "02ccedcc107c84917060a70a5d69e596c165cc82241569a8464acef09a654cb5",
+      "after": "83813e87f7cc25ca7de35bbc0650a764dc02f1c61d8a9b291fd48d850c6b4d58"
+    },
+    {
+      "path": "evidence/ui/after/390x844_admin-payment.png",
+      "before": "00522d839dcc373ba8132cca009897b73752653ef740cb7ff09da2bc04233b7f",
+      "after": "d57efaa4eb0e2fc0d51cdac349eb02f2ef147823c4960f97289d122dc26c4e35"
+    },
+    {
+      "path": "evidence/ui/after/390x844_home.png",
+      "before": "76ba028458b29a32d9d654f41695bf9f9ad5a0d78241b00feffcea379a557e7a",
+      "after": "adcc5b606d670ea7b328c5ca5bab0037224071e7ad776e855909c68a955624bf"
+    },
+    {
+      "path": "evidence/ui/after/390x844_search.png",
+      "before": "9c77891f427d3745e73c9c513520e66474b5ac7cfe9880499fbfc2efe121c0b4",
+      "after": "6273ffd8df9563e798241603952f1de67a053625fa5ea7c17c89c37da843ac4b"
+    },
+    {
+      "path": "evidence/ui/after/768x1024_home.png",
+      "before": "b70c2197880ab062756c73b8d3170bd86755aa14625a89039590c407bc0cc4a7",
+      "after": "ec81900c750c2f8282fa2c9f3b892862c92595952bda21ff8c305b9bef92de7f"
+    },
+    {
+      "path": "evidence/ui/ui-proof.json",
+      "before": "4bc362d77fbe660662965d69c868d256be299cc3b91de5f852732e80cb890ca9",
+      "after": "684b949077fa6d2807624a59f99c1121c0bfae1eb94bd3da2bfdd5e6a42a32e4"
+    },
+    {
+      "path": "integrations/Admin.html",
+      "before": "106c6106fbde1651fe3c354e3db1cba2b6c2d2ff1cecd514e5af8312cb9fd365",
+      "after": "25f70c9ea399a7026cc0a6404335d6b495041fa951f3d07a4ad7151bd67763e5"
+    },
+    {
+      "path": "integrations/Aftercare.gs",
+      "before": "18f256595335830303124e87dac5d690280ec27f102cf95518fcb528604a4936",
+      "after": "5dc3219aceda1a165b0a73dbfe520f833f2fe32dd51e9e6031ad3bed0f47f2e5"
+    },
+    {
+      "path": "integrations/Payments.gs",
+      "before": "39d73dd2c5087cd5ff1d793e10db2da5de926891df0b5d31888679f5e9951f84",
+      "after": "063ee03b7eefc6ba871cb4d69998ce03829760bf7ec8886ef646dc06243e4ad3"
+    },
+    {
+      "path": "integrations/Portal.html",
+      "before": "87eceafc33920a58205652829174a33aa8fa12de23f789cfd6ee4d448eb72085",
+      "after": "d67e6d84ca7ec2aa7eeb85baea53289fbd4c2e92e19eba0fbe718b0afc53551a"
+    },
+    {
+      "path": "integrations/Storage.gs",
+      "before": "55ef353cfeb68ee03f5aabc3fae3d5c786e7503f0a712a33a09a8af4c231cf36",
+      "after": "b45e007e061d395221031f1c92cb01e1e9985ce55eaa577c2085162859a6bce5"
+    },
+    {
+      "path": "integrations/UnitMedia.gs",
+      "before": "e3c620b758f277b077add8cf1e79a5a3e16dcaeaea758fed9863feda091b6b54",
+      "after": "c5c612615cbf6e6bf9c1b3e342c0e457766aeaf38f8552370a90fcf72c091a07"
+    },
+    {
+      "path": "integrations/google-apps-script.gs",
+      "before": "3cb73c4d9d6a1dad6964be9f60e2c602afac766bed8fc0ac6ab42a655d8d8992",
+      "after": "9146fa439d2b344c37f3307925578a08e44cd3b989b2c03978dfc313ff27d090"
+    },
+    {
+      "path": "release.json",
+      "before": "f1bb55443a4a04fe49f1f1ddac88d97674060cd877c24f3540f48770ad14cb5e",
+      "after": "d543d3b35950a86e9978d4efe2d0946ce8c7844e0890529e650b22a2fd1bb08f"
+    },
+    {
+      "path": "tests/fixtures/payment-view.json",
+      "before": "2af8c054caf40587824c4fce31fd5137d898c93a6b88ff535d8e02e9cc6791e3",
+      "after": "d7df3e2b62448ef046da0bb157669adb110a0cc6949055ebe0af1163e5e31eed"
+    },
+    {
+      "path": "tests/run-release.py",
+      "before": "45d74d74f025f94c70e6fa8d1c0941de33c394264040298bd0c3876e1485a4be",
+      "after": "fecfeb7a50a352a35aa0c25510cf919d7c0cdb34473b737108d6c9e1ac0d535e"
+    },
+    {
+      "path": "tools/checkpoint.py",
+      "before": "a8a485ecc49cf71de1859b4cbfba86ead9eb6d4eadaf9578f00c3c66051c6fa5",
+      "after": "8ac302c608284cc31b2c12eadc8e1c277da7d1eebfa1e140ec348871f39ba7bf"
+    }
+  ],
+  "deleted": [],
+  "note": "Packaging manifest replaces inherited root SOURCE-MANIFEST inside ZIP. Changeset excludes itself and artifacts produced after its generation."
+}

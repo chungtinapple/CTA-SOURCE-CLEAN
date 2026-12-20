@@ -1,0 +1,24 @@
+{
+  "type": "DECORATIVE_ILLUSTRATION_CROP",
+  "source": "design/CT-PREMIUM-COMMERCE-FINAL-APPROVED-REFERENCE.webp",
+  "sourceSha256": "bb3671be21db7910bb95a885b40a4bbe5a23dff53899006ec2fe75fd7f39781d",
+  "cropBox": [
+    513,
+    140,
+    903,
+    576
+  ],
+  "pixels": [
+    390,
+    436
+  ],
+  "output": "assets/illustrations/ct-hero-scene.webp",
+  "outputSha256": "5008f0f0a2443c25506f51831312fb794f5a31e5b8c9d6ab6285297d6059234a",
+  "method": "Pixel crop of the already approved right-side decorative illustration only. No text, CTA, price, policies or UI is embedded. No resampling/upscale.",
+  "generatedNewPhoto": false,
+  "imageGenerationAttempt": "TOOL_ERROR_NO_IMAGE_CREATED",
+  "notActualInventoryPhoto": true,
+  "protectedImagesEdited": false,
+  "limits": "390x436 source crop; not a new high-resolution photograph. Retinal/large-display softness needs owner review.",
+  "locationRationale": "New decoration separated from original images/ tree; all 181 original image members retained exactly."
+}

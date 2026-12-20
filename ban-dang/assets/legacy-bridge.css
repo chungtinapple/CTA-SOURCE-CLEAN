@@ -1,0 +1,3 @@
+/* Retain the inherited valuation application without presenting it as the new catalog. */
+body.legacy-valuation .e-hero,body.legacy-valuation .e-benefit-strip,body.legacy-valuation #rc3a-catalog,body.legacy-valuation .e-faq{display:none}
+body.legacy-valuation .ct-container{max-width:1200px}body.legacy-valuation #view-wizard{display:block!important}

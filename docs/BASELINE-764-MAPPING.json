@@ -1,0 +1,5374 @@
+{
+  "version": "2.0.0-rc.3.a",
+  "cases": [
+    {
+      "suite": "backend",
+      "caseId": "Setup rerun preserves all tables; legacy headers refuse migration",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Default feature flags deny lead/order/payment",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Bundle SHA-256 parity Python and JavaScript",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Lead saved once, replay before rate limit, changed content conflicts",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Backend ignores forged quote 1–2 VND, records client seen separately",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Unknown model, storage and conditions rejected without record",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Blocked honeypot never saved/success",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "No consent rejected; formula injection stored as text",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Old price/rule versions and server-expired price block new quotes",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Quote snapshot immutable after backend price update",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Anonymous cannot administer even when effective user is owner",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Unauthenticated lookups and wrong capabilities disclose no data",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Stock price tampering rejected; one unit cannot be reserved twice",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Lock contention returns BUSY, never a fake success",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Expired hold releases only original unit; new customer can reserve",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "QR uses server total, immutable official bank, private data excluded",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Click reported transfer never increments actual received money",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Owner reconciliation partial then full; duplicate bank reference refused",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Overpayment and wrong reference remain mismatch",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Late payment cannot take unit reserved for another customer",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Requote needs customer acceptance; stale QR blocked",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Cancel releases own stock, refund record never transfers bank funds",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Fulfillment requires paid, creates explicit warranty, support has own ID",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Bank config cannot be overwritten by public or config.save arbitrary fields",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 1 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 2 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 3 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 4 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 5 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 1 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 2 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 3 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 4 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery order write 5 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Mutation receipt survives lost response and repeated notification",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Pending operation lookup needs capability and recovers lost receipt",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Administrative nonce expires after 30 minutes",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 1 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 2 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 3 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 4 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 5 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 6 before",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 1 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 2 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 3 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 4 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 5 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Recovery receipt write 6 after",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Owner QR preview is non-transactional and public callers cannot invoke it",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "backend",
+      "caseId": "Physical storage cannot mismatch the priced product variant",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/backend.json"
+    },
+    {
+      "suite": "concurrency",
+      "caseId": "Two workers, different customers → one last unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency.json"
+    },
+    {
+      "suite": "concurrency",
+      "caseId": "Two workers, same key → one order and replay",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Máy chuẩn 17 triệu",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "batteryId bat_80_84",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "batteryId bat_under80",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "appearanceId app_light",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "appearanceId app_heavy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "partsId part_rep",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "partsId part_unknown",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "partsId part_severe",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "partsId part_inspect_null",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "regionId lla",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "regionId other",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_faceid",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_truetone",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_speaker",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_mic",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_camera",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_charge",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_buttons",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_network",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_touch",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lỗi riêng chk_body",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Cộng dồn pin và vỏ",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Cộng dồn linh kiện",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Cộng dồn camera",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Cộng dồn LL/A",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Không cộng chồng linh kiện",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Không cộng chồng vỏ",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Hai nhóm chồng",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Trần 60%",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Từ chối máy khóa",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Máy thiếu giá",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Máy đời thấp lỗi nặng",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Lên đời 13PM sang 15PM",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "LL/A đời dưới 14",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "pricing",
+      "caseId": "Làm tròn VND",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/pricing.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "saved",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "already saved",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "empty",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "HTML",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "bad JSON",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "wrong schema",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "wrong request",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "blocked",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "opaque",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "HTTP 500",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "disconnect",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "slow headers",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "network",
+      "caseId": "slow body after saved",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/network.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 0",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 0tr",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 101tr",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ -1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ foo",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 299999",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 100000001",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá không hợp lệ 1,2,3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá hợp lệ 10,1tr",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá hợp lệ 10tr1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá hợp lệ 21.200.000",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá hợp lệ 300000",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá hợp lệ 100tr",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "CSV short không ghi khi lỗi",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "CSV duplicate không ghi khi lỗi",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "CSV zero không ghi khi lỗi",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "CSV sai mã hóa báo lỗi tiếng Việt",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Xem trước mọi trường; áp dụng, đóng gói và phục hồi toàn phiên bản",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Giá cũ 0 không gây chia cho 0",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "tools",
+      "caseId": "Xuất bản gặp CSV sai giữ nguyên ban-dang trước",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/tools.json"
+    },
+    {
+      "suite": "qr",
+      "caseId": "QR 21200000 VND",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/qr.json"
+    },
+    {
+      "suite": "qr",
+      "caseId": "QR 2000000 VND",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/qr.json"
+    },
+    {
+      "suite": "qr",
+      "caseId": "QR 10900000 VND",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/qr.json"
+    },
+    {
+      "suite": "qr",
+      "caseId": "QR 1 VND",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/qr.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F18-01-unmatched-receipt-is-not-eligible",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F18-02-followup-receipt-cannot-bypass-dispute",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F18-03-dispute-has-separate-record",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F18-04-new-intent-blocked-until-resolution",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F18-05-claimed-transfer-never-confirms-cash",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F19-01-full-refund-after-expiry-releases-owned-unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F19-02-partial-refund-keeps-hold-and-ledger",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F19-03-second-refund-completes-expired-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F19-04-over-refund-is-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F20-01-fully-funded-deposit-cannot-charge-again",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F20-02-balance-after-deposit-is-correct",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F20-03-repeated-live-intent-is-not-duplicated",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-01-old-intent-after-partial-receipt-needs-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-02-fresh-balance-intent-can-complete-clean-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-03-expired-intent-preserves-late-cash-for-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-04-duplicate-bank-reference-cannot-double-count",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-05-invalid-bank-confirmation-is-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "payments-final",
+      "caseId": "F21-06-zero-and-negative-receipts-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-final.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B01 Revision edit keeps old quote immutable",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B02 Edit requires matching capability and revision",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B03 Lost edit response replays same revision once",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B04 Held price default blocked",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B05 Held price stays frozen across new price bundle and hides private evidence",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B06 Migration preview is read only",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B07 Migration backs up and creates 17 tables idempotently",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B08 Changed migration preview is rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B09 Private backup integrity verified",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B10 Corrupt backup rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B11 Restore creates separate workbook with disabled live flags",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B12 Photo private and not public URL",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B13 Photo idempotency survives retry",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B14 Photo consent and capability enforced",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B15 Photo type, bytes, size and count limits",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B16 Public folder rejects private upload",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B17 Retention trashes only managed expired photo",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B18 Notifications queued after durable lead and contain no phone",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B19 Uncertain email is not silently sent twice",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B20 Mail quota preserves queued task",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B21 Ten metrics have null for unavailable tracking",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B22 Event dimensions are allowlisted, no raw search text",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B23 Archive keeps replay and capability lookup after journal removal",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B24 Privacy redacts contact and journal, revokes capabilities and old backups",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B25 Migration and backups forbidden to public caller",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "business-integrated",
+      "caseId": "B26 Storage automatically expands past 1000 rows",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-integrated.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19.1 Partial expired refund retains exact reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19.2 Full expired refund releases exact reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19.3 Full refund never releases another order unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19.4 Refund replay does not pay twice",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P19 recovery write 8",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P22 Completed late cash recorded then excess refund preserves sale",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P22 Excess refund cannot refund legitimate sale",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "P22 Partial excess refund keeps discrepancy open",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "Return inspected, refunded and rechecked before ready",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "financial-extra",
+      "caseId": "Return blocked while completed sale has unexplained cash",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-extra.json"
+    },
+    {
+      "suite": "refund-concurrency",
+      "caseId": "SAME_OPERATION",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/refund-concurrency.json"
+    },
+    {
+      "suite": "refund-concurrency",
+      "caseId": "DISTINCT_PARTIAL",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/refund-concurrency.json"
+    },
+    {
+      "suite": "refund-concurrency",
+      "caseId": "DISTINCT_FULL",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/refund-concurrency.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-01-gross-is-not-eligible",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-02-no-new-QR-while-disputed",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-03-exact-2m-plus19m2-never-paid",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-04-explicit-resolution-unblocks-exact-total",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-05-resolution-evidence-required",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-06-resolution-cannot-exceed-unallocated",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-07-partial-allocation-stays-open",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-08-other-identity-cannot-resolve",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-09-refund-disputed-receipt-retains-history",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-10-legacy-ledger-does-not-autosettle",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-01-expired-deposit-review-holds-own-unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-02-full-refund-releases-unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-03-partial-refund-keeps-reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-04-final-installment-releases",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-05-must-not-release-another-orders-unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-06-idempotent-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-07-overrefund-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-08-outgoing-ref-cannot-reuse-incoming-bank-id",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-09-expired-allocation-requires-refund-path",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-10-journal-contains-refund-order-and-stock",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-01-same-purpose-reuses-live-instruction",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-02-fulfilled-deposit-cannot-charge-again",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-03-partial-deposit-requests-only-shortfall",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-04-balance-after-deposit-is19m2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-05-new-purpose-invalidates-old",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F20-06-deposit-policy-is-snapshotted-on-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-01-repeated-full-QR-is-not-a-new-obligation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-02-second-transfer-on-used-QR-retained-under-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-03-late-money-kept-but-not-eligible",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-04-bank-version-drift-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-05-revision-drift-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-06-normalized-bank-reference-dedup",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-07-snapshot-gross-drift-review",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-08-overpayment-not-auto-eligible",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F21-09-new-balance-instruction-completes-correctly",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F19-CRASH-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "payments-rc2",
+      "caseId": "F18-CRASH-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payments-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B01-lead-versioned-edit-and-immutable-old-quote",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B02-stale-lead-revision-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B03-lead-edit-requires-capability",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B04-lost-reply-replays-same-edit-key",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B05-held-quote-default-disabled",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B06-approved-held-quote-frozen-for24hours",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B07-expired-estimate-cannot-be-approved",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B08-migration-preview-does-not-write",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B09-migration-backs-up-before-17-tabs",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B10-stale-migration-preview-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B11-private-backup-hash-verification",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B12-corrupt-backup-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B13-restore-separate-book-disabled-live-flags",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B14-photo-private-no-public-url",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B15-photo-idempotent-key",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B16-photo-capability-protected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B17-photo-magic-and-svg-blocked",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B18-photo-count-limit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B19-photo-size-limit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B20-public-folder-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B21-photo-retention-queues-and-trashes",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B22-photo-explicit-consent-required",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B23-email-only-after-durable-lead",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B24-uncertain-email-not-automatically-resent",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B25-quota-does-not-drop-notification",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B26-ten-metrics-null-not-invented-zero",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B27-events-only-whitelisted-dimensions",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B28-submit-metric-is-tied-to-committed-operation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B29-archive-retains-idempotent-replay",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B30-archive-still-rejects-key-payload-conflict",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B31-archive-retains-all-bank-receipts",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B32-privacy-redacts-lead-journal-and-revokes-access",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B33-privacy-invalidates-managed-backups",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B34-privacy-blocks-active-financial-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B35-sheet-grid-expands-before-row1001",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B36-return-requires-approved-policy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B37-return-full-refund-reinspection-restock",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B38-return-cannot-restock-before-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B39-agreed-partial-return-refund-is-not-labelled-full",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "business-rc2",
+      "caseId": "B40-public-stock-excludes-private-identifiers-photos",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/business-rc2.json"
+    },
+    {
+      "suite": "payment-concurrency-rc2",
+      "caseId": "RC2-RACE-QR-ONE-ACTIVE",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payment-concurrency-rc2.json"
+    },
+    {
+      "suite": "payment-concurrency-rc2",
+      "caseId": "RC2-RACE-REFUND-SAME-KEY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payment-concurrency-rc2.json"
+    },
+    {
+      "suite": "payment-concurrency-rc2",
+      "caseId": "RC2-RACE-REFUND-DIFFERENT-KEY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payment-concurrency-rc2.json"
+    },
+    {
+      "suite": "payment-concurrency-rc2",
+      "caseId": "RC2-RACE-SAME-BANK-REFERENCE",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payment-concurrency-rc2.json"
+    },
+    {
+      "suite": "payment-concurrency-rc2",
+      "caseId": "RC2-RACE-DIFFERENT-TRANSFERS-SAME-QR",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/payment-concurrency-rc2.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-01-return-refund-must-not-clear-1m-excess",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-01-late-money-after-return-can-be-refunded",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-02-excess-refund-first-does-not-consume-return-target",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-03-interleaved-partial-refunds-keep-obligations-separated",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-04-partial-approved-return-preserves-retained-sale-money",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-05-prior-excess-refunds-not-counted-toward-future-return",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-06-refund-purpose-cannot-steal-other-obligation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-07-stock-save-cannot-bypass-return-reinspection",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A05-08-restock-recomputes-cash-not-cached-needsResolution",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-02-returned-with-deduction-refunds-only-late-excess",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-03-late-cash-after-cancel-and-refund-keeps-terminal-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-04-late-cash-after-unfunded-expiry-keeps-ready-stock",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-05-late-cash-after-completed-sale-never-refunds-principal",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-06-late-cash-after-restock-does-not-touch-next-orders-unit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "A06-07-ready-pickup-excess-refund-does-not-complete-delivery",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-01-duplicate-refund-bankref-not-counted-twice",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-02-invalid-money-never-mutates-ledger",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-03-public-and-wrong-owner-cannot-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-04-deposit-revision-drift-quarantines-cash",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-05-inconsistent-refund-allocations-fail-closed",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEDGER-06-bank-evidence-required-for-excess-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LATE-SHIPPING-extra-refund-does-not-complete-or-release-stock",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LATE-LEGACY-REFUNDED-terminal-extra-receipt-can-be-refunded",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEGACY-01-old-return-stops-until-evidence-and-private-backup",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEGACY-02-adopt-original-A05-split-without-losing-one-million",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEGACY-03-stale-preview-cannot-classify-new-money",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "LEGACY-04-adoption-replay-preserves-history-once",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RECEIVE_RETURN-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-LATE_RECEIPT-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RETURN_REFUND-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-EXCESS_REFUND-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-CRASH-RESTOCK_RETURN-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-19",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-41",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-73",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-101",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-257",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-1021",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-4093",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-65537",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-20261202",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-rc21",
+      "caseId": "RC21-MODEL-SEED-1592642302",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "A05 concurrent late receipt / principal return refund #0",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "A05 concurrent late receipt / principal return refund #1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "A05 concurrent late receipt / principal return refund #2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Same RETURN operation replays without consuming extra receipt",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Distinct full RETURN operations cannot refund twice or consume excess",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Distinct partial RETURN refunds accumulate once each",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Independent RETURN and EXCESS obligations can serialize either way",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Late cash AFTER RETURNED with two full EXCESS refund attempts",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Same bank reference across distinct outgoing operations is unique",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "financial-concurrency-rc21",
+      "caseId": "Restock versus final refund requires successful reinspection transaction",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-concurrency-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-01 cash deposit not revenue",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-02 completed sale has immutable cost snapshot",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-03 extra late money never increases revenue or margin",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-04 excess refund leaves recognition unchanged",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-05 accepted return reverses sale separately from bank refunds",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-06 missing cost is unknown, not zero profit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-07 legacy completed sale without immutable evidence remains unknown",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-08 trade-in is non-cash consideration, not extra bank cash",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-09 invalid ledger recognition fails consistency and owner preview",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-10 public lookup never exposes cost, profit or bank references",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-before-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "accounting-rc21",
+      "caseId": "ACCOUNT-COMPLETE-CRASH-after-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/accounting-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF01 actual ledger distinguishes principal/excess obligations",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF02 ledger read does not expose a mutating confirm button",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF03 must explicitly select refund purpose",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF04 A05 principal refund via real form keeps mismatch",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF05 backend rejects restock before excess resolved",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF06 lost response replays same key after actual commit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF07 resolved obligations close return but do not restock automatically",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF08 restock succeeds only after checked controlled action",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF09 A06 UI refunds late money without reopening sale",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF10 local backend consistency after full UI journey",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF11 legacy preview has numeric per-refund fields, not JSON",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF12 form classifies historical principal with durable backup",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF13 anonymous cannot read owner ledger",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-360",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-390",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-412",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-1366",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-1440",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF-responsive-1920",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "admin-finance-rc21",
+      "caseId": "AF14 no uncaught JavaScript errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-finance-rc21.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Trang chính không có lỗi JavaScript",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "10 sản phẩm; 4 mới, 6 cũ",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "7 bước định giá còn hoạt động",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "35 phép tính trong công thức giao diện gốc",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm iphone 15 pro max",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm ip 15 promax",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm 15pm",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm 15 pro max 256",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm luot dep",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm lướt đẹp",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm iphone cu",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tìm kiếm iphone pin 90",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Gợi ý tìm kiếm chọn bằng bàn phím",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chặn gửi khi chưa cấu hình, không báo đã lưu",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Lùi/tiến giữ dữ liệu liên hệ trong phiên",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Thông tin liên hệ và không tự gọi hệ thống ngoài",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Tab đang mở tự ẩn giá sau 48 giờ",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Mốc sai và tương lai đều không đủ hiệu lực",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "JSON không đến vẫn có danh sách từ dữ liệu nhúng",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Ảnh bị chặn, vẽ lại vẫn không có ảnh sản phẩm vỡ",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 360x640",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 360x640",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 360x640",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 390x844",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 390x844",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 390x844",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 412x915",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 412x915",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 412x915",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 768x1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 768x1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 768x1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 1366x768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 1366x768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 1366x768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không tràn ngang 1920x1080",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Không lỗi JS 1920x1080",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Chính sách không tràn ngang 1920x1080",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Giao diện QR đúng dữ liệu backend giả lập",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Portal QR không tràn ngang 390px",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Portal QR không tràn ngang 360px",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Nút đã chuyển khoản chỉ báo chờ đối soát",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Portal không nhận trạng thái OK giả làm đã ghi",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Portal không lỗi JavaScript",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Sidebar đối soát có hai xác nhận ngân hàng",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "browser",
+      "caseId": "Sidebar không lỗi JS khi mở biểu mẫu",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/browser.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU01 Correct payment payload and mismatch boolean",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU02 Real checkedInBank HTML validation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU03 Lost reply retries same operation key",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU04 Changed contents generate new operation key",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU05 Load existing settings before edit",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU06 Preserve unrendered existing settings",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU07 Choose CRM record without JSON",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU08 Ten metrics do not fabricate missing values",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-360",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-390",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-412",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-1366",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-1440",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU-responsive-1920",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU09 No JavaScript runtime errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "admin-ui.cjs",
+      "caseId": "AU10 All main buttons >=44px",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/admin-ui.cjs.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-360-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-360-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-360-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-360-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-360-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-360-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-360-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-360-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-360-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-360-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-360-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-390-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-390-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-390-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-390-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-390-combined",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-390-reset",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-390-no-fake-inventory",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "search-390-abbreviation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-390-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-390-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-mobile-price-and-chat-first-fold",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-390-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-390-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-390-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-390-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-390-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-412-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-412-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-412-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-412-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-412-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-412-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-412-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-412-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-412-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-412-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-412-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-768-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-768-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-768-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-768-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-768-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-768-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-768-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-768-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-768-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-768-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-768-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1024-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1024-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1024-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1024-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1024-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1024-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1024-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1024-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1024-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1024-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1024-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1366-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1366-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1366-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1366-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1366-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1366-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1366-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1366-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1366-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1366-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1366-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1440-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1440-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1440-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1440-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-1440-combined",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-1440-reset",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "filters-1440-no-fake-inventory",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "search-1440-abbreviation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1440-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1440-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1440-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1440-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1440-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1440-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1440-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1920-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1920-customer-copy",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1920-10-real-catalog-records",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "home-1920-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1920-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-1920-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1920-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "policy-1920-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1920-no-overflow",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1920-no-page-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "support-1920-no-qr-or-fake-form",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "ui-proof",
+      "caseId": "product-open-tab-price-expiry",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/ui-proof.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-FULL-EXCESS",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-FULL-ORDER_CLOSURE",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-FULL-AUTO",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PARTIAL-keeps-own-stock-and-obligation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MULTIPLE-excess-final-closes",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MIXED-EXCESS-ORDER_CLOSURE",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MIXED-ORDER_CLOSURE-EXCESS",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-VALID-DEPOSIT-plus-mismatch-must-refund-both",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-BEFORE-EXPIRY-EXCESS-retains-valid-reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-BEFORE-EXPIRY-ORDER-CLOSURE-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-EXACT-EXPIRY-is-not-active",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CANCELLED-late-money-does-not-reopen",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-LATE-AFTER-CLOSURE-quarantines-money-no-new-sale",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-LATE-AFTER-RESALE-never-releases-new-owner",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PHYSICAL-SOLD-is-never-READY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PHYSICAL-UNCHECKED-is-never-READY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PHYSICAL-WARRANTY-is-never-READY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PHYSICAL-UNAVAILABLE-is-never-READY",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-OTHER-OWNER-inconsistent-stock-not-released",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MISSING-UNIT-refund-record-preserved-and-health-blocks",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-not-checked",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-different-hold",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-other-claim",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-return-request",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-sale-recognized",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-VALID-HOLD-flag-inconsistency-blocks-release",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-OPEN-ZERO-CASE-blocks-unfunded-expiry-release",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CORRUPT-ALLOCATION-fails-without-new-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-DUPLICATE-BANK-REF-rejected-across-distinct-keys",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-BANK-REF-incoming-cannot-be-used-outgoing",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-OVER-REFUND-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-PUBLIC-NO-ADMIN-and-wrong-capability",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-HEALTH-detects-old-zero-balance-stuck-record",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-OWNER-remediation-is-journaled-and-idempotent",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-OWNER-remediation-requires-evidence-and-empty-obligations",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-LOST-RESPONSE-refund-retry-exactly-once",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-8",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-BEFORE-9",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-8",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXCESS-CLOSE-AFTER-9",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-8",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-BEFORE-9",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-8",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-CLOSURE-CLOSE-AFTER-9",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-BEFORE-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-OWNER-REPAIR-AFTER-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-BEFORE-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-CRASH-EXPIRY-AFTER-6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-19",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-73",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-101",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-1021",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-MODEL-SEED-20261202",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/financial-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-same-operation-once",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-distinct-full-refunds-only-one",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-partial-refunds-close-on-last",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-mixed-purposes-close-on-obligations",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-duplicate-bank-reference-rejected",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-refund-vs-late-receipt-1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-refund-vs-late-receipt-2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-refund-vs-late-receipt-3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-refund-vs-new-reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "concurrency-rc212",
+      "caseId": "A07-RACE-owner-vs-unauthorized",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/concurrency-rc212.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI01-partial-keeps-reservation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI02-expired-review-no-payment-buttons",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI03-public-no-deposit-obligation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI04-lost-response-still-committed",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI05-retry-same-key-no-extra-refund",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI06-closed-order-no-QR",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI07-health-surfaces-old-stuck-order",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI08-confirm-checkbox-required",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI09-owner-form-closes-old-record",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-360",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-390",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-412",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-768",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-1024",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-1366",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-1440",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI-responsive-1920",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "a07-ui",
+      "caseId": "A07-UI10-no-uncaught-javascript-errors",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/a07-ui.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD01-version-and-branch-survive-generation",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD02-original-prices-csv-images-unchanged",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD03-business-disabled-and-official-bank",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD04-final-manifest-and-no-extras",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD05-private-directories-not-public",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "release-rc212",
+      "caseId": "RC212-BUILD06-deterministic-rebuild",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/release-rc212.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "0",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "1",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "2",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "3",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "4",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "5",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "6",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    },
+    {
+      "suite": "archive_smoke",
+      "caseId": "7",
+      "baselineStatus": "PASS",
+      "currentStatus": "PASS",
+      "result": "evidence/rc3a/acceptance/archive_smoke.json"
+    }
+  ],
+  "count": 764,
+  "adaptations": [
+    {
+      "suite": "financial-rc212",
+      "caseId": "A07-SAFEGUARD-return-request",
+      "change": "Giữ ID và toàn bộ assertion bảo vệ máy. Fixture đổi từ yêu cầu REQUESTED chưa xác minh sang hồ sơ RETURN đã thực nhận máy, để không hợp thức hóa A08. Kịch bản chưa xác minh được kiểm riêng trong A08-RETURN-unpaid-expired và probe kiểm toán nguyên bản.",
+      "original": "tests/reference/rc212/financial-rc212.cjs.original.txt",
+      "originalExecution": "evidence/rc3a/a07-unadapted-after-fix.json",
+      "originalResult": "101 PASS / 1 FAIL sau sửa A08, trước sửa fixture; được giữ để đối chiếu."
+    },
+    {
+      "suite": "release-rc212",
+      "caseIds": [
+        "RC212-BUILD01-version-and-branch-survive-generation",
+        "RC212-BUILD04-final-manifest-and-no-extras"
+      ],
+      "change": "Kỳ vọng phiên bản lấy từ release.json của nguồn hiện hành thay vì literal RC.2.2. Giữ kiểm phiên bản, nhánh, hash, không tệp thừa và dựng lại xác định.",
+      "original": "tests/reference/rc212/release-rc212.py.original.txt"
+    }
+  ],
+  "deletedCases": []
+}

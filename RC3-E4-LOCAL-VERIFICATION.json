@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0-rc.3.e4",
+  "fingerprint": "9fc3be40479c3f654d90f68338307d6570d3757188409e62eecf11ce850c9686",
+  "protected": {
+    "protectedFiles": 187,
+    "protectedImages": 181,
+    "backendFiles": 22,
+    "unchanged": true,
+    "designLockSha256": "bb3671be21db7910bb95a885b40a4bbe5a23dff53899006ec2fe75fd7f39781d"
+  },
+  "public": {
+    "files": 248,
+    "hashesMatched": 247,
+    "release": "2.0.0-rc.3.e4",
+    "manifestSha256": "2a3984ca40b7fa5be234bf3574c06ea2a83f6c322d4f4b9e84b849a067ea6ffe"
+  },
+  "rebuilds": [
+    {
+      "rebuild": 1,
+      "matched": 247,
+      "stdout": "{\"externalized_scripts\": 2, \"externalized_event_handlers\": 4, \"script_unsafe_inline\": false}\nĐã tạo ban-dang/: 248 tệp. Chỉ kéo thả thư mục này. Nghiệp vụ thật cần nghiệm thu Google và chính sách."
+    },
+    {
+      "rebuild": 2,
+      "matched": 247,
+      "stdout": "{\"externalized_scripts\": 2, \"externalized_event_handlers\": 4, \"script_unsafe_inline\": false}\nĐã tạo ban-dang/: 248 tệp. Chỉ kéo thả thư mục này. Nghiệp vụ thật cần nghiệm thu Google và chính sách."
+    }
+  ],
+  "fullRegression": "LOCAL_PASS_OWNER_REVIEW_PENDING",
+  "countedTotals": {
+    "PASS": 2980,
+    "FAIL": 0,
+    "SKIP": 0,
+    "NOT_RUN": 0
+  },
+  "supplementalTotals": {
+    "PASS": 118,
+    "FAIL": 0,
+    "SKIP": 0,
+    "NOT_RUN": 0
+  },
+  "targeted": {
+    "E4": {
+      "path": "evidence/rc3e4/local/TEST-RESULTS.json",
+      "sha256": "173cb14459c22aada6abb640cf6b93f52e08e76c0ac6829ec129221a5ac40dff",
+      "PASS": 97,
+      "FAIL": 0
+    },
+    "A20": {
+      "path": "evidence/rc3e4/targeted-fresh/A20/A20-TEST-RESULTS.json",
+      "sha256": "a7b3bbe3bb8f77268df74c6bcfa38fe411b1519ed09e4585121eaac0ff3a9017",
+      "PASS": 22,
+      "FAIL": 0
+    },
+    "E3": {
+      "path": "evidence/rc3e4/targeted-fresh/E3/TEST-RESULTS.json",
+      "sha256": "9d078c0398b698ed87604fcc942479765c980007951f1cd27083bf015f4aa258",
+      "PASS": 48,
+      "FAIL": 0
+    },
+    "E22": {
+      "path": "evidence/rc3e4/targeted-fresh/E22/RESULTS.json",
+      "sha256": "7e22a37331de71da2bea35ecd5625ca1cca9cf6e605030e452cd69b90f0f78dc",
+      "PASS": 52,
+      "FAIL": 0
+    },
+    "REAL-ORIGIN": {
+      "path": "evidence/rc3e4/real-origin-a20/NOT-RUN.json",
+      "status": "NOT_RUN",
+      "NOT_RUN": 1,
+      "reason": "Chromium blocked direct localhost navigation with net::ERR_BLOCKED_BY_ADMINISTRATOR before application JS executed"
+    }
+  },
+  "liveVerified": false,
+  "commercialActivation": false,
+  "timestamp": "2026-12-06T05:57:01.163623+00:00"
+}

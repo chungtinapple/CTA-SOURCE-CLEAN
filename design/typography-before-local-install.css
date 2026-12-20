@@ -1,0 +1,4 @@
+/* RC3-E2.1: no font binary or third-party font request bundled.
+   Replaced only by tools/install-webfonts.py after explicit local owner action. */
+:root{--e-body:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--e-title:"CT Editorial",Georgia,"Times New Roman",serif}
+.ct-premium{font-kerning:normal}.ct-premium input,.ct-premium select,.ct-premium .product-price,.ct-premium .p-price-main{font-variant-numeric:tabular-nums}

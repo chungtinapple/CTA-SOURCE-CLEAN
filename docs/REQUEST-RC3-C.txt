@@ -1,0 +1,436 @@
+# CONTINUE MASTER EXECUTION — A10, A11 HARDENING & RC3-C
+
+# CHUNG TÍN APPLE — AI-PRO-INDEPENDENT
+
+Tôi xác nhận đã tải thành công checkpoint CT-RC3-B.zip và mã nguồn đã được kiểm toán độc lập lần 6.
+
+## I. KẾT QUẢ KIỂM TOÁN ĐỘC LẬP
+
+- Phiên bản 2.0.0-rc.3.b.
+- Đúng nhánh AI-PRO-INDEPENDENT.
+- 1.662 tệp trong gói mã nguồn.
+- 1.661/1.661 hash mã nguồn hợp lệ.
+- 339/339 hash gói kiểm thử hợp lệ.
+- 223/223 hash Public Build hợp lệ.
+- 224/224 tệp công khai có thể tái lập hoàn toàn.
+- 187/187 tệp dữ liệu, CSV, quy tắc và ảnh được bảo toàn.
+- 181 tài nguyên ảnh gốc giữ nguyên.
+- Công thức định giá frontend và backend giữ nguyên.
+- 1.448/1.448 ca kiểm thử hiện hành đạt khi chạy lại độc lập.
+- 1.108 ca nền và 340 ca mới.
+- A05–A09 đạt trong các probe kiểm toán gốc.
+- Không phát hiện thay đổi assertion nghiệp vụ cũ để che lỗi.
+
+Tôi chấp nhận RC3-B làm nguồn nền chính thức để tiếp tục.
+
+Tuy nhiên, kiểm toán độc lập phát hiện A10, A11 và một vấn đề đóng gói.
+
+Đọc toàn bộ CT-RC3B-KIEM-TOAN-LAN-6.zip trước khi chỉnh sửa.
+
+Không quay lại RC3-A, RC.2.2, RC.2 hoặc RC.1.
+
+Không trộn nhánh khác.
+
+# II. KHẮC PHỤC A10 — CHECKOUT CONFIRMATION BYPASS
+
+## 1. Nguyên nhân
+
+Tại integrations/Checkout.gs, validateCheckout_ bỏ qua quy trình xác minh preview nếu checkoutVersion không tồn tại.
+
+Giao thức mua hàng mới kiểm tra đúng tình trạng chiếc, giá, phí, phiên bản và sự đồng ý của khách.
+
+Tuy nhiên, giao thức cũ vẫn có thể tạo đơn công khai mà không tuân thủ đầy đủ các điều kiện xác nhận mới.
+
+## 2. Tình huống tái hiện
+
+Đọc và chạy probe-a10.cjs trong bộ kiểm toán lần 6.
+
+Dữ liệu giả lập:
+
+- Chiếc được xem trước có pin 94%.
+- Sau đó tình trạng chiếc thay đổi thành pin 80%.
+- Giao thức RC3-B từ chối với OFFER_CHANGED.
+- Giao thức cũ vẫn lưu đơn RESERVED dù chưa có sự đồng ý với điều kiện mới.
+
+Không suy diễn rằng probe này đã vượt qua kiểm tra giá hoặc cờ giao dịch; lỗi được xác nhận là bỏ qua bước xác nhận mới.
+
+## 3. Yêu cầu sửa
+
+Mọi thao tác tạo đơn mua hàng công khai mới phải tuân thủ điều kiện xác nhận hiện hành.
+
+Không được coi việc thiếu checkoutVersion là lý do để bỏ qua điều kiện nghiệp vụ.
+
+Bắt buộc kiểm tra:
+
+- Preview hợp lệ.
+- Đúng mã chiếc.
+- Đúng mẫu máy.
+- Đúng thuộc tính chiếc.
+- Đúng giá.
+- Đúng tổng tiền.
+- Đúng phí.
+- Đúng phiên bản giá.
+- Đúng phiên bản quy tắc.
+- Đúng phiên bản chính sách.
+- Sự đồng ý phù hợp.
+- Thời hạn preview.
+- Tình trạng kho.
+- Quyền giữ máy.
+- Cờ kích hoạt nghiệp vụ.
+
+Nếu cần duy trì khả năng tương thích với tích hợp cũ, phải thiết kế đường migration rõ ràng và không cho phép bỏ qua điều kiện nghiệp vụ.
+
+Không làm hỏng:
+
+- Hồ sơ đã tồn tại.
+- Tra cứu đơn cũ.
+- Replay đơn đã lưu.
+- Idempotency.
+- Journal recovery.
+- Capability.
+- Chức năng quản trị tạo đơn được phân quyền hợp lệ.
+- Các nghĩa vụ tài chính đã phát sinh.
+
+Không tự động tạo đơn mới để thay thế đơn cũ.
+
+## 4. Kiểm thử bổ sung
+
+Kiểm tra đầy đủ:
+
+- Thiếu checkoutVersion.
+- checkoutVersion không hợp lệ.
+- Thiếu preview.
+- Preview hết hạn.
+- Preview thuộc chiếc khác.
+- Thiếu sự đồng ý.
+- Điều kiện đã thay đổi.
+- Pin đã thay đổi.
+- Màu đã thay đổi.
+- Tình trạng đã thay đổi.
+- Giá đã thay đổi.
+- Phí đã thay đổi.
+- Chính sách đã thay đổi.
+- Hai khách đặt cùng chiếc.
+- Retry đơn đã lưu.
+- Replay đơn cũ.
+- Lỗi ghi dữ liệu.
+- Mất phản hồi.
+- Cờ giao dịch tắt.
+
+Chạy lại probe A10 gốc.
+
+Nếu việc đóng giao thức legacy khiến bài test cũ không còn phù hợp, phải giữ nguyên bản test gốc, ghi lý do, lưu log trước/sau và tạo ma trận ánh xạ đầy đủ.
+
+Không xóa assertion an toàn để đạt PASS.
+
+# III. KHẮC PHỤC A11 — PORTAL SNAPSHOT EXPIRY
+
+## 1. Tình huống
+
+Đọc probe-a11.py và a11.log trong bộ kiểm toán lần 6.
+
+Backend cấp dữ liệu tồn hoặc preview có hiệu lực 60 giây.
+
+Nếu phản hồi mất 10 giây để đến khách, cổng đặt máy vẫn bắt đầu tính gần 60 giây kể từ lúc nhận phản hồi.
+
+Tại giây thứ 61 kể từ thời điểm backend trả dữ liệu:
+
+- Nút kiểm tra giá vẫn bật.
+- Preview vẫn hiện.
+- Nút đặt máy vẫn bật.
+
+Backend còn kiểm tra hạn nên chưa có bằng chứng ghi đơn sai giá, nhưng trải nghiệm khách hàng hiển thị trạng thái không còn đúng.
+
+## 2. Yêu cầu sửa
+
+Rà soát integrations/Portal.html, đặc biệt:
+
+- loadStock().
+- reviewPurchase().
+- syncPurchase().
+- stockDeadline.
+- previewDeadline.
+- Lifecycle timer.
+- Visibility change.
+- Recovery.
+- Request lifecycle.
+
+Áp dụng cơ chế tính thời gian bảo thủ tương tự danh mục và trang chi tiết RC3-B.
+
+Trừ thời gian truyền mạng vào thời hạn còn lại.
+
+Không kéo dài thời hạn chỉ vì phản hồi đến muộn.
+
+Không hiển thị preview đã hết hiệu lực.
+
+Không để CTA đặt máy tiếp tục khả dụng khi preview hết hạn.
+
+Không dùng đồng hồ phía khách làm căn cứ duy nhất cho phép giao dịch.
+
+Backend vẫn phải xác minh thời hạn trong khóa trước ghi đơn.
+
+## 3. Kiểm thử bổ sung
+
+- Phản hồi không chậm.
+- Chậm 1 giây.
+- Chậm 5 giây.
+- Chậm 10 giây.
+- Phản hồi sát thời hạn.
+- Phản hồi đã hết hạn.
+- Đồng hồ thiết bị thay đổi.
+- Chuyển tab.
+- Quay lại tab.
+- Tải lại trang.
+- Thay đổi chiếc trong lúc chờ.
+- Thay đổi phương thức giao nhận.
+- Preview hết hạn trong lúc nhập thông tin.
+- Retry sau mất phản hồi.
+- Không tự tạo đơn mới.
+
+Chạy lại probe A11.
+
+Bảo toàn toàn bộ các điều kiện an toàn A05–A10.
+
+# IV. KHẮC PHỤC VẤN ĐỀ ĐÓNG GÓI
+
+Gói CT-RC3-B.zip có thư mục tạm .ban-dang-751wfbr5 chứa 223 tệp.
+
+Trong các checkpoint tiếp theo:
+
+- Không đóng gói thư mục dựng tạm .ban-dang-*.
+- Không đưa cache và __pycache__ không cần thiết vào ZIP.
+- Không đưa bản dựng thất bại vào nguồn phát hành.
+- Không xóa bằng chứng lịch sử cần thiết.
+- Chỉ ban-dang/ là Public Build chính thức.
+- Tạo manifest sau khi đã hoàn thiện và dọn dẹp.
+- Xác minh không thiếu, thừa hoặc sai hash.
+
+# V. HOÀN THIỆN RC3-C — TRADE-IN & QUOTE REVISION SYSTEM
+
+Sau khi khắc phục A10–A11, tiếp tục RC3-C theo toàn bộ ULTIMATE MASTER RECOVERY, CONTINUATION & FINAL EXECUTION PROMPT đã giao.
+
+Trong lượt này chỉ tập trung hoàn thiện thu cũ đổi mới, định giá, chỉnh sửa phiếu và lịch sử báo giá.
+
+## 1. Hoàn thiện quy trình thu cũ đổi mới
+
+Khách hàng phải có thể:
+
+- Chọn mẫu iPhone đang sử dụng.
+- Chọn dung lượng.
+- Chọn phiên bản.
+- Chọn tình trạng ngoại hình.
+- Chọn tình trạng pin.
+- Chọn tình trạng màn hình.
+- Chọn tình trạng linh kiện.
+- Khai báo các lỗi thực tế.
+- Xem giá thu dự kiến.
+- Chọn iPhone muốn mua.
+- Xem trợ giá.
+- Xem tiền bù dự kiến.
+- Kiểm tra thông tin.
+- Xuất phiếu định giá.
+- Gửi phiếu khi hệ thống đủ điều kiện.
+- Liên hệ Zalo.
+
+Giữ nguyên công thức định giá, quy tắc trợ giá, dữ liệu và các tỷ lệ khấu trừ.
+
+Không tự thay đổi công thức để làm kết quả trông hấp dẫn hơn.
+
+Không biến báo giá dự kiến thành cam kết mua bán chính thức.
+
+## 2. Cải thiện trải nghiệm định giá
+
+Thiết kế giao diện thống nhất với RC3-A và RC3-B.
+
+- Các bước rõ ràng.
+- Có chỉ báo tiến trình.
+- Hình ảnh dễ hiểu.
+- Lựa chọn dễ sử dụng trên điện thoại.
+- Giải thích ảnh hưởng của từng điều kiện đến giá.
+- Quay lại bước trước không mất dữ liệu.
+- Không bắt nhập lại thông tin không cần thiết.
+- Hiển thị giá dự kiến và tiền bù hợp lý.
+- Phân biệt giá thu cũ, giá máy mới, trợ giá và khoản cần bù.
+- Không nhầm lẫn giữa giá niêm yết và giá giao dịch đã xác nhận.
+
+## 3. Hoàn thiện chỉnh sửa phiếu cũ
+
+Khách phải có thể sử dụng mã hồ sơ và mã truy cập hợp lệ để:
+
+- Đọc lại phiếu định giá.
+- Xem toàn bộ lựa chọn trước đó.
+- Chỉnh sửa mẫu máy.
+- Chỉnh sửa dung lượng.
+- Chỉnh sửa tình trạng.
+- Chỉnh sửa các điều kiện định giá.
+- Chỉnh sửa máy muốn mua.
+- Xem giá dự kiến mới.
+- Gửi yêu cầu cập nhật.
+- Nhận revision mới.
+- Xem lịch sử báo giá.
+
+Không chỉ cho sửa tên, số điện thoại hoặc ghi chú.
+
+Các lựa chọn tình trạng phải thực sự được khôi phục vào editor.
+
+## 4. Quản lý lịch sử báo giá
+
+Mỗi revision phải có:
+
+- Mã hồ sơ.
+- Mã báo giá.
+- Số phiên bản.
+- Thời điểm tạo.
+- Phiên bản giá.
+- Phiên bản quy tắc.
+- Điều kiện định giá.
+- Kết quả tính.
+- Loại báo giá.
+- Trạng thái.
+- Quan hệ với revision trước.
+
+Phân biệt báo giá dự kiến, báo giá đã được shop duyệt, báo giá hết hạn và báo giá được thay thế.
+
+Không sửa đè làm mất lịch sử.
+
+Không tự thay thế báo giá đã duyệt chỉ vì khách chỉnh sửa phiếu.
+
+Không làm thay đổi đơn hàng đã chốt khi chưa có quy trình xác nhận phù hợp.
+
+## 5. Kiểm tra xung đột phiên bản
+
+Bổ sung optimistic concurrency hoặc cơ chế phù hợp với kiến trúc lock/journal hiện có.
+
+Kiểm tra:
+
+- Hai tab cùng chỉnh một phiếu.
+- Hai yêu cầu cùng revision.
+- Khách sửa trong lúc chủ shop duyệt.
+- Bảng giá thay đổi.
+- Quy tắc thay đổi.
+- Báo giá hết hạn.
+- Phiếu đã được liên kết với đơn hàng.
+- Phiếu bị thu hồi quyền truy cập.
+- Phiếu đã đóng.
+- Replay và retry.
+
+Không để yêu cầu đến muộn ghi đè phiên bản mới.
+
+## 6. An toàn backend
+
+Backend phải tính lại toàn bộ giá bằng dữ liệu và công thức chính thức.
+
+Không tin:
+
+- Giá thu do frontend gửi.
+- Tiền bù do frontend gửi.
+- Trợ giá do frontend gửi.
+- Mức khấu trừ do frontend gửi.
+- Revision không được xác minh.
+- Trạng thái báo giá do khách tự khai.
+
+Không lộ dữ liệu khách khác.
+
+Không lộ dữ liệu nội bộ, giá vốn, token hoặc ghi chú riêng của chủ shop.
+
+Không tự cấp quyền truy cập chỉ từ mã phiếu hoặc số điện thoại.
+
+## 7. Khôi phục khi gián đoạn
+
+Kiểm tra:
+
+- Mất mạng trước khi lưu.
+- Mất phản hồi sau khi lưu.
+- Tải lại trang.
+- Retry cùng idempotency key.
+- Xung đột revision.
+- Lỗi ghi dữ liệu.
+- Phục hồi journal.
+- Không tạo trùng phiếu.
+- Không tạo trùng revision.
+- Không tạo trùng báo giá.
+
+Giữ đúng một yêu cầu đang chờ và nội dung tương ứng.
+
+Không tự tạo mã thao tác mới khi chưa biết kết quả của thao tác trước.
+
+## 8. Responsive và Accessibility
+
+Kiểm tra tám kích thước:
+
+360, 390, 412, 768, 1024, 1366, 1440, 1920px.
+
+Kiểm tra:
+
+- Vùng bấm.
+- Nhãn trường.
+- Focus.
+- Bàn phím.
+- Tương phản.
+- Nút quay lại.
+- Tiến trình.
+- Hiển thị giá.
+- Modal.
+- Editor.
+- Lịch sử.
+- Trạng thái lỗi.
+- Không tràn ngang.
+- Không che nội dung.
+
+Ảnh bằng chứng phải thuộc mã nguồn thực tế.
+
+# VI. KIỂM THỬ HỒI QUY VÀ BẢO TOÀN
+
+Bảo toàn toàn bộ 1.448 ca hiện hành.
+
+Bổ sung các ca A10, A11 và RC3-C.
+
+Chạy lại kiểm thử trên chính mã nguồn cuối cùng.
+
+Không cộng trùng probe hoặc các lần chạy lại để tăng số PASS.
+
+Giữ nguyên bảng giá, công thức, quy tắc, CSV và 181 ảnh nguồn.
+
+Dựng lại website từ nguồn.
+
+Kiểm tra Public Build không lộ dữ liệu riêng tư.
+
+Không tự mở nhận phiếu, đơn hàng hoặc thanh toán thật.
+
+# VII. BÀN GIAO RC3-C
+
+Tạo các sản phẩm thực tế:
+
+- CT-RC3-C.zip.
+- CT-RC3-C-TESTS.zip.
+- RECOVERY-STATE.md.
+- TASK-STATUS.json.
+- SHA256SUMS.txt.
+- RELEASE-NOTES-RC3-C.md.
+- TEST-RESULTS.json.
+- REQUIREMENTS-TRACEABILITY.json.
+- CT-RC3-C-VERIFY.json.
+
+Gói mã nguồn phải đầy đủ và có thể tiếp tục phát triển.
+
+Kiểm tra CRC, SHA-256, giải nén độc lập, manifest và khả năng tái lập bản dựng.
+
+Không đóng gói thư mục staging thừa.
+
+Tạo liên kết tải xuống trực tiếp đến các tệp thực tế đã được xác minh.
+
+Kết thúc lượt tại RC3-C.
+
+Không bắt đầu RC3-D trước khi tôi xác nhận tải thành công checkpoint.
+
+Toàn bộ phạm vi RC3-D, RC3-E, RC.4 và 2.0.0 FINAL vẫn giữ nguyên hiệu lực.
+
+Không quay lại các phiên bản cũ.
+
+Không cắt giảm phạm vi Master Prompt.
+
+Không tự kích hoạt giao dịch thật.
+
+HÃY THỰC THI NGAY:
+
+SỬA A10 → SỬA A11 → HOÀN THIỆN RC3-C → KIỂM THỬ → DỰNG LẠI → ĐÓNG GÓI → BÀN GIAO → DỪNG.

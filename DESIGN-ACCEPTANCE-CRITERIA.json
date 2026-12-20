@@ -1,0 +1,254 @@
+{
+  "version": "2.0.0-rc.3.e2",
+  "scope": "ORIGINAL_CRITERIA_PRESERVED_WITH_E1_E2_LOCAL_EVIDENCE_SEPARATE",
+  "referenceSha256": "002f5e2a32e2d0d094dc2cf46721930f3f1f0fe53bc240fda3e547e549a753fa",
+  "criteria": [
+    {
+      "id": "DESIGN-REF",
+      "checkpoint": "RC3-E1",
+      "requirement": "Nguyên bản ảnh đúng hash; logo CT01 từ Brand Kit; không redraw reference",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-TOKENS",
+      "checkpoint": "RC3-E1",
+      "requirement": "Mã màu explicit #18191B/#74283D/#C7B38B/#F7F4EE; không lấy swatch mockup",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-TYPE",
+      "checkpoint": "RC3-E1",
+      "requirement": "Inter chính; logo outlines giữ; Playfair chờ proof dấu Việt và quyết định riêng",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-HEADER",
+      "checkpoint": "RC3-E1",
+      "requirement": "Thanh Burgundy/header sáng/search/menu desktop-mobile rõ, không lặp",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-HERO",
+      "checkpoint": "RC3-E1",
+      "requirement": "iPhone lớn nền Ivory thoáng, mobile thấy hành động và sản phẩm sớm",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-CARDS",
+      "checkpoint": "RC3-E2",
+      "requirement": "Ảnh/tên/giá/CTA đồng đều không thêm thẻ giả",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-FILTER",
+      "checkpoint": "RC3-E2",
+      "requirement": "Sidebar desktop, drawer mobile có focus/Escape/return focus",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-SAME-UNIT",
+      "checkpoint": "RC3-E2",
+      "requirement": "Search/filter vật lý khớp cùng READY hợp lệ, không A09",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-REAL-PHOTO",
+      "checkpoint": "RC3-E2",
+      "requirement": "Ảnh chiếc đã duyệt; nhãn minh họa; ảnh lỗi an toàn",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-DETAIL",
+      "checkpoint": "RC3-E2",
+      "requirement": "Giá/tình trạng/CTA mobile dễ thấy; safe-area không che",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-CONTENT",
+      "checkpoint": "RC3-E2",
+      "requirement": "Không giá/pin/stock/rating/promotion giả; giá hết hạn không hiện như hiện hành",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-TRADE",
+      "checkpoint": "RC3-E3",
+      "requirement": "Trade-in từng bước và revision; giữ công thức/giá dự kiến/kiểm thực",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-CART",
+      "checkpoint": "RC3-E3",
+      "requirement": "Giỏ không cấp quyền giữ; backend kiểm lại chiếc/giá/phí/consent/hạn",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-LEDGER",
+      "checkpoint": "RC3-E3",
+      "requirement": "Không PAID bởi quét QR/tin báo; sai lệch tiền không thành tiền hợp lệ",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-AFTER-CHECK",
+      "checkpoint": "RC3-E3",
+      "requirement": "Giữ thanh toán cash/bank sau kiểm; không giảPAID để vận chuyển/handover",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-FEES",
+      "checkpoint": "RC3-E3",
+      "requirement": "<10 free >=10 quote; origin/price unknown chặn; không phụ thu sau consent",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-TERMS",
+      "checkpoint": "RC3-E3",
+      "requirement": "Bản chất advance/chính sách nội dung+hash+version+consent bất biến",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-TRACK",
+      "checkpoint": "RC3-E4",
+      "requirement": "Capability/thu hồi/quyền chéo; không lộ khách/IMEI/token",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-AFTERCARE",
+      "checkpoint": "RC3-E4",
+      "requirement": "Hỗ trợ/warranty/return/refund giữ nghĩa vụ vật lý và tiền; A16 đã nghiệm thu trước",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-POLICY",
+      "checkpoint": "RC3-E4",
+      "requirement": "6 tháng/7ngày chưa đủ gate không hiện ACTIVE; FAQ/liên hệ đúng",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-VIEWPORT",
+      "checkpoint": "RC3-E5",
+      "requirement": "360,390,412,768,1024,1366,1440,1920; không tràn/chồng/ảnh méo",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-A11Y",
+      "checkpoint": "RC3-E5",
+      "requirement": "Nhãn/bàn phím/focus/44px/reduced-motion/contrast theo target Master Prompt; không claim chứng nhận",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-STATES",
+      "checkpoint": "RC3-E5",
+      "requirement": "Loading,empty,error,unavailable,expired,pending; timeout không success",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-SEO",
+      "checkpoint": "RC3-E5",
+      "requirement": "Title/meta/canonical/sitemap/robots/OG/structured data có căn cứ; không tự bỏnoindex",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-PERF",
+      "checkpoint": "RC3-E5",
+      "requirement": "Đo Core Web Vitals/performance có môi trường, không bịa số hoặc field data",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-BUILD",
+      "checkpoint": "RC3-E5",
+      "requirement": "Dựng Python/cập nhật giá/restore giữ giao diện; ban-dang không dữ liệu riêng",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-EVIDENCE",
+      "checkpoint": "RC3-E5",
+      "requirement": "Ảnh website thật trước/sau ở390/1440; reference chỉ căn cứ phong cách",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    },
+    {
+      "id": "DESIGN-REGRESSION",
+      "checkpoint": "RC3-E5",
+      "requirement": "Hồi quy hành trình và bất biến tiền/kho/quyền; không sửa test để che lỗi",
+      "status": "NOT_RUN",
+      "evidence": null,
+      "productionImplemented": false
+    }
+  ],
+  "noWebsiteImplementationThisTurn": false,
+  "priorVersion": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "latestReferenceSha256": "bb3671be21db7910bb95a885b40a4bbe5a23dff53899006ec2fe75fd7f39781d",
+  "additionalCriteria": [
+    {
+      "id": "E1-CAMPAIGN",
+      "requirement": "Large truthful campaign hero, four benefits, real policy and Zalo CTA",
+      "localEvidence": "evidence/rc3e/current/rc3e-home.json",
+      "ownerVisualApproval": "PENDING"
+    },
+    {
+      "id": "E2-SIDEBAR-DRAWER",
+      "requirement": "Desktop sidebar and mobile modal filter without changing CTCatalog eligibility",
+      "localEvidence": "evidence/rc3e/current/rc3e-catalog-detail.json",
+      "ownerVisualApproval": "PENDING"
+    },
+    {
+      "id": "E2-GALLERY-PRIVACY",
+      "requirement": "Zoom lifecycle removes expired/revoked or different-unit images",
+      "localEvidence": "evidence/rc3e/current/rc3e-media-zoom.json",
+      "ownerVisualApproval": "PENDING"
+    }
+  ]
+}

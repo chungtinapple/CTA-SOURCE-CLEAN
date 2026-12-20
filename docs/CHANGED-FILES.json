@@ -1,0 +1,367 @@
+[
+  {
+    "file": "dat-hang.html",
+    "change": "modified",
+    "sha256": "52e6af452b08514e7538a443fe3b9c8242d8af96c2189b24ded7b91b8187330d"
+  },
+  {
+    "file": "lien-he.html",
+    "change": "modified",
+    "sha256": "61b0e61e443b27886d2a091d01fb6710fb1bef24011afede88d09cc4cd828cef"
+  },
+  {
+    "file": "index.html",
+    "change": "modified",
+    "sha256": "bd1e4f7ff6a5b390a0e9f8c7acff80d771d886b17343a79224a87936d5b48fac"
+  },
+  {
+    "file": "TASK-STATUS.json",
+    "change": "modified",
+    "sha256": "852f18551b52f2828484ea7b0404e269617a6cb80fd93977bab6967541d653a9"
+  },
+  {
+    "file": "chinh-sach.html",
+    "change": "modified",
+    "sha256": "5819e173ccc997113c1edc0449d74bdf72dae8327e0f7649141b0e6672a8319a"
+  },
+  {
+    "file": "404.html",
+    "change": "modified",
+    "sha256": "e71d63abc3b25e050d0e42771ab412ea61760be03a2a961db69f9f22ab6b6510"
+  },
+  {
+    "file": "bao-hanh.html",
+    "change": "modified",
+    "sha256": "c6d2740ea935606562a0ec967856c4a9e13f51c0f8cc372c78764dfbc1722bfa"
+  },
+  {
+    "file": "CHANGELOG.md",
+    "change": "modified",
+    "sha256": "53eaacd3530f307f043f4210c2af0b065245eeee54bb77ff77c9e599b60f78fc"
+  },
+  {
+    "file": "robots.txt",
+    "change": "modified",
+    "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  {
+    "file": "RECOVERY-STATE.md",
+    "change": "modified",
+    "sha256": "3f48017e879c54c2d06c1c51dbd1bb80d21ea5f76ac1b88dd2e8d36dca03a067"
+  },
+  {
+    "file": "README-TRIEN-KHAI.md",
+    "change": "modified",
+    "sha256": "39e0dd208ed041c685ba8d3d19f97c4d329579b6838e4cbce4f186327c01da91"
+  },
+  {
+    "file": "tra-cuu.html",
+    "change": "modified",
+    "sha256": "55db3f9dd97e098088c33f0a1cc4419781990a3a2ffd898a299bb84f585c03a7"
+  },
+  {
+    "file": "thanh-toan.html",
+    "change": "modified",
+    "sha256": "1f441bf685ee521f2318e8518d1969373ef9139eefe8d2a9a501f015f835c5a5"
+  },
+  {
+    "file": "RELEASE-NOTES-RC2.md",
+    "change": "added",
+    "sha256": "53eaacd3530f307f043f4210c2af0b065245eeee54bb77ff77c9e599b60f78fc"
+  },
+  {
+    "file": "sitemap.xml",
+    "change": "modified",
+    "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+  },
+  {
+    "file": "tests/fixture-final.cjs",
+    "change": "modified",
+    "sha256": "cfb821a6b8330b7b37db60e03902f09384df6d5a8f8a8aa271c01b3186773cd1"
+  },
+  {
+    "file": "tests/mock-services.cjs",
+    "change": "added",
+    "sha256": "a05ec9b771107fa0eff10ff511a3aa33e52b3c09ce28f33d27fa0828649721f2"
+  },
+  {
+    "file": "tests/gas-mock.cjs",
+    "change": "modified",
+    "sha256": "46e11f2ed75faeca18ff854102a043a988c38a51b142e8835ae30fad4c127ec4"
+  },
+  {
+    "file": "tests/tools.py",
+    "change": "modified",
+    "sha256": "d4b1a384ea094c0916b0f6f50e36004dc874413e820cb36960c02fdce20177c9"
+  },
+  {
+    "file": "tests/business-integrated.cjs",
+    "change": "added",
+    "sha256": "d99c5fdd518e4bbd3c1aa758b4847aa09aaaa3952f31e0cfbea1761127d67ace"
+  },
+  {
+    "file": "tests/admin-ui.cjs.py",
+    "change": "added",
+    "sha256": "78e6d3700acb32dc6955cfdf72896f443b7c259ad25c50e83fa9c19ea55ef7cc"
+  },
+  {
+    "file": "tests/refund-concurrency.cjs",
+    "change": "added",
+    "sha256": "1575acd7cfe6e88a792f9a15d21c4adc508a3e661da4e911e528826297716804"
+  },
+  {
+    "file": "tests/audit-probes.cjs",
+    "change": "added",
+    "sha256": "1b71ed99160e4032c1f93f80d7cf484cb5aa2bee1e81a79c2a626ddfaaa8deac"
+  },
+  {
+    "file": "tests/content-fixture.py",
+    "change": "added",
+    "sha256": "df48de60073ebef5f14734e7db861150821d024bc07c5a32251031dd0470329f"
+  },
+  {
+    "file": "tests/payments-final.cjs",
+    "change": "modified",
+    "sha256": "7f2ad3fcdabf987cefec14f4abc9c9d510c6ce5401286dc72371a68747f2df5a"
+  },
+  {
+    "file": "tests/run-release.py",
+    "change": "added",
+    "sha256": "38b344909ef2e47503c64c07252b2229029f8c74a23b601b2d2ef7042e0980c3"
+  },
+  {
+    "file": "tests/ui-proof.py",
+    "change": "added",
+    "sha256": "d90a296e869c7b253c6ef0e773e0d168caa9bd88e30de7f1d6c2f64d164ce6b6"
+  },
+  {
+    "file": "tests/financial-extra.cjs",
+    "change": "added",
+    "sha256": "513b753555a994c1e26d2c015ce42216aa3dd5fbfe94b96fdf971119cda35961"
+  },
+  {
+    "file": "tests/browser.py",
+    "change": "modified",
+    "sha256": "3bb475361b14a994f7bec9753125d7951a0c600141899b7acb5807c2a9071d06"
+  },
+  {
+    "file": "tools/build-rc2.py",
+    "change": "modified",
+    "sha256": "2683b0af9ccb530118969b3dd23247cf5f81de54f61820cd4ac4322c0ae1bef0"
+  },
+  {
+    "file": "tools/dong-goi.py",
+    "change": "modified",
+    "sha256": "6769b9aa0b0ec52da61edcd59f489f53a38cced71126cb9c6a0240b7f82a8aab"
+  },
+  {
+    "file": "tools/dung-trang.py",
+    "change": "modified",
+    "sha256": "29f44a11d82356b8b605fc8b7df6f02a252edc09d753c8971f4901e1a47d7f99"
+  },
+  {
+    "file": "tools/storefront.py",
+    "change": "added",
+    "sha256": "02d6c8a10d790cf0483dfe7d816b394383a9b8ac1295e5664c0694a98bef49a3"
+  },
+  {
+    "file": "may/up_13pm_256.html",
+    "change": "modified",
+    "sha256": "d1ee0b2f3af329453a4666015e38c844a667d78ab875dda52939792e7749fa6a"
+  },
+  {
+    "file": "may/up_16pro_128.html",
+    "change": "modified",
+    "sha256": "0f9614302c18059528c911ab84e0230d46ba609e458079d06eea6261664396a8"
+  },
+  {
+    "file": "may/up_16pm_256.html",
+    "change": "modified",
+    "sha256": "dd96deba5445269ff8b9c33883b9f71bb1fad2cff626600b6b7d6301a50a01dc"
+  },
+  {
+    "file": "may/up_17pro_256.html",
+    "change": "modified",
+    "sha256": "d3ca347d7f5a189634ad2d99b2c17cc7026ac4629650fbc6721dfea36561c4c3"
+  },
+  {
+    "file": "may/up_14pm_256.html",
+    "change": "modified",
+    "sha256": "48e4cf8d37ac62d79190f14b6fe0087327be87118ed5ab5b6c13baae8e5b3280"
+  },
+  {
+    "file": "may/up_17_256.html",
+    "change": "modified",
+    "sha256": "1c0771172146025db277982fa2601b637f831961b0b171a284595f5f76576509"
+  },
+  {
+    "file": "may/up_15pm_256.html",
+    "change": "modified",
+    "sha256": "1ea4e431b41847de2d92e752fcae4fb5cc3f6f017ee64652118b7e5332214f01"
+  },
+  {
+    "file": "may/up_16pm_256_new.html",
+    "change": "modified",
+    "sha256": "d25ca99a22a050b5d8d7fd8a741b6ce0685002ca7dfba30cb4453aae1222cc76"
+  },
+  {
+    "file": "may/up_17pm_256.html",
+    "change": "modified",
+    "sha256": "56759ee3db0987e96152fcaf000e1c08b4fc65a589d8b400f61355f312ea6dc7"
+  },
+  {
+    "file": "may/up_14pro_128.html",
+    "change": "modified",
+    "sha256": "00090b2663ade344082d3c744f15e8b9185f7f14b936dc53806b62b8c26b6ae3"
+  },
+  {
+    "file": "assets/page.js",
+    "change": "modified",
+    "sha256": "9007132bcfc32668022eb508909a1b0cd1713ab3815be19ed041c70bfa45f513"
+  },
+  {
+    "file": "assets/storefront.css",
+    "change": "added",
+    "sha256": "85dad63bc6735d86b0e079725df1e01c6e53496043523214fe5cd9c981483979"
+  },
+  {
+    "file": "integrations/Payments.gs",
+    "change": "modified",
+    "sha256": "a90c7fb36c49cf887f7c3a36f02d5531a1d90c2dfff2a22bfc8543cb8dc5ba83"
+  },
+  {
+    "file": "integrations/Admin.html",
+    "change": "modified",
+    "sha256": "d805d6f0936ff490eeb79e6f5d87ec1f4c187502b4dd5799beef42b2a916a3b8"
+  },
+  {
+    "file": "integrations/Portal.html",
+    "change": "modified",
+    "sha256": "5a09bf6bea9e6f7c2b3997d030318f90a58b8730f18235778b3656e8aed4dd83"
+  },
+  {
+    "file": "integrations/appsscript.json",
+    "change": "modified",
+    "sha256": "4232e62c16717e2055460d78b7d5e319d1060e6246148b02983b7d3808eebca0"
+  },
+  {
+    "file": "integrations/Business.gs",
+    "change": "modified",
+    "sha256": "578d8d6d3370c068cfcc2ce4e210f76b289a7d0dc2f355ddb2b881f50b9e3f81"
+  },
+  {
+    "file": "integrations/Storage.gs",
+    "change": "modified",
+    "sha256": "7f6da228c60736796cc376a5c1efe82890cd6e58ba661c893df87992a39c1ec3"
+  },
+  {
+    "file": "integrations/google-apps-script.gs",
+    "change": "modified",
+    "sha256": "65afa3a169eda65e19a698eaf742af091b6dac24ed1db4b20529c052dc9a3db5"
+  },
+  {
+    "file": "docs/MA-TRAN-F01-F21.csv",
+    "change": "added",
+    "sha256": "f61383a3c8e34b00ea3c5d3d4cb10621eb5e9f24aae5d85f4de180d52511a87d"
+  },
+  {
+    "file": "docs/BAO-CAO-NGHIEM-THU.md",
+    "change": "modified",
+    "sha256": "affe0285084725de5f8a8732f8cfb6c793fcb41973b52c04dcd73a8d3ff9449c"
+  },
+  {
+    "file": "docs/requirements.json",
+    "change": "modified",
+    "sha256": "4d0881eddccdbb0dedfe76b5e3f2eaf0bae4c3c3af894059d7fc462aa822a038"
+  },
+  {
+    "file": "docs/sources.json",
+    "change": "modified",
+    "sha256": "9eee12cfb08f56145f06a617d1ea060d1ccb98f32b528e2acf741289a69a463b"
+  },
+  {
+    "file": "docs/API.md",
+    "change": "modified",
+    "sha256": "b07c3f14d72e7c3cfea4c761d366b267d2ed5a0c43f547a0564b677810fd33c0"
+  },
+  {
+    "file": "docs/RELEASE-GATE.md",
+    "change": "modified",
+    "sha256": "a0bdb1488f6b057177b6c6e2b62722c4eb433a00188b462f062f170b014e5945"
+  },
+  {
+    "file": "docs/HUONG-DAN-VAN-HANH.md",
+    "change": "modified",
+    "sha256": "3097eb506e252ad4273ce750dd18b2d5cb10ed24e20e3a4f3b5235520d595c98"
+  },
+  {
+    "file": "docs/SCHEMA.md",
+    "change": "modified",
+    "sha256": "62ac4e01ac87c7129669e82b297bafc8df8526c13d16aaff2044c38b28e6fc02"
+  },
+  {
+    "file": "docs/SECURITY.md",
+    "change": "modified",
+    "sha256": "dfb31e4a6cc286c924bb626c0e5ff750ed0549a610418604f6eee3afb5904504"
+  },
+  {
+    "file": "docs/UI-MATRIX.json",
+    "change": "added",
+    "sha256": "2fead501c68150723433622cbe003275ebfcacf7a9bf82cf41040ed73a8bdb67"
+  },
+  {
+    "file": "docs/history/BEFORE-BAO-CAO-NGHIEM-THU.md",
+    "change": "added",
+    "sha256": "4a73928ed069b62d4968f338902048f91cf5ce9ab50fa56e78c097d2e972c651"
+  },
+  {
+    "file": "docs/history/BEFORE-requirements.json",
+    "change": "added",
+    "sha256": "a280d2946a014fa432a226398dfbdf6bb0a594a8749589dcd97f1e4ab550ce9c"
+  },
+  {
+    "file": "docs/history/BEFORE-SCHEMA.md",
+    "change": "added",
+    "sha256": "d16872c375d2f60b24c8a3d7d6261431338dfb7b144b8c8bd276d229b93cece9"
+  },
+  {
+    "file": "docs/history/RC1-BAO-CAO-NGHIEM-THU-CHUNG-TIN-APPLE-2.0.pdf",
+    "change": "added",
+    "sha256": "300196c7e46156cce5ca2f2d73136213521f0e33a930f705d949db31fdc9ebf1"
+  },
+  {
+    "file": "docs/history/BEFORE-SECURITY.md",
+    "change": "added",
+    "sha256": "693538c08569db15ec6d6cb15bd7b87037dfa9221f4e4a408d49b10d56310886"
+  },
+  {
+    "file": "docs/history/RC1-HUONG-DAN-VAN-HANH-CHUNG-TIN-APPLE-2.0.pdf",
+    "change": "added",
+    "sha256": "e8a32835df94e88b4efa861c274c26505a8bb98ff79de744adb5af65f2513c19"
+  },
+  {
+    "file": "docs/history/BEFORE-API.md",
+    "change": "added",
+    "sha256": "bcda98b702f6c8e6bc790d77ee4cbcc185e2f11a0bae9284b54cc0f0108a2caa"
+  },
+  {
+    "file": "docs/history/BEFORE-HUONG-DAN-VAN-HANH.md",
+    "change": "added",
+    "sha256": "3790f24c53d71c70fd25e93bf9a54c67d494ca02a1269609ae3504a495d083bb"
+  },
+  {
+    "file": "docs/history/BEFORE-RELEASE-GATE.md",
+    "change": "added",
+    "sha256": "e047b8044065b7a4a74b549edd3faafc3eb5ea18d81a5dd11d210e07a00eaca1"
+  },
+  {
+    "file": "tools/mau/chinh-sach.mau.html",
+    "change": "modified",
+    "sha256": "3759d93496b9530500a79408252af916f690816d87f756bef256c24d13252cb3"
+  },
+  {
+    "file": "tests/fixtures/payment-view.json",
+    "change": "modified",
+    "sha256": "7dca4002bc4568b062b7656e03fb01a1087950c98e1f8ebac4bb71e580028816"
+  }
+]

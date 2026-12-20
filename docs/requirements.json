@@ -1,0 +1,149 @@
+[
+  {
+    "id": "F01",
+    "title": "Xác nhận phiếu đã lưu",
+    "status": "LOCAL_PASS",
+    "evidence": "Backend 51; mạng 13; browser 46",
+    "limitation": "Không dùng HTTP 200 làm xác nhận. Google thật chưa nghiệm thu."
+  },
+  {
+    "id": "F02",
+    "title": "Chống trùng, phiên bản phiếu",
+    "status": "PARTIAL",
+    "evidence": "Business B01–B03; backend; admin UI AU03–04",
+    "limitation": "Backend sửa phiên bản; giao diện sửa liên hệ/ghi chú. Sửa mọi lựa chọn tình trạng ngay trên phiếu còn thiếu."
+  },
+  {
+    "id": "F03",
+    "title": "Giá hết hạn",
+    "status": "LOCAL_PASS",
+    "evidence": "Backend; browser; UI product-open-tab-price-expiry",
+    "limitation": "Ẩn số quá 48 giờ, kiểm giá máy chủ. Không gia hạn giá nguồn để chụp ảnh."
+  },
+  {
+    "id": "F04",
+    "title": "CSV và dữ liệu giá",
+    "status": "LOCAL_PASS",
+    "evidence": "Tools 20",
+    "limitation": "Chặn 0/0tr/101tr, dữ liệu thiếu, phục hồi từ 0."
+  },
+  {
+    "id": "F05",
+    "title": "Giữ báo giá 24 giờ",
+    "status": "LOCAL_PASS_POLICY_OFF",
+    "evidence": "Business B04–B05",
+    "limitation": "Duyệt có căn cứ, bản chốt bất biến, chính sách mặc định tắt."
+  },
+  {
+    "id": "F06",
+    "title": "Định giá phía nhận",
+    "status": "LOCAL_PASS",
+    "evidence": "Pricing 35; backend; browser",
+    "limitation": "Giữ công thức gốc; kiểm mẫu, dung lượng, phiên bản."
+  },
+  {
+    "id": "F07",
+    "title": "Phiếu đủ căn cứ và ảnh",
+    "status": "LOCAL_PASS_WITH_LIMITS",
+    "evidence": "Business B12–B17; Portal",
+    "limitation": "Ảnh riêng tư có hạn/type/size/count. Chưa thử Drive thật; chỉ kiểm magic bytes, không phải trình quét virus."
+  },
+  {
+    "id": "F08",
+    "title": "Mất phản hồi, phục hồi thao tác",
+    "status": "LOCAL_PASS_WITH_LIMITS",
+    "evidence": "Network 13; Business B03; Admin AU03",
+    "limitation": "Lưu key/hash/capability; chưa chứng minh lưu qua reload trên HTTPS/thiết bị thật."
+  },
+  {
+    "id": "F09",
+    "title": "Preview, sao lưu, phục hồi",
+    "status": "LOCAL_PASS",
+    "evidence": "Tools 20; Business B07–B11",
+    "limitation": "Nguồn và nghiệp vụ tách riêng; phục hồi Sheets sang sổ mới, giao dịch tắt."
+  },
+  {
+    "id": "F10",
+    "title": "JSON chậm vẫn có danh mục",
+    "status": "LOCAL_PASS",
+    "evidence": "Browser fallback",
+    "limitation": "Dữ liệu nhúng hiển thị ngay, không dùng giá quá hạn chốt đơn."
+  },
+  {
+    "id": "F11",
+    "title": "Không báo xanh giả",
+    "status": "LOCAL_PASS_WITH_BLOCKERS",
+    "evidence": "Validation logs; native BLOCKED",
+    "limitation": "Giữ 108 ca lịch sử bị lỗi fixture; không cộng vào số đạt."
+  },
+  {
+    "id": "F12",
+    "title": "Tìm kiếm và lọc",
+    "status": "PARTIAL",
+    "evidence": "Browser; UI combined/search",
+    "limitation": "Kết hợp dòng/loại/dung lượng/màu/pin/giá. Tồn đã xác minh chỉ lấy từ nơi nhận khi được bật; chưa thử Google thật."
+  },
+  {
+    "id": "F13",
+    "title": "Ảnh, responsive, tiếp cận",
+    "status": "PARTIAL",
+    "evidence": "UI 98; Admin 18; browser fallback",
+    "limitation": "8 độ rộng, focus, vùng bấm chính. Chưa kiểm đầy đủ tương phản/WCAG/đọc màn hình/iPhone vật lý."
+  },
+  {
+    "id": "F14",
+    "title": "Nội dung và chính sách",
+    "status": "PARTIAL_OWNER_GATE",
+    "evidence": "Generated pages; config validation",
+    "limitation": "Không tự bịa địa chỉ/phí/bảo hành. Nội dung pháp lý và chính sách thương mại phải duyệt."
+  },
+  {
+    "id": "F15",
+    "title": "Quyền riêng tư",
+    "status": "PARTIAL",
+    "evidence": "Business B23–B25",
+    "limitation": "Ẩn danh xuyên bản ghi/journal và vô hiệu sao lưu quản lý. Xóa vĩnh viễn thùng rác, bản tải xuống và lịch sử Google cần quy trình chủ shop."
+  },
+  {
+    "id": "F16",
+    "title": "Trang sản phẩm tĩnh",
+    "status": "LOCAL_PASS",
+    "evidence": "10 pages; UI; public smoke",
+    "limitation": "Nguồn sinh thống nhất, nội dung trước JS không coi giá số là giá còn hạn; noindex mặc định."
+  },
+  {
+    "id": "F17",
+    "title": "Kho chiếc, giữ đơn",
+    "status": "LOCAL_PASS",
+    "evidence": "Backend 51; worker 2",
+    "limitation": "Khóa, journal, phục hồi; chưa kiểm đồng thời trên Google thật."
+  },
+  {
+    "id": "F18",
+    "title": "Tiền chênh lệch không thành đã trả",
+    "status": "LOCAL_PASS",
+    "evidence": "Payments F18-01…05",
+    "limitation": "Tách received/eligibleReceived, CASE riêng, cấm giao khi còn chênh lệch."
+  },
+  {
+    "id": "F19",
+    "title": "Hoàn đủ tiền giải phóng đúng kho",
+    "status": "LOCAL_PASS",
+    "evidence": "Payments F19; Financial P19; worker refunds 3",
+    "limitation": "Hoàn một phần giữ kho; đủ tiền đóng đúng đơn; không mở chiếc của đơn khác; phục hồi 8 điểm ghi."
+  },
+  {
+    "id": "F20",
+    "title": "Không thu cọc lần hai",
+    "status": "LOCAL_PASS",
+    "evidence": "Payments F20-01…03",
+    "limitation": "Số cọc còn thiếu theo revision; đủ cọc chỉ thanh toán dư còn lại; dùng lại hướng dẫn còn hiệu lực."
+  },
+  {
+    "id": "F21",
+    "title": "QR cũ và tiền đến muộn",
+    "status": "LOCAL_PASS",
+    "evidence": "Payments F21-01…06; Financial P22",
+    "limitation": "Kiểm snapshot/revision/bank/expiry. Tiền thật vẫn ghi, QR cũ chuyển kiểm tra. Có hoàn khoản dư sau giao máy."
+  }
+]

@@ -1,0 +1,491 @@
+{
+  "version": "OWNER-APPROVAL.FINAL-RECORDED.1",
+  "activation": {
+    "leads": false,
+    "orders": false,
+    "payments": false,
+    "COD": false,
+    "policiesApproved": false,
+    "liveAcceptance": false,
+    "commercialActivation": false
+  },
+  "group1": [],
+  "aiProposals": [
+    {
+      "id": "P01",
+      "decisionIds": [
+        "E04"
+      ],
+      "proposal": "Định nghĩa 500.000 đồng là lãi góp sau chi tiền mặt trực tiếp và allowance BH; báo riêng lãi kinh tế và thuế.",
+      "whyPending": "Chi phí, dự phòng phù hợp và thuế thực tế còn cần căn cứ; mục tiêu không là tiền lãi thực nhận.",
+      "safety": "D2 Dinh gia!E48; E49/E50/E52 tách thêm hao mòn/công/cố định/thuế.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi đồng ý dùng 500.000 đồng/chiếc làm mục tiêu lãi góp sau chi phí trực tiếp và khoản dự phòng bảo hành phù hợp.\n\nPhải hiển thị riêng lợi nhuận gộp, lãi góp, lãi kinh tế, thuế và lợi nhuận ròng khi đủ dữ liệu.\n\nKhông tự coi 500.000 đồng là tiền lãi thực nhận.\n\nKhông tự bán dưới hòa vốn.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 98,
+        "lineEnd": 104,
+        "quote": "Tôi đồng ý dùng 500.000 đồng/chiếc làm mục tiêu lãi góp sau chi phí trực tiếp và khoản dự phòng bảo hành phù hợp.\n\nPhải hiển thị riêng lợi nhuận gộp, lãi góp, lãi kinh tế, thuế và lợi nhuận ròng khi đủ dữ liệu.\n\nKhông tự coi 500.000 đồng là tiền lãi thực nhận.\n\nKhông tự bán dưới hòa vốn.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "targetVND": 500000,
+        "metric": "CONTRIBUTION_AFTER_DIRECT_COSTS_AND_WARRANTY_ALLOWANCE",
+        "separateMetrics": [
+          "grossProfit",
+          "contribution",
+          "economicProfit",
+          "tax",
+          "netProfitWhenKnown"
+        ],
+        "automaticallySellBelowBreakEven": false
+      },
+      "pendingScope": "Chi phí, dự phòng phù hợp và thuế thực tế còn cần căn cứ; mục tiêu không là tiền lãi thực nhận."
+    },
+    {
+      "id": "P02",
+      "decisionIds": [
+        "E06"
+      ],
+      "proposal": "200.000 đồng khi đủ xác nhận giữ chiếc; chỉ đề nghị300.000 khi có thêm chi phí/quyền giữ được chứng minh và khách biết trước; không theo ngưỡng giá máy tự đặt.",
+      "whyPending": "Xác minh đúng chiếc/quyền giữ/hạn giá/lịch; chưa đặt thời hạn cố định hoặc ngưỡng giá máy.",
+      "safety": "Không nâng tiền khách để bù vốn; không lấy mức kho làm mức khách.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi chọn khoảng 200.000–300.000 đồng.\n\nƯu tiên mức 200.000 đồng khi đủ điều kiện giữ đúng chiếc.\n\nMức 300.000 đồng chỉ áp dụng khi có căn cứ phù hợp và khách được thông báo trước.\n\nThời hạn giữ máy phải phù hợp quyền giữ thực tế của nguồn, hiệu lực báo giá và lịch đã xác nhận.\n\nKhông tự nâng mức trả trước để bù thiếu vốn.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 108,
+        "lineEnd": 116,
+        "quote": "Tôi chọn khoảng 200.000–300.000 đồng.\n\nƯu tiên mức 200.000 đồng khi đủ điều kiện giữ đúng chiếc.\n\nMức 300.000 đồng chỉ áp dụng khi có căn cứ phù hợp và khách được thông báo trước.\n\nThời hạn giữ máy phải phù hợp quyền giữ thực tế của nguồn, hiệu lực báo giá và lịch đã xác nhận.\n\nKhông tự nâng mức trả trước để bù thiếu vốn.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "rangeVND": [
+          200000,
+          300000
+        ],
+        "preferredVND": 200000,
+        "exceptionVND": 300000,
+        "exceptionRule": "JUSTIFIED_AND_CUSTOMER_INFORMED_BEFORE_CONFIRMATION",
+        "holdExpiry": "MIN_SOURCE_HOLD_QUOTE_VALIDITY_CONFIRMED_APPOINTMENT",
+        "increaseToCoverCapitalShortfall": false
+      },
+      "pendingScope": "Xác minh đúng chiếc/quyền giữ/hạn giá/lịch; chưa đặt thời hạn cố định hoặc ngưỡng giá máy."
+    },
+    {
+      "id": "P03",
+      "decisionIds": [
+        "E06",
+        "E08"
+      ],
+      "proposal": "Khoản trả trước trừ vào giá; đề xuất hoàn khi không giao/sai mô tả và cơ chế hủy trước giao kiểu PA-A, kể cả sau nhập; điều kiện tự nguyện cần duyệt.",
+      "whyPending": "Hoàn thiện điều khoản, kiểm pháp lý và năng lực hoàn trước áp dụng; không đánh dấu toàn bộ PA-A cũ đã duyệt.",
+      "safety": "Quyền bắt buộc ưu tiên; nghĩa vụ hoàn không chờ bán lại.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi đồng ý về nguyên tắc sử dụng khoản trả trước được cấn vào giá máy.\n\nƯu tiên cơ chế hoàn khoản trả trước khi đơn bị hủy trước bàn giao, kể cả trường hợp shop đã nhập máy.\n\nNếu máy đã nhập, shop xử lý hàng tồn và đăng bán lại theo quy trình.\n\nKhông tự áp dụng mất cọc hoặc giữ tiền khách để bù tổn thất của shop.\n\nKhông trì hoãn nghĩa vụ hoàn tiền đến khi bán được máy.\n\nPhải hoàn thiện điều khoản và kiểm tra pháp lý trước khi áp dụng.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 120,
+        "lineEnd": 130,
+        "quote": "Tôi đồng ý về nguyên tắc sử dụng khoản trả trước được cấn vào giá máy.\n\nƯu tiên cơ chế hoàn khoản trả trước khi đơn bị hủy trước bàn giao, kể cả trường hợp shop đã nhập máy.\n\nNếu máy đã nhập, shop xử lý hàng tồn và đăng bán lại theo quy trình.\n\nKhông tự áp dụng mất cọc hoặc giữ tiền khách để bù tổn thất của shop.\n\nKhông trì hoãn nghĩa vụ hoàn tiền đến khi bán được máy.\n\nPhải hoàn thiện điều khoản và kiểm tra pháp lý trước khi áp dụng.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "nature": "ADVANCE_APPLIED_TO_PRICE",
+        "preHandoverCancellationRefundPrinciple": true,
+        "includesAlreadyProcured": true,
+        "automaticForfeiture": false,
+        "refundWaitsForResale": false,
+        "inventoryLossChargedToCustomer": false,
+        "termsLegalReviewRequired": true
+      },
+      "pendingScope": "Hoàn thiện điều khoản, kiểm pháp lý và năng lực hoàn trước áp dụng; không đánh dấu toàn bộ PA-A cũ đã duyệt."
+    },
+    {
+      "id": "P04",
+      "decisionIds": [
+        "E07"
+      ],
+      "proposal": "Phạm vi6 tháng theo ma trận linh kiện trong WARRANTY-POLICY-APPROVAL.md, chứng cứ sửa/đổi/hoàn và vận chuyển.",
+      "whyPending": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt.",
+      "safety": "Không tự đổi thành30ngày hoặc gọi toàn bộ linh kiện đã duyệt.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Giữ nguyên mục tiêu bảo hành 6 tháng lịch và ưu tiên đổi lỗi trong 7 ngày.\n\nTôi đồng ý nguyên tắc xây dựng chính sách rõ ràng theo từng cụm linh kiện và tình trạng thực tế.\n\nChưa phê duyệt toàn bộ phạm vi bảo hành linh kiện hoặc các điều khoản loại trừ khi chưa có căn cứ.\n\nCần xác nhận chính sách kho, đối tác sửa chữa, chi phí, khả năng đổi máy, hoàn tiền và quỹ dự phòng.\n\nKhông tự thay thời hạn 6 tháng thành 30 ngày.\n\nKhông tự công bố bảo hành 6 tháng đang có hiệu lực.\n\nGiữ trạng thái chờ năng lực thực hiện cho đến khi có bằng chứng.",
+      "status": "OWNER_APPROVED_PARTIAL_SCOPE_PENDING_CAPABILITY",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 134,
+        "lineEnd": 146,
+        "quote": "Giữ nguyên mục tiêu bảo hành 6 tháng lịch và ưu tiên đổi lỗi trong 7 ngày.\n\nTôi đồng ý nguyên tắc xây dựng chính sách rõ ràng theo từng cụm linh kiện và tình trạng thực tế.\n\nChưa phê duyệt toàn bộ phạm vi bảo hành linh kiện hoặc các điều khoản loại trừ khi chưa có căn cứ.\n\nCần xác nhận chính sách kho, đối tác sửa chữa, chi phí, khả năng đổi máy, hoàn tiền và quỹ dự phòng.\n\nKhông tự thay thời hạn 6 tháng thành 30 ngày.\n\nKhông tự công bố bảo hành 6 tháng đang có hiệu lực.\n\nGiữ trạng thái chờ năng lực thực hiện cho đến khi có bằng chứng.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "termCalendarMonths": 6,
+        "earlyFaultPriorityDays": 7,
+        "perComponentPolicyPrinciple": true,
+        "componentScopeApproved": false,
+        "exclusionsApproved": false,
+        "capability": "PENDING_CAPABILITY"
+      },
+      "pendingScope": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt."
+    },
+    {
+      "id": "P05",
+      "decisionIds": [
+        "E10"
+      ],
+      "proposal": "Đúng10km thuộc nhóm tham khảo GrabExpress từ10km trở lên; mốc công cộng ngoài khu lưu trú do chủ shop khảo sát, chưa chọn địa chỉ.",
+      "whyPending": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm.",
+      "safety": "Đúng10 hiện UNKNOWN; không thu phí đến khi được duyệt.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi đồng ý nguyên tắc:\n\n- Dưới 10km: miễn phí giao hàng.\n- Từ 10km trở lên: báo phí dựa trên giá GrabExpress tại thời điểm xác nhận.\n\nSử dụng quãng đường theo tuyến thực tế.\n\nMốc công cộng dùng để tính khoảng cách cần được xác nhận sau, không bịa địa chỉ.\n\nKhông công bố KTX là cửa hàng.\n\nPhí chưa xác định phải là UNKNOWN.\n\nKhông tự thu thêm phí sau khi khách đã xác nhận tổng tiền.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 150,
+        "lineEnd": 163,
+        "quote": "Tôi đồng ý nguyên tắc:\n\n- Dưới 10km: miễn phí giao hàng.\n- Từ 10km trở lên: báo phí dựa trên giá GrabExpress tại thời điểm xác nhận.\n\nSử dụng quãng đường theo tuyến thực tế.\n\nMốc công cộng dùng để tính khoảng cách cần được xác nhận sau, không bịa địa chỉ.\n\nKhông công bố KTX là cửa hàng.\n\nPhí chưa xác định phải là UNKNOWN.\n\nKhông tự thu thêm phí sau khi khách đã xác nhận tổng tiền.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "routeMethod": "ACTUAL_ROAD_ROUTE",
+        "freeBelowKm": 10,
+        "customerFeeBelowVND": 0,
+        "quoteFromKmInclusive": 10,
+        "quoteReference": "GrabExpress_AT_CONFIRMATION",
+        "publicOrigin": null,
+        "unknownFee": null,
+        "postConsentSurchargeAllowed": false
+      },
+      "pendingScope": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm."
+    },
+    {
+      "id": "P06",
+      "decisionIds": [
+        "E05"
+      ],
+      "proposal": "Quỹ2m là nguyện vọng, thêm phần đệm theo nghĩa vụ không trùng; khoản vay cần thỏa thuận và stress hủy trước nhập.",
+      "whyPending": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng.",
+      "safety": "Không mặc định tăng quỹ hoặc gia đình đồng ý.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi giữ mức dự phòng mong muốn là 2 triệu đồng.\n\nTôi đồng ý bổ sung cơ chế kiểm tra nghĩa vụ thực tế và phần dự phòng cần thiết trước mỗi giao dịch.\n\nKhông coi 2 triệu là mức dự phòng chắc chắn an toàn.\n\nChỉ ghi nhận khoản vay khi thực sự được xác nhận và đã nhận tiền.\n\nQuản lý riêng số dư nợ, điều kiện và thời hạn hoàn trả.\n\nBảo toàn công thức vốn có dấu D-F01.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 167,
+        "lineEnd": 177,
+        "quote": "Tôi giữ mức dự phòng mong muốn là 2 triệu đồng.\n\nTôi đồng ý bổ sung cơ chế kiểm tra nghĩa vụ thực tế và phần dự phòng cần thiết trước mỗi giao dịch.\n\nKhông coi 2 triệu là mức dự phòng chắc chắn an toàn.\n\nChỉ ghi nhận khoản vay khi thực sự được xác nhận và đã nhận tiền.\n\nQuản lý riêng số dư nợ, điều kiện và thời hạn hoàn trả.\n\nBảo toàn công thức vốn có dấu D-F01.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "desiredReserveVND": 2000000,
+        "adequacyApproved": false,
+        "obligationBasedReviewBeforeEachTrade": true,
+        "familyLoanRecognizedOnlyConfirmedAndReceived": true,
+        "separateDebtBalanceTermsDueDates": true,
+        "preserveSignedFreeCash": true
+      },
+      "pendingScope": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng."
+    },
+    {
+      "id": "P07",
+      "decisionIds": [
+        "E08"
+      ],
+      "proposal": "Đổi tự nguyện theo giá hiện tại đã kiểm, không đổi ngang bắt buộc; ưu tiên trade-in có đầu ra xác nhận, chưa có đối tác thì chưa giao dịch.",
+      "whyPending": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt.",
+      "safety": "Không áp khấu hao/giới hạn chính thức do AI đặt.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi đồng ý hỗ trợ đổi máy theo nhu cầu khách hàng trên cơ sở kiểm tra lại tình trạng, định giá và thỏa thuận chênh lệch.\n\nKhông mặc định đổi ngang hoặc hoàn tiền vô điều kiện ngoài quyền lợi bắt buộc.\n\nTôi muốn có chức năng thu cũ đổi mới ngay từ đầu.\n\nƯu tiên có đầu ra hoặc đối tác thu mua được xác nhận.\n\nNếu shop tự thu, phải kiểm tra đầy đủ vốn và khả năng chịu tồn.\n\nKhông tự kích hoạt khi chưa đủ điều kiện.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 181,
+        "lineEnd": 191,
+        "quote": "Tôi đồng ý hỗ trợ đổi máy theo nhu cầu khách hàng trên cơ sở kiểm tra lại tình trạng, định giá và thỏa thuận chênh lệch.\n\nKhông mặc định đổi ngang hoặc hoàn tiền vô điều kiện ngoài quyền lợi bắt buộc.\n\nTôi muốn có chức năng thu cũ đổi mới ngay từ đầu.\n\nƯu tiên có đầu ra hoặc đối tác thu mua được xác nhận.\n\nNếu shop tự thu, phải kiểm tra đầy đủ vốn và khả năng chịu tồn.\n\nKhông tự kích hoạt khi chưa đủ điều kiện.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "voluntaryExchange": "INSPECTION_VALUATION_AGREED_DIFFERENCE",
+        "equalExchangeDefault": false,
+        "unconditionalVoluntaryRefund": false,
+        "tradeInInLaunchScope": true,
+        "priority": "CONFIRMED_OUTLET_OR_BUYBACK_PARTNER",
+        "selfPurchaseRequiresCapitalAndHoldingRiskCheck": true,
+        "activation": false
+      },
+      "pendingScope": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt."
+    },
+    {
+      "id": "P08",
+      "decisionIds": [
+        "E11",
+        "E13"
+      ],
+      "proposal": "COD theo khả năng tiền mặt trong toàn chu kỳ; ưu tiên nội dung tự nhiên, ads0/300k/500k/1m chỉ giả định.",
+      "whyPending": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "safety": "PhíCOD khách chịu không là quyền dùng CODmọi đơn.",
+      "informationClass": "OWNER_SELECTED_PENDING_CONDITIONS",
+      "ownerResponse": "Tôi đồng ý khách chịu phí COD đã được báo trước.\n\nChỉ thực hiện COD khi đủ vốn, xác nhận hãng vận chuyển và các điều kiện bồi thường, hoàn hàng.\n\nKhông tự mặc định COD toàn bộ cho mọi đơn.\n\nNgân sách marketing tùy tình hình kinh doanh.\n\nƯu tiên TikTok, Zalo, Facebook và các kênh phù hợp; tập trung nội dung tự nhiên, quay mặt, quay máy, tư vấn và livestream.\n\nKhông tự đặt ngân sách quảng cáo cố định.",
+      "status": "OWNER_APPROVED_PRINCIPLE_PENDING_GATES",
+      "effectiveAt": null,
+      "source": {
+        "sourceId": "OWNER-20261205-FINAL-DESIGN",
+        "file": "sources/OWNER-FINAL-APPROVAL-VERBATIM.txt",
+        "lineStart": 195,
+        "lineEnd": 205,
+        "quote": "Tôi đồng ý khách chịu phí COD đã được báo trước.\n\nChỉ thực hiện COD khi đủ vốn, xác nhận hãng vận chuyển và các điều kiện bồi thường, hoàn hàng.\n\nKhông tự mặc định COD toàn bộ cho mọi đơn.\n\nNgân sách marketing tùy tình hình kinh doanh.\n\nƯu tiên TikTok, Zalo, Facebook và các kênh phù hợp; tập trung nội dung tự nhiên, quay mặt, quay máy, tư vấn và livestream.\n\nKhông tự đặt ngân sách quảng cáo cố định.",
+        "requestSha256": "9d5f76a1887cacdfbf0b4a25b00ac23ac65795f7d3d57909b24763495c483949"
+      },
+      "agreedValue": {
+        "codFeePayer": "CUSTOMER_PRE_DISCLOSED",
+        "codRequires": [
+          "CAPITAL",
+          "CARRIER_ACCEPTANCE",
+          "COMPENSATION",
+          "RETURNS"
+        ],
+        "fullCODAllOrders": false,
+        "marketingBudgetVND": null,
+        "marketingChannels": [
+          "TikTok",
+          "Zalo",
+          "Facebook",
+          "other_permitted"
+        ],
+        "contentPriority": [
+          "organic",
+          "face",
+          "products",
+          "consultation",
+          "livestream"
+        ],
+        "automaticFixedAdBudget": false
+      },
+      "pendingScope": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể."
+    }
+  ],
+  "externalEvidence": [
+    "Supplier terms",
+    "Repair capacity",
+    "Cash reconciliation",
+    "Loan agreement/receipt",
+    "Carrier service acceptance",
+    "Legal readiness",
+    "A16/A07 and live tests"
+  ],
+  "productionImportAllowed": false,
+  "recordConditions": [
+    {
+      "decisionId": "E03-PRODUCT",
+      "conditions": "Đúng chiếc/nguồn/chứng từ; không xóa sản phẩm ngoài phân khúc.",
+      "effective": false
+    },
+    {
+      "decisionId": "E03-SOURCES",
+      "conditions": "Xác minh chủ thể/nguồn/chiếc/chứng từ/bao test/BH/hoàn/giữ; không liên hệ thay.",
+      "effective": false
+    },
+    {
+      "decisionId": "E04-POSITION",
+      "conditions": "So sánh tương đương; không giảm dưới hòa vốn tự động.",
+      "effective": false
+    },
+    {
+      "decisionId": "E04-TARGET",
+      "conditions": "Chi phí, dự phòng phù hợp và thuế thực tế còn cần căn cứ; mục tiêu không là tiền lãi thực nhận.",
+      "effective": false
+    },
+    {
+      "decisionId": "E05-CAPITAL",
+      "conditions": "Đối soát snapshot; không lấy20m/17.5m làm cash thật.",
+      "effective": false
+    },
+    {
+      "decisionId": "E05-RESERVE",
+      "conditions": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng.",
+      "effective": false
+    },
+    {
+      "decisionId": "E05-FAMILY",
+      "conditions": "Cash/đủ quỹ/khoản vay thực nhận/thời hạn trả chưa có bằng chứng.",
+      "effective": false
+    },
+    {
+      "decisionId": "E06-CUSTOMER-ADVANCE",
+      "conditions": "Xác minh đúng chiếc/quyền giữ/hạn giá/lịch; chưa đặt thời hạn cố định hoặc ngưỡng giá máy.",
+      "effective": false
+    },
+    {
+      "decisionId": "E08-CANCEL-RESALE",
+      "conditions": "Hoàn thiện điều khoản, kiểm pháp lý và năng lực hoàn trước áp dụng; không đánh dấu toàn bộ PA-A cũ đã duyệt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E07-TERM",
+      "conditions": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E07-CAPABILITY",
+      "conditions": "Tìm và kiểm năng lực/giá/thời gian/đổi hoàn; owner không gửi giấy tờ cho AI.",
+      "effective": false
+    },
+    {
+      "decisionId": "E08-EARLY-FAULT",
+      "conditions": "Kho/sửa/chi phí/đổi/hoàn/quỹ/pháp lý và phạm vi chi tiết chưa duyệt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E08-VOLUNTARY",
+      "conditions": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E08-TRADEIN",
+      "conditions": "Chưa có đối tác/đầu ra; tự thu phải đủ vốn/chịu tồn; không tự kích hoạt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E09-VEHICLE",
+      "conditions": "Chỉ ghi model; chi phí/đời xe thực tế chưa biết.",
+      "effective": false
+    },
+    {
+      "decisionId": "E09-AREA",
+      "conditions": "Định tuyến từng đơn; không công bố nơi ở thành cửa hàng/trụ sở.",
+      "effective": false
+    },
+    {
+      "decisionId": "E10-FREE",
+      "conditions": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm.",
+      "effective": false
+    },
+    {
+      "decisionId": "E10-REFERENCE",
+      "conditions": "Mốc công cộng chưa xác nhận; phí thực tế UNKNOWN; chi phí shop/khả năng từng tuyến phải kiểm.",
+      "effective": false
+    },
+    {
+      "decisionId": "E09-PAY-AFTER-CHECK",
+      "conditions": "E-C24 cần tách chuẩn bị/vận chuyển/kiểm khỏi fulfill; không PAID giả.",
+      "effective": false
+    },
+    {
+      "decisionId": "E11-CARRIERS",
+      "conditions": "Xác minh đúng gói/tuyến/iPhone/pin/giá trị/chứng từ.",
+      "effective": false
+    },
+    {
+      "decisionId": "E11-COD-FEE",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "effective": false
+    },
+    {
+      "decisionId": "E03-BARE",
+      "conditions": "Công bố đúng bộ nhận; ảnh không gây hiểu nhầm.",
+      "effective": false
+    },
+    {
+      "decisionId": "E12-FLEX",
+      "conditions": "Chỉ hiển thị trạng thái được xác nhận còn hạn; không trực tiếp24/7.",
+      "effective": false
+    },
+    {
+      "decisionId": "E12-FOLLOWUP",
+      "conditions": "Nhắc việc trong CRM; gửi phù hợp ngữ cảnh/quyền, không ép đánh giá.",
+      "effective": false
+    },
+    {
+      "decisionId": "E13-CHANNELS",
+      "conditions": "Kiểm quy định từng kênh; một chiếc/một nguồn giá/trạng thái.",
+      "effective": false
+    },
+    {
+      "decisionId": "E13-BUDGET",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "effective": false
+    },
+    {
+      "decisionId": "E13-CONTENT",
+      "conditions": "Chưa có hạn mức/gói COD/bồi thường/hoàn được xác nhận, chưa có ngân sách quảng cáo cụ thể.",
+      "effective": false
+    },
+    {
+      "decisionId": "E14-LEGAL",
+      "conditions": "Chủ shop tự làm qua cơ quan/kênh chính thức; AI chỉ checklist.",
+      "effective": false
+    },
+    {
+      "decisionId": "E15-ECOMMERCE",
+      "conditions": "Bảo toàn mua/thu cũ/trả/tra cứu; đủ gate từng tính năng; không hạ cấp về danh thiếp.",
+      "effective": false
+    },
+    {
+      "decisionId": "E01-COLOR",
+      "conditions": "Nghiệm thu ứng dụng/tương phản; quyền công bố riêng.",
+      "effective": false
+    },
+    {
+      "decisionId": "E01-TYPE",
+      "conditions": "Kiểm dấu tiếng Việt và trình chủ shop duyệt font tiêu đề trước khi chốt.",
+      "effective": false
+    },
+    {
+      "decisionId": "E01-SLOGAN",
+      "conditions": "Không thêm vào mọi favicon/khung nhỏ; công bố thương mại là bước riêng.",
+      "effective": false
+    },
+    {
+      "decisionId": "E01-STYLE",
+      "conditions": "Chưa triển khai website; giữ logo01 từ Brand Kit.",
+      "effective": false
+    },
+    {
+      "decisionId": "E02",
+      "conditions": "Từng đơn đủ vốn có dấu, nguồn và quyền lợi; vay phải được đồng ý/thực nhận/có khả năng trả.",
+      "effective": false
+    },
+    {
+      "decisionId": "DESIGN-LOCK",
+      "conditions": "Logo gốc thắng logo minh họa; mã màu chữ chủ shop thắng mã màu in trong ảnh; tiêu đề Playfair chưa chốt.",
+      "effective": false
+    }
+  ],
+  "group1Followups": [
+    {
+      "id": "HEADLINE-FONT",
+      "status": "PENDING_OWNER_AFTER_PROOF",
+      "value": "Playfair Display candidate"
+    },
+    {
+      "id": "BRAND-APPLICATIONS",
+      "status": "PENDING_ACCEPTANCE",
+      "value": "Keep original CT shapes/colors; no global recolor"
+    },
+    {
+      "id": "TRADEMARK",
+      "status": "OWNER_ACTION_REQUIRED",
+      "value": null
+    }
+  ],
+  "finalRecordingComplete": true,
+  "commercialApprovalComplete": false
+}

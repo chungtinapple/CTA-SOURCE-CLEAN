@@ -1,0 +1,18 @@
+/* CHUNG TÍN APPLE 2.0 — incremental mobile-first refinement. */
+:root{--text-muted:#d0c5c5;--gold-light:#ecd698;scroll-behavior:smooth}
+body{font-size:15px;line-height:1.55;background:#141213;overflow-x:clip}
+button,a,select,input{touch-action:manipulation}button,[role=button],select,input:not([type=checkbox]):not([type=radio]){min-height:44px}button,[role=button]{min-width:44px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #f2d680;outline-offset:3px}
+.ct-container{max-width:1200px}.ct-hero-section,.ct-mid-promo-banner,.p4-installment-card,.p4-installment-card~.sub-label{display:none!important}
+.ct-v2-nav{display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 18px}.ct-v2-nav a{display:flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #504346;border-radius:8px;color:#f7e5bc;font-size:14px}
+.ct-v2-hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px;border-radius:20px;background:#211b1d;padding:40px;margin-bottom:18px;border:1px solid #4b353b}
+.ct-eyebrow{font-size:12px;letter-spacing:2px;color:#e2c78c}.ct-v2-hero h1{font-size:clamp(30px,4.5vw,52px);line-height:1.14;letter-spacing:-1.5px;color:#fff;margin:15px 0 18px}.ct-v2-hero p{font-size:16px;color:#dfd5d7;max-width:540px}
+.ct-v2-hero img{width:100%;height:auto;border-radius:14px;background:#f6f3ef}.ct-v2-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:25px}.ct-v2-actions a{min-height:46px;padding:12px 16px;border-radius:9px;color:#f4dda3}.ct-v2-actions .ct-primary{background:#e8cd8c;color:#251a13;font-weight:700}.ct-v2-hero .ct-caption{font-size:12px;color:#c7b9bb;margin-top:22px}
+.ct-safe-notice{padding:14px 18px;border-left:3px solid #d1b36c;border-radius:5px;background:#282123;color:#e8d8bc;font-size:13px;margin:12px 0 22px}
+.ct-link-button{display:flex;min-height:46px;align-items:center;justify-content:center;padding:10px;background:#33262a;border:1px solid #b99f6c;border-radius:9px;color:#f1dca7}
+.ct-backend-entry{padding:16px;background:#252023;border:1px solid #796145;border-radius:12px;margin:16px 0;display:grid;gap:12px}.ct-backend-entry label{font-size:14px}.ct-backend-entry input{display:block;width:100%;box-sizing:border-box;padding:10px;border:1px solid #6f6265;background:#161315;color:#fff;border-radius:7px}.ct-backend-entry small{line-height:1.55;color:#cbbcbf}.ct-backend-entry button{width:100%}
+.ct-skip{position:absolute;left:12px;top:-100px;background:white;color:black;z-index:9999;padding:12px}.ct-skip:focus{top:8px}
+.ct-header-meta-item,#header-location-trigger{display:none!important}.live-search-item{min-height:54px}.ct-thumb,.ct-thumb-img{object-fit:contain}.p4-product-card,.card{box-shadow:none!important}.wizard-color-pill,.p4-detail-color-btn,.p4-inst-tenor-pill{min-height:44px!important}
+.ct-hero-dot{width:44px!important;height:44px!important}.ct-sticky-quote-bar{z-index:40}small{line-height:1.5}.ct-floating-contact{bottom:90px!important}
+@media(max-width:767px){.ct-v2-hero{grid-template-columns:1fr;padding:24px 20px;gap:22px}.ct-v2-hero img{max-width:300px;justify-self:center;max-height:215px;object-fit:contain}.ct-v2-hero p{font-size:14px}.ct-v2-nav{gap:5px}.ct-v2-nav a{padding:8px 10px;font-size:13px}.ct-v2-actions{gap:6px}.ct-v2-hero .ct-caption{margin-top:15px}.ct-container{padding-left:12px;padding-right:12px}.live-search-dropdown{max-height:55vh;overflow:auto}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

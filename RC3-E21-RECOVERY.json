@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0-rc.3.e2.1",
+  "status": "LOCAL_TESTED_PENDING_OWNER_DESIGN_AUDIT",
+  "latestCompletedAttempt": "final-e21-3",
+  "sourceFingerprint": "27d4e4847150ba20e38d8e0a4f53aa5e070ba3812b1c9c05a3b6b7340c5be425",
+  "sourceZip": "CT-RC3-E2.1-SOURCE.zip",
+  "sourceZipSha256": "Recorded outside ZIP in CT-RC3-E2.1-VERIFY.json to avoid self-reference",
+  "next": "Owner download, aesthetic review and independent audit; E3 not begun",
+  "pendingTypography": true,
+  "commercialActivation": false
+}

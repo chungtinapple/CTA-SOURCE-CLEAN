@@ -1,0 +1,2850 @@
+{
+  "schemaVersion": 1,
+  "scope": "DISPLAY_DERIVATIVES_NOT_NEW_PHOTOGRAPHY",
+  "images": {
+    "images/colors/iphone-11-pro-max/gold.webp": {
+      "source": "images/colors/iphone-11-pro-max/gold.webp",
+      "sourceSha256": "7c46aefb79ec971b07447d63c782d2a1befa233bc0fce29190e64a16dac835d9",
+      "display": "assets/bplus-display/colors/iphone-11-pro-max/gold.webp",
+      "sha256": "178383f67f9cfb73cc0b0144055e39203cd2c424599890c9e4abf27880470829",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 369,
+      "height": 503,
+      "cropBox": [
+        215,
+        71,
+        584,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro-max/midnightgreen.webp": {
+      "source": "images/colors/iphone-11-pro-max/midnightgreen.webp",
+      "sourceSha256": "56460de7eadcb79321a41b3d56e80cd70c9842250c7aaf762295ccfe30fba28d",
+      "display": "assets/bplus-display/colors/iphone-11-pro-max/midnightgreen.webp",
+      "sha256": "c3c467652d27a9b2a450ec1a47c1631398bbc5648893f16fd00912ec5e80ba87",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 370,
+      "height": 503,
+      "cropBox": [
+        214,
+        70,
+        584,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro-max/silver.webp": {
+      "source": "images/colors/iphone-11-pro-max/silver.webp",
+      "sourceSha256": "651dd90c0dd145a6f8012f9825d6f839a07e7f6ff4430029a014c2a3a5ec17e6",
+      "display": "assets/bplus-display/colors/iphone-11-pro-max/silver.webp",
+      "sha256": "73e7d2acc5b85a1361ea85c25ba230df7f35fc98e32041a94e6b73f6a8f5e59f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 369,
+      "height": 502,
+      "cropBox": [
+        215,
+        71,
+        584,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro-max/spacegrey.webp": {
+      "source": "images/colors/iphone-11-pro-max/spacegrey.webp",
+      "sourceSha256": "3ae4b97987cfaaf9f164ed317bd18bb95eed0470acb5de6348bcf31f7f56edd6",
+      "display": "assets/bplus-display/colors/iphone-11-pro-max/spacegrey.webp",
+      "sha256": "d5d86ff2c86fa838196054f5735b9f657ad331ae30570feb4ae2679972741b22",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 370,
+      "height": 502,
+      "cropBox": [
+        214,
+        71,
+        584,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro/gold.webp": {
+      "source": "images/colors/iphone-11-pro/gold.webp",
+      "sourceSha256": "bae4fbaa92e7b380f429ca8ebfa27aace897100df2d98ec7bfe8eef67553d718",
+      "display": "assets/bplus-display/colors/iphone-11-pro/gold.webp",
+      "sha256": "f3fe9c3244632b450443aae3d238d3f3e5549c109a1fa93ca277c9c9b9358d47",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 348,
+      "height": 460,
+      "cropBox": [
+        225,
+        114,
+        573,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro/midnightgreen.webp": {
+      "source": "images/colors/iphone-11-pro/midnightgreen.webp",
+      "sourceSha256": "e042c26bff333c9b9821625ecf725873e58e297e52e75a95396486d367267a48",
+      "display": "assets/bplus-display/colors/iphone-11-pro/midnightgreen.webp",
+      "sha256": "081fc07c63ee84fff08efeb205f4a6c3029d4e2ac858ab31930f137486a89ee8",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 348,
+      "height": 459,
+      "cropBox": [
+        225,
+        114,
+        573,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro/silver.webp": {
+      "source": "images/colors/iphone-11-pro/silver.webp",
+      "sourceSha256": "d8158d4f58ed5602063d808caef2bb0fd3b6d968d0e345b2724347b63290120f",
+      "display": "assets/bplus-display/colors/iphone-11-pro/silver.webp",
+      "sha256": "2b817ab257b11506aa3c9309751f49cba34f64f313c11d6ff60f745f30cdf83f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 348,
+      "height": 459,
+      "cropBox": [
+        225,
+        114,
+        573,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11-pro/spacegrey.webp": {
+      "source": "images/colors/iphone-11-pro/spacegrey.webp",
+      "sourceSha256": "fe1fa337650f957cbefe911bc39bc0416cf4ad2439ba8be0f92c3ef541dca5f0",
+      "display": "assets/bplus-display/colors/iphone-11-pro/spacegrey.webp",
+      "sha256": "dc81c3fc55c4b39471ec7212fc60b45977ed500e123167e354b361e0b35206a7",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 348,
+      "height": 459,
+      "cropBox": [
+        225,
+        114,
+        573,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/black.webp": {
+      "source": "images/colors/iphone-11/black.webp",
+      "sourceSha256": "dfe5c5f390bef96d652dafd21c50ef322b1f79a3eea75e5af26944e1d333062b",
+      "display": "assets/bplus-display/colors/iphone-11/black.webp",
+      "sha256": "0c49851d32c3b90f9e5f87441f72d4c1e09da8d53030699f649e9e75f5ff5d14",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 482,
+      "cropBox": [
+        221,
+        92,
+        578,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/green.webp": {
+      "source": "images/colors/iphone-11/green.webp",
+      "sourceSha256": "02045d04479c2d50703298dd686ca323a052a37ae6cd9820391beea73db4a5e4",
+      "display": "assets/bplus-display/colors/iphone-11/green.webp",
+      "sha256": "2cc78b3fd99d9641e1223b65ea0a37c6c3a3dc49bc7d53bade9c0a0797b65309",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 481,
+      "cropBox": [
+        221,
+        92,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/purple.webp": {
+      "source": "images/colors/iphone-11/purple.webp",
+      "sourceSha256": "aab8d615b0d3c34382a5beff173b784736166cce54f4b2d73bc72a5dba639402",
+      "display": "assets/bplus-display/colors/iphone-11/purple.webp",
+      "sha256": "1679563ed747e9e934c85dcdbfc7ba65295985fcf5afb70362ea41d176647c9a",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 481,
+      "cropBox": [
+        221,
+        92,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/red.webp": {
+      "source": "images/colors/iphone-11/red.webp",
+      "sourceSha256": "dfc12c45b2fb9539594858516e9627824346271a5bffef65d52bf440ca7c2746",
+      "display": "assets/bplus-display/colors/iphone-11/red.webp",
+      "sha256": "d8efc0a22ed6cab515b01991e72d698160e28ce5016fd662a60bd1bc50dfefbe",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 482,
+      "cropBox": [
+        221,
+        92,
+        578,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/white.webp": {
+      "source": "images/colors/iphone-11/white.webp",
+      "sourceSha256": "634b1916ddb8e7e8337af760383d3a90122d6febd444e540c6a82c4457164a51",
+      "display": "assets/bplus-display/colors/iphone-11/white.webp",
+      "sha256": "704e34436fbbaaab8bca6b81752220628a7b51eba1875861c388fe0b5a2640bc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 481,
+      "cropBox": [
+        221,
+        92,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-11/yellow.webp": {
+      "source": "images/colors/iphone-11/yellow.webp",
+      "sourceSha256": "4eb60e069f9bf4d6f0b9ed59996a3dcb1cb624ac34c5d46ac7730cbecf6d4e61",
+      "display": "assets/bplus-display/colors/iphone-11/yellow.webp",
+      "sha256": "c407fe0dd11ee27004a3ab09b7550e6bd9c9abf1df6d7b764a81fcfbc051c4e4",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 481,
+      "cropBox": [
+        221,
+        92,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/black.webp": {
+      "source": "images/colors/iphone-12-mini/black.webp",
+      "sourceSha256": "32af353a8f9ac9884e69fd2ab73f8b56fcddb0d04718d3be34f2056c03b8418e",
+      "display": "assets/bplus-display/colors/iphone-12-mini/black.webp",
+      "sha256": "a6feb013cd637e362df56df03afd9d5ac31199bcd4130defeedbfabfcbad2b04",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 233,
+      "height": 300,
+      "cropBox": [
+        37,
+        80,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/blue.webp": {
+      "source": "images/colors/iphone-12-mini/blue.webp",
+      "sourceSha256": "2c63bf65f57f1ac0877c18c5135cba9c55d71110cd8d06ab5614050c813cd15b",
+      "display": "assets/bplus-display/colors/iphone-12-mini/blue.webp",
+      "sha256": "59ca755d2b631d2bcc55276f90591a2cc654184a1cb372ec0e167e78bdf38227",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 233,
+      "height": 300,
+      "cropBox": [
+        37,
+        80,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/green.webp": {
+      "source": "images/colors/iphone-12-mini/green.webp",
+      "sourceSha256": "7ce646c530be691b2f319a0d78cbb16088576cd5119d88045e80b2d15183633f",
+      "display": "assets/bplus-display/colors/iphone-12-mini/green.webp",
+      "sha256": "201c78a5f3d899e9cadd3c0f89f45e0937131b440a468aa566fff0f9ede94d2c",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 234,
+      "height": 300,
+      "cropBox": [
+        36,
+        80,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/purple.webp": {
+      "source": "images/colors/iphone-12-mini/purple.webp",
+      "sourceSha256": "31fca5c525df50a472ee3f08ac4d09d2fd502bf19ec7b88f5e47af4214d6017a",
+      "display": "assets/bplus-display/colors/iphone-12-mini/purple.webp",
+      "sha256": "dd472e6a970151d5799c55a75b32f056e3a8838812da1690c38e9ec53c173561",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 233,
+      "height": 300,
+      "cropBox": [
+        37,
+        80,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/red.webp": {
+      "source": "images/colors/iphone-12-mini/red.webp",
+      "sourceSha256": "157326047195fdfdb5b79b48aa16cc92b6c8c60cadaf1fb3658419dd9c4b12e2",
+      "display": "assets/bplus-display/colors/iphone-12-mini/red.webp",
+      "sha256": "38b75f78e05961373d2605f8e1ac884fff93278d4594159396ca78a321eeb5da",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 235,
+      "height": 301,
+      "cropBox": [
+        35,
+        79,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-mini/white.webp": {
+      "source": "images/colors/iphone-12-mini/white.webp",
+      "sourceSha256": "b7784315e15256eda40be1df8de8ec5a8eb30c262820b8154d8bc58f3c4d8cf4",
+      "display": "assets/bplus-display/colors/iphone-12-mini/white.webp",
+      "sha256": "8d10a0dcda746ebc93ac70f0755b6da86a13d18f3b66f83894373f746aeaa168",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 233,
+      "height": 300,
+      "cropBox": [
+        37,
+        80,
+        270,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro-max/gold.webp": {
+      "source": "images/colors/iphone-12-pro-max/gold.webp",
+      "sourceSha256": "942ba2f39d3fb25d429295161a556af711b698362ec0d605122ba8e795e78aa9",
+      "display": "assets/bplus-display/colors/iphone-12-pro-max/gold.webp",
+      "sha256": "b3683bb96f41776af5c69f664d65de8ed34ea0819ac6463d0d24111de84cbc1f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 383,
+      "height": 511,
+      "cropBox": [
+        208,
+        62,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro-max/graphite.webp": {
+      "source": "images/colors/iphone-12-pro-max/graphite.webp",
+      "sourceSha256": "cc35dbfdcd1f14e055c12b17379a9985dfb8453db35ccf80f09c1bdf2956a680",
+      "display": "assets/bplus-display/colors/iphone-12-pro-max/graphite.webp",
+      "sha256": "bf74ef687ac4e9aba393ea5898b19366bdcdbc309d7b332e1a286b0426b55a60",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 511,
+      "cropBox": [
+        208,
+        62,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro-max/pacific-blue.webp": {
+      "source": "images/colors/iphone-12-pro-max/pacific-blue.webp",
+      "sourceSha256": "3a8eb3a2b9ec8da47b59ff68e0954761e7186465088560a62b00213a5d4a79de",
+      "display": "assets/bplus-display/colors/iphone-12-pro-max/pacific-blue.webp",
+      "sha256": "edbce6779e2d93b99331c47b93154250cb2ea95a0bae5f7cfe8e0fa7bd8584d0",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 511,
+      "cropBox": [
+        206,
+        62,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro-max/silver.webp": {
+      "source": "images/colors/iphone-12-pro-max/silver.webp",
+      "sourceSha256": "c09e07f0143f240d112fa47bcd6217c02a07e502830c87b9bdd252cdcf187b7f",
+      "display": "assets/bplus-display/colors/iphone-12-pro-max/silver.webp",
+      "sha256": "e15984f1f81d8d1ee4bd01b06c0da3801b9cfb65919e0eea062891233b2899b3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 383,
+      "height": 511,
+      "cropBox": [
+        208,
+        62,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro/gold.webp": {
+      "source": "images/colors/iphone-12-pro/gold.webp",
+      "sourceSha256": "f9f18b7b56913ec562ff794af0b2ee635321c6ca75364b4bd739390f00eb5f6e",
+      "display": "assets/bplus-display/colors/iphone-12-pro/gold.webp",
+      "sha256": "b3fa2ece58a588b09b2d932de1b4b38aa4b138705d65b462bbc6871b32cda586",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        225,
+        105,
+        575,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro/graphite.webp": {
+      "source": "images/colors/iphone-12-pro/graphite.webp",
+      "sourceSha256": "3cf6a385f5fb29505ed74f2a78cad7da9cf61131ba1a0adbb75b148f2325938a",
+      "display": "assets/bplus-display/colors/iphone-12-pro/graphite.webp",
+      "sha256": "327c5ffd2b382d62b1cfea71d8967cd496e4a06b6f81e1461e3a47255bc5cddd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 353,
+      "height": 468,
+      "cropBox": [
+        225,
+        105,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro/pacific-blue.webp": {
+      "source": "images/colors/iphone-12-pro/pacific-blue.webp",
+      "sourceSha256": "7abcfef33e23bf9c3508de5d946fa919101dcd6bfcc9fec3423f316ff6bac3cc",
+      "display": "assets/bplus-display/colors/iphone-12-pro/pacific-blue.webp",
+      "sha256": "ebc757e134fc4f9e48e8e07e7415dba2c1be559daaea21eea0fdacf5d4fc4674",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 354,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12-pro/silver.webp": {
+      "source": "images/colors/iphone-12-pro/silver.webp",
+      "sourceSha256": "2ccdebdbff9e1a9d1372e3a76cee271ff21e8df0201738bc62078c18e8cb7052",
+      "display": "assets/bplus-display/colors/iphone-12-pro/silver.webp",
+      "sha256": "3b56f835e0a631f6722261df287d5a6a8b7c63a08f9d41f14a570e95b9cb2ea8",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        225,
+        105,
+        575,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/black.webp": {
+      "source": "images/colors/iphone-12/black.webp",
+      "sourceSha256": "6c724e33dbd336ae5cdcffc78c3d3159800ed4f59f3a282b0d34674fe052816c",
+      "display": "assets/bplus-display/colors/iphone-12/black.webp",
+      "sha256": "8c87916b81846d78508fd8bfc929c504a9d5f52655536647b5f2f42c952410bc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/blue.webp": {
+      "source": "images/colors/iphone-12/blue.webp",
+      "sourceSha256": "239d62e4469c7e80366900937ab71d32eb20343b9bf4f69c4fb7e6987dd8a871",
+      "display": "assets/bplus-display/colors/iphone-12/blue.webp",
+      "sha256": "e197553726d8b35a11e185a431777c8c831413da48e7d02d7bda3544248b1b35",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/green.webp": {
+      "source": "images/colors/iphone-12/green.webp",
+      "sourceSha256": "9166f99f514b638fe259b7c6a810e0bd597df8fc77ca2de4cffc4bc9699a022d",
+      "display": "assets/bplus-display/colors/iphone-12/green.webp",
+      "sha256": "df4963499f1787cfbeed827b08a21eeade2d857a9f90dd1e496ea010db032e2e",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/purple.webp": {
+      "source": "images/colors/iphone-12/purple.webp",
+      "sourceSha256": "9f7a1b0da56f0d1b160b365e2a0607b1a2503b58dad7a4a2b3625af51eb0fb2f",
+      "display": "assets/bplus-display/colors/iphone-12/purple.webp",
+      "sha256": "fe8868259d92cfc20c76de22d0b5eb8432eb6f904895602d65200c4849518407",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/red.webp": {
+      "source": "images/colors/iphone-12/red.webp",
+      "sourceSha256": "6aae58c212dad1a7f0b97871344f786c3be1194f64165c0ffdd03b360f06ba6e",
+      "display": "assets/bplus-display/colors/iphone-12/red.webp",
+      "sha256": "b3337a7aff6bb4fde3b9a23d551a9f1df15fcdc8a41f30f1a0b02df7096c47bd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 469,
+      "cropBox": [
+        224,
+        104,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-12/white.webp": {
+      "source": "images/colors/iphone-12/white.webp",
+      "sourceSha256": "c72d2bd097eaa4560e7f49cdcca0f4568059442d0e068cf64ed71bd4d309a694",
+      "display": "assets/bplus-display/colors/iphone-12/white.webp",
+      "sha256": "fa53f0a41a2fa69ecc11f4235a9a5bdcacd701f9ba7a9604c063bf941d5004d2",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/blue.webp": {
+      "source": "images/colors/iphone-13-mini/blue.webp",
+      "sourceSha256": "0c259cdd0109554e4b7c08248179d750b1c8d6de7fa3ac480be26b6d4d3ce02a",
+      "display": "assets/bplus-display/colors/iphone-13-mini/blue.webp",
+      "sha256": "5057e1d3a709984a83ad29c923108589145ad5ebdb1ca62609ef74a41bfb853e",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 237,
+      "height": 302,
+      "cropBox": [
+        35,
+        78,
+        272,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/green.webp": {
+      "source": "images/colors/iphone-13-mini/green.webp",
+      "sourceSha256": "ef384f6c9303787021ccc90ad643250a9b31b94fe1e692343f2aa41b5ceda467",
+      "display": "assets/bplus-display/colors/iphone-13-mini/green.webp",
+      "sha256": "f325fc3d0abb6fa4b4a21ee3ad0f2dd8729fdfaf0572361e6a971e71ab814951",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 237,
+      "height": 300,
+      "cropBox": [
+        35,
+        80,
+        272,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/midnight.webp": {
+      "source": "images/colors/iphone-13-mini/midnight.webp",
+      "sourceSha256": "4efd3db5696c86fb7017aed54082ad416d9da79bb001b92659e19b2695eab470",
+      "display": "assets/bplus-display/colors/iphone-13-mini/midnight.webp",
+      "sha256": "4bfb53ece676a232b89a5c083d1cb96d279ae9d353c5843cacea3a9fa68f5ccc",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 238,
+      "height": 301,
+      "cropBox": [
+        34,
+        79,
+        272,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/pink.webp": {
+      "source": "images/colors/iphone-13-mini/pink.webp",
+      "sourceSha256": "d041b3d086eb17dcb442646d82ac06bffa4f9da235376c6abeb1a8df11f64975",
+      "display": "assets/bplus-display/colors/iphone-13-mini/pink.webp",
+      "sha256": "c16ee4a8f344897552252e23574d273e6d6a3a93add0d22790a87a4ef3b5cc59",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 237,
+      "height": 301,
+      "cropBox": [
+        35,
+        79,
+        272,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/red.webp": {
+      "source": "images/colors/iphone-13-mini/red.webp",
+      "sourceSha256": "fcc83c9d975b4e03944084873dd76ea6dc8966c76df8eb98e84ef6b03e26acc5",
+      "display": "assets/bplus-display/colors/iphone-13-mini/red.webp",
+      "sha256": "f8f8b8686b7d0f38a4252ae96ba5e0649e08f748a2478ee5d9b7931c83b7e7ef",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 239,
+      "height": 301,
+      "cropBox": [
+        34,
+        79,
+        273,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-mini/starlight.webp": {
+      "source": "images/colors/iphone-13-mini/starlight.webp",
+      "sourceSha256": "ceb4d7716c5d860ade721299b9a0704229b3677195030b247b4fea60813c5eaa",
+      "display": "assets/bplus-display/colors/iphone-13-mini/starlight.webp",
+      "sha256": "301551f4fde20238340f023644d530129cb692e7c9aa11665c085b8cf03e7a11",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 237,
+      "height": 300,
+      "cropBox": [
+        35,
+        80,
+        272,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro-max/alpine-green.webp": {
+      "source": "images/colors/iphone-13-pro-max/alpine-green.webp",
+      "sourceSha256": "c89319bfd7a68e4474afa4986871f4061534fcf3a2b5838441b1b62278317ae3",
+      "display": "assets/bplus-display/colors/iphone-13-pro-max/alpine-green.webp",
+      "sha256": "4a080d5336c10a61d691f97cd5a7f048a3647f372fc07a4cb8a17753d5bedfeb",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 511,
+      "cropBox": [
+        203,
+        62,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro-max/gold.webp": {
+      "source": "images/colors/iphone-13-pro-max/gold.webp",
+      "sourceSha256": "c24022effcd2693e834e5d5462a61666a611c7c16ad83820fa23723bae6b4138",
+      "display": "assets/bplus-display/colors/iphone-13-pro-max/gold.webp",
+      "sha256": "56f31b1dcdfbea137dfeb87087c8ba18ef7ad6d36fe351a08c6f164ecf9cffc3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 511,
+      "cropBox": [
+        203,
+        62,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro-max/graphite.webp": {
+      "source": "images/colors/iphone-13-pro-max/graphite.webp",
+      "sourceSha256": "16f9ba8c8cd2eea84eda4cbf78c0a78175a4c0aab2bbf63c5fe0b4d36afcd7b9",
+      "display": "assets/bplus-display/colors/iphone-13-pro-max/graphite.webp",
+      "sha256": "c622110b96444e14581cf762ca6fd1e5587af6e380f24129c54b8538106a0ce0",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 511,
+      "cropBox": [
+        203,
+        62,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro-max/sierra-blue.webp": {
+      "source": "images/colors/iphone-13-pro-max/sierra-blue.webp",
+      "sourceSha256": "1396f0916998fbf26b9561a51d54571adb4f33f274f0b9f2a140c7e47d0e38f7",
+      "display": "assets/bplus-display/colors/iphone-13-pro-max/sierra-blue.webp",
+      "sha256": "fc5cfabdbc656e3f78b976cd37ea0d7c7050f52c66da3faaab43992c0d8a7638",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 511,
+      "cropBox": [
+        203,
+        62,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro-max/silver.webp": {
+      "source": "images/colors/iphone-13-pro-max/silver.webp",
+      "sourceSha256": "5ecc086d740edeb10baf66ac133b90294ee94d4cd2c2803b382b2e5c77dd4362",
+      "display": "assets/bplus-display/colors/iphone-13-pro-max/silver.webp",
+      "sha256": "ec71e9026ddf883fccc759fb6821f3acfe5d08686f9523a54512faf27d3caff5",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 512,
+      "cropBox": [
+        203,
+        61,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro/alpine-green.webp": {
+      "source": "images/colors/iphone-13-pro/alpine-green.webp",
+      "sourceSha256": "c4e09645a3d241a9aa31b79c3e7f80ae2b316ecda5a134983feab9cebe77960d",
+      "display": "assets/bplus-display/colors/iphone-13-pro/alpine-green.webp",
+      "sha256": "99ec956db4901f0088550e724bd65891784adbd71770fea3a4a4606ff86528e3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 376,
+      "height": 470,
+      "cropBox": [
+        212,
+        103,
+        588,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro/gold.webp": {
+      "source": "images/colors/iphone-13-pro/gold.webp",
+      "sourceSha256": "67cee988ec5325dc68429df0c6fca0d16b45116d2da31c6feb7fc3af7bb33d1d",
+      "display": "assets/bplus-display/colors/iphone-13-pro/gold.webp",
+      "sha256": "8ace828a6d4837f8cd238f10cbef96fcaf6171ac50238d7c38a1b90af6489cfc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 373,
+      "height": 470,
+      "cropBox": [
+        213,
+        103,
+        586,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro/graphite.webp": {
+      "source": "images/colors/iphone-13-pro/graphite.webp",
+      "sourceSha256": "cd8a595edb532a33570b5f96805d8a32678a40547cdfb10232d082ce81f7e10a",
+      "display": "assets/bplus-display/colors/iphone-13-pro/graphite.webp",
+      "sha256": "008487c2655f96d3d16d334a5a49b57f4056eef4ba1d8e580ef71164fa93186d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 376,
+      "height": 470,
+      "cropBox": [
+        212,
+        103,
+        588,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro/sierra-blue.webp": {
+      "source": "images/colors/iphone-13-pro/sierra-blue.webp",
+      "sourceSha256": "ea3930b386939a60a62848036a780c38f772898e46660ac9cc79e105fe156072",
+      "display": "assets/bplus-display/colors/iphone-13-pro/sierra-blue.webp",
+      "sha256": "5de7cad524d33cc955f2a90e128ab15253284442ac6d97cae638c7c05c71f63f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 374,
+      "height": 470,
+      "cropBox": [
+        212,
+        103,
+        586,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13-pro/silver.webp": {
+      "source": "images/colors/iphone-13-pro/silver.webp",
+      "sourceSha256": "2b203d122694fda65e975303308cf6cd29d01cf2c6c5fc7093c86ff24f7d15b1",
+      "display": "assets/bplus-display/colors/iphone-13-pro/silver.webp",
+      "sha256": "a0c2132795a195b6f7e46a38a779d625da8c027a0c2068ff3db82370bab001aa",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 376,
+      "height": 470,
+      "cropBox": [
+        210,
+        103,
+        586,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/blue.webp": {
+      "source": "images/colors/iphone-13/blue.webp",
+      "sourceSha256": "377875290d3e9014b78d42e7d90fb008d77bf25867181d3901da68308d3903f0",
+      "display": "assets/bplus-display/colors/iphone-13/blue.webp",
+      "sha256": "14b9d4c796e423550a299a7272ef740204ccca2453219bc0c23a6d46c997bb46",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/green.webp": {
+      "source": "images/colors/iphone-13/green.webp",
+      "sourceSha256": "1d0e4e8e25dcbec6e3090abad1901c432b073b44270b451eeb9e26b54af8ae3a",
+      "display": "assets/bplus-display/colors/iphone-13/green.webp",
+      "sha256": "e73c6589e56620cdc456b6f62bc4b607da492a7453a61afffb488ac3a29a045d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/midnight.webp": {
+      "source": "images/colors/iphone-13/midnight.webp",
+      "sourceSha256": "fb042140adccc91f7773bc1d816e193be6fa728d91196ec07a833a7120d36274",
+      "display": "assets/bplus-display/colors/iphone-13/midnight.webp",
+      "sha256": "03030c82971d151a9f6326dd2cf379f979b8369180df94da17a558ee796ae309",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/pink.webp": {
+      "source": "images/colors/iphone-13/pink.webp",
+      "sourceSha256": "1a6f2f2124db850e2e8e9541340b79ca1ea438da4e4b06d36c54425b671becaf",
+      "display": "assets/bplus-display/colors/iphone-13/pink.webp",
+      "sha256": "956d9cd7d218103eb9d66299867470748c3b0f0cf46f434032c2d241cb92813b",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/product-red.webp": {
+      "source": "images/colors/iphone-13/product-red.webp",
+      "sourceSha256": "aca3803cea3bfb5ac57580ccc0b3803da541820279df7494989a7c302cc376bd",
+      "display": "assets/bplus-display/colors/iphone-13/product-red.webp",
+      "sha256": "c608409eea0d5793ebde064dd309ed6184b07355354b4f12170c8b6c2dd29072",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-13/starlight.webp": {
+      "source": "images/colors/iphone-13/starlight.webp",
+      "sourceSha256": "b72d09e2da6619c3137956ac2b5684514e50a57dde5eb78d11d3347bdcc61a35",
+      "display": "assets/bplus-display/colors/iphone-13/starlight.webp",
+      "sha256": "ad2ddbb3c54effc41ef2c094e29055c93e494c5ac3e7a4d5d04327a0f1bd6e2b",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/blue.webp": {
+      "source": "images/colors/iphone-14-plus/blue.webp",
+      "sourceSha256": "7229377b3e5fd45278a578ffe0a97bc635d114d5cb1e4aa953bb39de5a37ba86",
+      "display": "assets/bplus-display/colors/iphone-14-plus/blue.webp",
+      "sha256": "90934980135a4975b8e740abdc9b24e330a57b4f6c8de774f84725b744a7a6bf",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/midnight.webp": {
+      "source": "images/colors/iphone-14-plus/midnight.webp",
+      "sourceSha256": "79fdb73c8b4be0b7dd716ebfa585da235d288a3054a209cda5187802747ed110",
+      "display": "assets/bplus-display/colors/iphone-14-plus/midnight.webp",
+      "sha256": "dadfde84a65b5ce30ec7220d803e5a1b6a0e6b6f4dc1a928b3665ebe0c266cbd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 383,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/purple.webp": {
+      "source": "images/colors/iphone-14-plus/purple.webp",
+      "sourceSha256": "779541c5a4888bed6fe7203a3ebd30542e2ccc300093b4f944a996cc3e673281",
+      "display": "assets/bplus-display/colors/iphone-14-plus/purple.webp",
+      "sha256": "20726bfe1db332e932f87cb07e844754750f6ccdba74c6038735ec26a9a043fe",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/red.webp": {
+      "source": "images/colors/iphone-14-plus/red.webp",
+      "sourceSha256": "746e5b9fb157b8a9ffa7bc6e50ec0a9980d2e2c948f28d41cb7f9bd97c1041b2",
+      "display": "assets/bplus-display/colors/iphone-14-plus/red.webp",
+      "sha256": "11e3d42f268e69b7150aa937b7e8876cc9aa831e1d7de883a2991ad4e82f4e6d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 383,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/starlight.webp": {
+      "source": "images/colors/iphone-14-plus/starlight.webp",
+      "sourceSha256": "04b7df089c9829d551bcdb468520a53ede34d0537c8c267063a4372146e9faa0",
+      "display": "assets/bplus-display/colors/iphone-14-plus/starlight.webp",
+      "sha256": "09491c67a99a6a04ab3ffa84d8339c2e1a4a93c266e135763e6597edfd7f41d3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-plus/yellow.webp": {
+      "source": "images/colors/iphone-14-plus/yellow.webp",
+      "sourceSha256": "c92a6a6522253388d12317bbb51a2dd535f1fd7cdd526bf239f5ab2e77263cac",
+      "display": "assets/bplus-display/colors/iphone-14-plus/yellow.webp",
+      "sha256": "6f063505a73eb57e6551f1f29bb521b6fc7adb23846096652d2192fca376c159",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro-max/deep-purple.webp": {
+      "source": "images/colors/iphone-14-pro-max/deep-purple.webp",
+      "sourceSha256": "3216e4f134856f2b3b67d9ebdb5254f39caa2cbd8108720d0bac4f35048239ab",
+      "display": "assets/bplus-display/colors/iphone-14-pro-max/deep-purple.webp",
+      "sha256": "81d928fb8f78d4258a3a26ee84aad68d7cfcbac2852ec8b77ee9d51658f1dd03",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 397,
+      "height": 514,
+      "cropBox": [
+        202,
+        59,
+        599,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro-max/gold.webp": {
+      "source": "images/colors/iphone-14-pro-max/gold.webp",
+      "sourceSha256": "c02c56835f263d5e50b6b64d8f1bce28b2d63b9931f8e55afb4f8e89c5578480",
+      "display": "assets/bplus-display/colors/iphone-14-pro-max/gold.webp",
+      "sha256": "53864babf80e083ce4cfe1fcfb6cf34d10fd582fc70c1ba74ba7bff013779d81",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 397,
+      "height": 513,
+      "cropBox": [
+        201,
+        60,
+        598,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro-max/silver.webp": {
+      "source": "images/colors/iphone-14-pro-max/silver.webp",
+      "sourceSha256": "c660c176800cdbdf05857c0277badb85fcfff399feb310f4dc917241d518df92",
+      "display": "assets/bplus-display/colors/iphone-14-pro-max/silver.webp",
+      "sha256": "12b22bb646d9526b2667d7a40294e9a3b80c0e221078331e5c3e29fa99aed4f3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 397,
+      "height": 513,
+      "cropBox": [
+        201,
+        60,
+        598,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro-max/space-black.webp": {
+      "source": "images/colors/iphone-14-pro-max/space-black.webp",
+      "sourceSha256": "6c6557ce3e01ec4b0dc9aaf1d455d474178b0d349ec92ee41c52c4c2c58ee6e6",
+      "display": "assets/bplus-display/colors/iphone-14-pro-max/space-black.webp",
+      "sha256": "23b057ac5ee0c84973e90792336398e19e589b218a85b7d283fce8d30fe8c5fc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 397,
+      "height": 514,
+      "cropBox": [
+        201,
+        59,
+        598,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro/deep-purple.webp": {
+      "source": "images/colors/iphone-14-pro/deep-purple.webp",
+      "sourceSha256": "447e17ac28ef991b76070b26221f283e6d0016e0dcea521c49919b8662a27c2a",
+      "display": "assets/bplus-display/colors/iphone-14-pro/deep-purple.webp",
+      "sha256": "841d703f5b0e8e8114fc84169f34b976f4e66e118ebcf7400e486cc0dcf18495",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro/gold.webp": {
+      "source": "images/colors/iphone-14-pro/gold.webp",
+      "sourceSha256": "830cc6317f4eb85d275c563b638da490d18b34ace8ef7a56ad7d785ab1d8250c",
+      "display": "assets/bplus-display/colors/iphone-14-pro/gold.webp",
+      "sha256": "20f3a5b21eb0c9593d365f24d549abc2a279225c6ad285852d4c60ad68171a23",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro/silver.webp": {
+      "source": "images/colors/iphone-14-pro/silver.webp",
+      "sourceSha256": "f795bc7f3450fe282efde5f2105ca1746571b3d95d28dcf7bee35747a7acd6e8",
+      "display": "assets/bplus-display/colors/iphone-14-pro/silver.webp",
+      "sha256": "d69115c4dd94207c6088e3d9591d8acdc38eb173b65c4a43e6f6713b8ba0190f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14-pro/space-black.webp": {
+      "source": "images/colors/iphone-14-pro/space-black.webp",
+      "sourceSha256": "d2bef20202cfc87cd35679580292aa33c2bfba5f8ccc84d5a9a2f631c0ea28c2",
+      "display": "assets/bplus-display/colors/iphone-14-pro/space-black.webp",
+      "sha256": "b3d3dd20275662f61777f7609e9ecfa8ca729d1fabb0c1a7601e4a4a871376f3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/blue.webp": {
+      "source": "images/colors/iphone-14/blue.webp",
+      "sourceSha256": "42fafd5c67645752b63b1de4cd29e7e3881f8169943b1a4da5f018a5e0ae14a8",
+      "display": "assets/bplus-display/colors/iphone-14/blue.webp",
+      "sha256": "f902e7560bb89bb56e61878f5a5dab6b697892b8ee2a2f96783156a0b8a03d67",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 360,
+      "height": 470,
+      "cropBox": [
+        220,
+        103,
+        580,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/midnight.webp": {
+      "source": "images/colors/iphone-14/midnight.webp",
+      "sourceSha256": "114429c79b89e68d98c35cd6283fd33d019205d020d2ea227e0af11637357dbd",
+      "display": "assets/bplus-display/colors/iphone-14/midnight.webp",
+      "sha256": "1b50d6d3a4d8a61ca34724178c60bea4d7f71c190a2916f438f9cace02f8dbf2",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 361,
+      "height": 470,
+      "cropBox": [
+        219,
+        103,
+        580,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/purple.webp": {
+      "source": "images/colors/iphone-14/purple.webp",
+      "sourceSha256": "0e9e0e46192ab6c00db4e8a3e22f4d3c6227017f178934500bc53960ae8c812a",
+      "display": "assets/bplus-display/colors/iphone-14/purple.webp",
+      "sha256": "36683caf8d27544943d4ef7f3da45a6bfc9151fbc28ffe182dbcae01808f5bd1",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 361,
+      "height": 470,
+      "cropBox": [
+        219,
+        103,
+        580,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/red.webp": {
+      "source": "images/colors/iphone-14/red.webp",
+      "sourceSha256": "2fbad1532eb5a60fdf28df6f49180ba1c654dec38b7d32dd8c39762880def42f",
+      "display": "assets/bplus-display/colors/iphone-14/red.webp",
+      "sha256": "98207bd433fdfaf0f755dc8e35c9252f62d94017411713ae26c16469ac748423",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 361,
+      "height": 471,
+      "cropBox": [
+        219,
+        103,
+        580,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/starlight.webp": {
+      "source": "images/colors/iphone-14/starlight.webp",
+      "sourceSha256": "27737b3f24153d29b3018186324ce72ab157e096798b31dd4eee303d66249851",
+      "display": "assets/bplus-display/colors/iphone-14/starlight.webp",
+      "sha256": "faf3ff175c878ba75bcf5e3bd69dbf716a35c67f180128d13fa70f39758407b3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 420,
+      "height": 548,
+      "cropBox": [
+        190,
+        26,
+        610,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-14/yellow.webp": {
+      "source": "images/colors/iphone-14/yellow.webp",
+      "sourceSha256": "988d59e2da09ab1694dd33ec73e4a3b7764121053a2247b897e8c173ead285fd",
+      "display": "assets/bplus-display/colors/iphone-14/yellow.webp",
+      "sha256": "a3bd03d835f0a8651a11b0a3fdad78abbf0424fe474b72e4dda68dbb72aaee67",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 361,
+      "height": 470,
+      "cropBox": [
+        219,
+        103,
+        580,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-plus/black.webp": {
+      "source": "images/colors/iphone-15-plus/black.webp",
+      "sourceSha256": "a80dc56601bdcb11c1885af92ca7ab38623a368130a64b71f35eaf0ad59e2732",
+      "display": "assets/bplus-display/colors/iphone-15-plus/black.webp",
+      "sha256": "d2ccd7d270a31f1a5d8cefa03601625228ffb6a5cf33f532acf2ab6761496a24",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-plus/blue.webp": {
+      "source": "images/colors/iphone-15-plus/blue.webp",
+      "sourceSha256": "9d8abc9a2f645ffd0c84cf0f83baf6e5d30b85156b8a1aede54640e2303a433b",
+      "display": "assets/bplus-display/colors/iphone-15-plus/blue.webp",
+      "sha256": "5346e554ae1921025944cd1814c09e0fbe2e4cf82c51152ec94bd9d78464d8aa",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-plus/green.webp": {
+      "source": "images/colors/iphone-15-plus/green.webp",
+      "sourceSha256": "8883f331887469bf4a4465de4653e0e9b22f86e2cc6b9c7bbd9104d42904141e",
+      "display": "assets/bplus-display/colors/iphone-15-plus/green.webp",
+      "sha256": "a28af0986b805bd810ce3096dbc242be75602e01c13e40bfcd2e04f367025c46",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-plus/pink.webp": {
+      "source": "images/colors/iphone-15-plus/pink.webp",
+      "sourceSha256": "758c1cfc5bc158bd29a9b9d8575ce6359c1928fc6984ffd388f089b3a182bcf2",
+      "display": "assets/bplus-display/colors/iphone-15-plus/pink.webp",
+      "sha256": "6378b8f6ff214396dd8b530fde22fd2e7f6aed5e49f2acdb7ae78a52281c06dd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-plus/yellow.webp": {
+      "source": "images/colors/iphone-15-plus/yellow.webp",
+      "sourceSha256": "5c092668b4e08c89a2d02a452341e42f766f328742875baf722a17aec33b562f",
+      "display": "assets/bplus-display/colors/iphone-15-plus/yellow.webp",
+      "sha256": "50b3821dd30ab87fd8d05c17d28e54a1cb7ae72a546e93dc034b93bc578811ca",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro-max/black-titanium.webp": {
+      "source": "images/colors/iphone-15-pro-max/black-titanium.webp",
+      "sourceSha256": "6a9d5292e9c846cd4d79186bb1543c4a8871ced23229e40e9aef4ab9dae09f44",
+      "display": "assets/bplus-display/colors/iphone-15-pro-max/black-titanium.webp",
+      "sha256": "36610472727367c00e2dd24bec3f9fde73fcdac6bc5645ac522025fb4f64bb57",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 419,
+      "height": 514,
+      "cropBox": [
+        190,
+        59,
+        609,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro-max/blue-titanium.webp": {
+      "source": "images/colors/iphone-15-pro-max/blue-titanium.webp",
+      "sourceSha256": "1c16969ca14595ca95922e90c736eb42556f6cc463aead3ff0bf3b3d1321071a",
+      "display": "assets/bplus-display/colors/iphone-15-pro-max/blue-titanium.webp",
+      "sha256": "d54cebe5e5818d0fe979296e8336a76928dcfa7daded21554964a1a0af425542",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 419,
+      "height": 514,
+      "cropBox": [
+        190,
+        59,
+        609,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro-max/natural-titanium.webp": {
+      "source": "images/colors/iphone-15-pro-max/natural-titanium.webp",
+      "sourceSha256": "dfcfc05addc244b0ef9cf6a099ffc43263cf568d4aad273060b4ca23eb390a5b",
+      "display": "assets/bplus-display/colors/iphone-15-pro-max/natural-titanium.webp",
+      "sha256": "c2e8ee5eea5bfa06aac1efb00069c556dac05a9c63aad67d0f91336099745b6f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 419,
+      "height": 514,
+      "cropBox": [
+        190,
+        59,
+        609,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro-max/white-titanium.webp": {
+      "source": "images/colors/iphone-15-pro-max/white-titanium.webp",
+      "sourceSha256": "e0121978ba92c82f51f3d99a218ebf6ec70a5430b02f7a74e4cfc57a04db7331",
+      "display": "assets/bplus-display/colors/iphone-15-pro-max/white-titanium.webp",
+      "sha256": "0e13c9651658a3112fa5406b3685742c2d5ebb094f8307b6f631e6ebacb18c71",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 419,
+      "height": 514,
+      "cropBox": [
+        190,
+        59,
+        609,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro/black-titanium.webp": {
+      "source": "images/colors/iphone-15-pro/black-titanium.webp",
+      "sourceSha256": "5f1d3f587ee6d65325642a030c5a8c78ab93e8f9bdf9b0e9218174512557c413",
+      "display": "assets/bplus-display/colors/iphone-15-pro/black-titanium.webp",
+      "sha256": "85fbc3072c143e8f5ea4db185aed33f57b0bdeb0c8594945c24e4f2077b271ae",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 471,
+      "cropBox": [
+        207,
+        102,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro/blue-titanium.webp": {
+      "source": "images/colors/iphone-15-pro/blue-titanium.webp",
+      "sourceSha256": "d0de2c9b5635ceac6eefc8074d0d2a5a843c92f6f6cd6dadf67808f12d7b9e1a",
+      "display": "assets/bplus-display/colors/iphone-15-pro/blue-titanium.webp",
+      "sha256": "2d260e140669f5728075b543c30c544f1f14294d43913418f22a40dfb682e556",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 471,
+      "cropBox": [
+        207,
+        102,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro/natural-titanium.webp": {
+      "source": "images/colors/iphone-15-pro/natural-titanium.webp",
+      "sourceSha256": "4f2a52717c9454ff94dd794b94cd11f16b2e3ecf26c9a509221e3afe1d52320d",
+      "display": "assets/bplus-display/colors/iphone-15-pro/natural-titanium.webp",
+      "sha256": "f9c724441a3deb941552e5666ff6862c57c8f33f91a91e1047d4484e09fd56cd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 471,
+      "cropBox": [
+        207,
+        102,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15-pro/white-titanium.webp": {
+      "source": "images/colors/iphone-15-pro/white-titanium.webp",
+      "sourceSha256": "43216a3073be98fa63188918765ddeb952fb568c5afcea6fff12812ff139872a",
+      "display": "assets/bplus-display/colors/iphone-15-pro/white-titanium.webp",
+      "sha256": "ecd5e468e4cef075d8467af254c342565af22366c943814c49c7ff0c10206a4d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 471,
+      "cropBox": [
+        207,
+        102,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15/black.webp": {
+      "source": "images/colors/iphone-15/black.webp",
+      "sourceSha256": "41026d94219ba8041be428683b9571e5a099be4d0b81ebbe8d8337972004d15f",
+      "display": "assets/bplus-display/colors/iphone-15/black.webp",
+      "sha256": "50f8b4240663bfca620ac5062d62021e0a83e7067101436edf7cc32814200a5f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 366,
+      "height": 474,
+      "cropBox": [
+        215,
+        99,
+        581,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15/blue.webp": {
+      "source": "images/colors/iphone-15/blue.webp",
+      "sourceSha256": "0d4afb520e700b035f587c364e4f1e846374c12d63c3dc08aedc3a66f26486b9",
+      "display": "assets/bplus-display/colors/iphone-15/blue.webp",
+      "sha256": "9bbad1ea68cc8a472dc9ca2df66fe17d36e370d814eee38b8879e679863915a5",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 366,
+      "height": 474,
+      "cropBox": [
+        215,
+        99,
+        581,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15/green.webp": {
+      "source": "images/colors/iphone-15/green.webp",
+      "sourceSha256": "d69e3ff4579702900f385a4f90925dcb1eecea211213efa94a8230e35809d597",
+      "display": "assets/bplus-display/colors/iphone-15/green.webp",
+      "sha256": "189e53a681df49ad68fec3b865f367a2ed1596e8ce7a3e8aee92e6b3c1ef719f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 367,
+      "height": 476,
+      "cropBox": [
+        215,
+        98,
+        582,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15/pink.webp": {
+      "source": "images/colors/iphone-15/pink.webp",
+      "sourceSha256": "b4a7bdbc13f6c0737f2fee02c74108f3dc7c4e5dcd58a52aeec70de5112fab6c",
+      "display": "assets/bplus-display/colors/iphone-15/pink.webp",
+      "sha256": "f12cd1a8ba43204ca82f5ffe715c586bd5ad8728ffb333de1cdf3076f09cb6a9",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 367,
+      "height": 476,
+      "cropBox": [
+        215,
+        98,
+        582,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-15/yellow.webp": {
+      "source": "images/colors/iphone-15/yellow.webp",
+      "sourceSha256": "b58647ee61553d2c1b831bf930279306eff4f24ebcb030796fd21bdac92a420b",
+      "display": "assets/bplus-display/colors/iphone-15/yellow.webp",
+      "sha256": "b5f21460ba9dab924f8500ac1882d0fcaca6f072da80e4514daa1decc5b58ab4",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 367,
+      "height": 476,
+      "cropBox": [
+        215,
+        98,
+        582,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-plus/black.webp": {
+      "source": "images/colors/iphone-16-plus/black.webp",
+      "sourceSha256": "df6c5871ed91450930222448fd13fe89424029c5ac0f94f4e4f5d2a67c61824d",
+      "display": "assets/bplus-display/colors/iphone-16-plus/black.webp",
+      "sha256": "bb11b6b64a58cb73cd764c8c238f7894cc799f365a73fb1abffb141c1d331443",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-plus/pink.webp": {
+      "source": "images/colors/iphone-16-plus/pink.webp",
+      "sourceSha256": "93dcadcead3ff16c36ab36efdcb9e9db94ce7658ef5a7e3b2cfc728fc183a363",
+      "display": "assets/bplus-display/colors/iphone-16-plus/pink.webp",
+      "sha256": "58be82c619adb8bd1b5b4cd1dc24e74841ca2725cdcfdc64c0d8ac213a573523",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-plus/teal.webp": {
+      "source": "images/colors/iphone-16-plus/teal.webp",
+      "sourceSha256": "8f469672ba71af396e7a92bad2fe8a79c5dfe675363af8f809915afdf17adc3b",
+      "display": "assets/bplus-display/colors/iphone-16-plus/teal.webp",
+      "sha256": "479c1d2fa8db46295ac22b0aaaca7181a2e65f83336d338859cfac1dd3f1c84b",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-plus/ultramarine.webp": {
+      "source": "images/colors/iphone-16-plus/ultramarine.webp",
+      "sourceSha256": "b0fc43b26a6c05437664c9e839814a48b29d4af769c1bf656f640bd4063a5532",
+      "display": "assets/bplus-display/colors/iphone-16-plus/ultramarine.webp",
+      "sha256": "55cbcaf796b3f348e846d6367cbd1d1970ff8514aab8dd6883eec7d22c5da8b3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-plus/white.webp": {
+      "source": "images/colors/iphone-16-plus/white.webp",
+      "sourceSha256": "3b56141c727859b9e1cc177d5a26877cbdced329c4657c49e96fb862b0ad4d1b",
+      "display": "assets/bplus-display/colors/iphone-16-plus/white.webp",
+      "sha256": "cc3e47ee64426bf8ebf0c49af8db2faef4a391dc9001a2d9a6e9b2889bc9d6c2",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro-max/black-titanium.webp": {
+      "source": "images/colors/iphone-16-pro-max/black-titanium.webp",
+      "sourceSha256": "b4a28a513362dcf364903d404d36a29a2e4872859b5f0d7472cc727d4158802a",
+      "display": "assets/bplus-display/colors/iphone-16-pro-max/black-titanium.webp",
+      "sha256": "251e9a792453b8883179fdd4c1c2a153eefea5033a94e38320c4f9d336ded21e",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 415,
+      "height": 514,
+      "cropBox": [
+        192,
+        59,
+        607,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro-max/desert-titanium.webp": {
+      "source": "images/colors/iphone-16-pro-max/desert-titanium.webp",
+      "sourceSha256": "1380acce158418ed04c4f6093de8d2895b57af89efe3481520369dcd586d018a",
+      "display": "assets/bplus-display/colors/iphone-16-pro-max/desert-titanium.webp",
+      "sha256": "264498688480ea1676e4ff4407996bc3532d068ff75d0c599b2d3f007c90545f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 414,
+      "height": 514,
+      "cropBox": [
+        193,
+        59,
+        607,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro-max/natural-titanium.webp": {
+      "source": "images/colors/iphone-16-pro-max/natural-titanium.webp",
+      "sourceSha256": "ae0b4535155ded00e9aac3b6a696b6d1fadbc20904e0f43b4fd15f28040565f6",
+      "display": "assets/bplus-display/colors/iphone-16-pro-max/natural-titanium.webp",
+      "sha256": "5a793c3c9489ce20f5d6db83d398c79e0def6ae058cbe7b7ed8b55982de330ef",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 414,
+      "height": 514,
+      "cropBox": [
+        192,
+        59,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro-max/white-titanium.webp": {
+      "source": "images/colors/iphone-16-pro-max/white-titanium.webp",
+      "sourceSha256": "5ae057bfe3989aec0c945098121b25520038257aa18d00314c74c1ddd26f437b",
+      "display": "assets/bplus-display/colors/iphone-16-pro-max/white-titanium.webp",
+      "sha256": "52be64e3c4b57733f7a677f7904fab53a7714330c627bc539dd350aabfd7b44f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 415,
+      "height": 514,
+      "cropBox": [
+        192,
+        59,
+        607,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro/black-titanium.webp": {
+      "source": "images/colors/iphone-16-pro/black-titanium.webp",
+      "sourceSha256": "af898228927620b122c15ca412efcede3fe2aa6b8781a366e52f0024b6f3ca87",
+      "display": "assets/bplus-display/colors/iphone-16-pro/black-titanium.webp",
+      "sha256": "db4e8b98c126be695f609a58cefa33f066de248767775113532bb0fccdbf0b0d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 474,
+      "cropBox": [
+        206,
+        100,
+        593,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro/desert-titanium.webp": {
+      "source": "images/colors/iphone-16-pro/desert-titanium.webp",
+      "sourceSha256": "c3d90752a8c15abad27ce408a0d7d59c7a89c9f7c362f6affe12b41d496bd615",
+      "display": "assets/bplus-display/colors/iphone-16-pro/desert-titanium.webp",
+      "sha256": "84fa46ea5cd0744efc2ec187b33647e72bfe2000e3a833d4d9d7999ddc438e6e",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 473,
+      "cropBox": [
+        207,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro/natural-titanium.webp": {
+      "source": "images/colors/iphone-16-pro/natural-titanium.webp",
+      "sourceSha256": "66b96f38a7e68b9a4d97f13a90461de979bcf3e7b9337a2bc91beb01c869f49d",
+      "display": "assets/bplus-display/colors/iphone-16-pro/natural-titanium.webp",
+      "sha256": "baf7b38bda121f7235986cc694f9eb3afdb151294a14a1febcd91acf3f3d7a5f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16-pro/white-titanium.webp": {
+      "source": "images/colors/iphone-16-pro/white-titanium.webp",
+      "sourceSha256": "c326ff254cba8c88d82eb1888f6fe1c9433f05c4cd41ec1c7944c46aaa248efa",
+      "display": "assets/bplus-display/colors/iphone-16-pro/white-titanium.webp",
+      "sha256": "26538afd0cfb88d442e39c27fe8ba089252b91638cc739964f84d58e7323f1e9",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 472,
+      "cropBox": [
+        207,
+        101,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16/black.webp": {
+      "source": "images/colors/iphone-16/black.webp",
+      "sourceSha256": "bce0b9028fef49828f560cdb142d7a8b338c43d140ab92d123c41be992a75943",
+      "display": "assets/bplus-display/colors/iphone-16/black.webp",
+      "sha256": "7deda46804de5dcbbd30dc79f874d72b2426305e7bf4efd03eedf6cca07ee10c",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16/pink.webp": {
+      "source": "images/colors/iphone-16/pink.webp",
+      "sourceSha256": "b2750a4e260b8273833d700925ee4d61aaeab5e10c83edeb5ee2810221234db0",
+      "display": "assets/bplus-display/colors/iphone-16/pink.webp",
+      "sha256": "b3441d9a826f6212afc189bf60074df319e27662428e373b87b584be5c28fc17",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16/teal.webp": {
+      "source": "images/colors/iphone-16/teal.webp",
+      "sourceSha256": "b45addd37dbc19a9e677b17f8cb9bc72d7c06d2f31d3c77b85deac48940ff17c",
+      "display": "assets/bplus-display/colors/iphone-16/teal.webp",
+      "sha256": "827364c77cd135aa8a23d91d9a4c5eae0f929d945fdaf106741783e93f2feba1",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16/ultramarine.webp": {
+      "source": "images/colors/iphone-16/ultramarine.webp",
+      "sourceSha256": "93a878a3538783ee33eff460c4621d34f6a2597ae6967d04417e6fc30a2716e7",
+      "display": "assets/bplus-display/colors/iphone-16/ultramarine.webp",
+      "sha256": "1eb0f528c7207fb71d324d090bd710396117d9c514b8f993d93c9ec4503c753c",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16/white.webp": {
+      "source": "images/colors/iphone-16/white.webp",
+      "sourceSha256": "f6e9a9b30d384dc3db74cb9da23531c891bf73432de3fba5bff85975a43c8c8b",
+      "display": "assets/bplus-display/colors/iphone-16/white.webp",
+      "sha256": "49c7e7001b31ab98dbb324f4d261e12148879d204a1729953d202236a0dc0bb0",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16e/black.webp": {
+      "source": "images/colors/iphone-16e/black.webp",
+      "sourceSha256": "2e652516ba350eed85edf098e254eef64e16c365fa3b7554c8779434f9ac1554",
+      "display": "assets/bplus-display/colors/iphone-16e/black.webp",
+      "sha256": "e5aae913073b97c670b6781d0ffcf1cd7dfe69e9fc7e1ef04432b6556ef7d796",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 465,
+      "cropBox": [
+        206,
+        109,
+        592,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-16e/white.webp": {
+      "source": "images/colors/iphone-16e/white.webp",
+      "sourceSha256": "788af4373b6e95eec2811f643c9d1622c12fbcbb8864fe4cd8a0d49da9e71b8f",
+      "display": "assets/bplus-display/colors/iphone-16e/white.webp",
+      "sha256": "72bec29529b62bfbe4bdfab56f0b3e9ffede1d35327c1855569e0e934be87e1e",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 466,
+      "cropBox": [
+        207,
+        109,
+        592,
+        575
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro-max/cosmic-orange.webp": {
+      "source": "images/colors/iphone-17-pro-max/cosmic-orange.webp",
+      "sourceSha256": "4c59d7bd03053679325c23eb022639ef355d99536b126ce7bd3d2324c16a52cd",
+      "display": "assets/bplus-display/colors/iphone-17-pro-max/cosmic-orange.webp",
+      "sha256": "0d3c269a9f90a60dd9718a9866a47285197462c63e2d89497d1f27ede0e13336",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 405,
+      "height": 515,
+      "cropBox": [
+        197,
+        58,
+        602,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro-max/deep-blue.webp": {
+      "source": "images/colors/iphone-17-pro-max/deep-blue.webp",
+      "sourceSha256": "8eb0b32cff9708af5e3531d0242840ae41fa953b97aade22b5031bf17236af6e",
+      "display": "assets/bplus-display/colors/iphone-17-pro-max/deep-blue.webp",
+      "sha256": "17a29a14639494ce0b9d19a62053ec66023c6a39f708df1c578a7d3bef8e6d1c",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 405,
+      "height": 514,
+      "cropBox": [
+        197,
+        59,
+        602,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro-max/silver.webp": {
+      "source": "images/colors/iphone-17-pro-max/silver.webp",
+      "sourceSha256": "1b213a2cb253a0a9b7a3e29a950a04cbac5de5dfd461ff3f08164856036a1afb",
+      "display": "assets/bplus-display/colors/iphone-17-pro-max/silver.webp",
+      "sha256": "53321d9610657cfe33eb55907778ec8da66ff789adfdb35f34dd2a769d49f461",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 405,
+      "height": 514,
+      "cropBox": [
+        197,
+        59,
+        602,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro/cosmic-orange.webp": {
+      "source": "images/colors/iphone-17-pro/cosmic-orange.webp",
+      "sourceSha256": "4137266996bf8f6bb77288d5b466feace67b887789beda30b6b53018f556ff61",
+      "display": "assets/bplus-display/colors/iphone-17-pro/cosmic-orange.webp",
+      "sha256": "0776df9983747d42c74cee4de9c8b0088ea8fee0c56851c8ce701c3d367c56ab",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 475,
+      "cropBox": [
+        206,
+        98,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro/deep-blue.webp": {
+      "source": "images/colors/iphone-17-pro/deep-blue.webp",
+      "sourceSha256": "2eb85ba8ee5db65b9ab6e9f3edd3aea1d50873da8ea8050accb724750ebba69c",
+      "display": "assets/bplus-display/colors/iphone-17-pro/deep-blue.webp",
+      "sha256": "07d81d52e42bf441dae5c92139e39d0755753ba5b83579f6a3c7b907aba9c379",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 388,
+      "height": 475,
+      "cropBox": [
+        206,
+        98,
+        594,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17-pro/silver.webp": {
+      "source": "images/colors/iphone-17-pro/silver.webp",
+      "sourceSha256": "ecc1bea2d68349790fcfa00914247de3fdbcc11866e62a353bd74d2737b64920",
+      "display": "assets/bplus-display/colors/iphone-17-pro/silver.webp",
+      "sha256": "af4bbe508d1102ce16246d6363428e8a40756a7f27910305c2b73a06abec507d",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 475,
+      "cropBox": [
+        206,
+        98,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17/black.webp": {
+      "source": "images/colors/iphone-17/black.webp",
+      "sourceSha256": "f1ca4e239093d73eacf822e6d9aec1defbb4e3117d518a8e6914746817d0263e",
+      "display": "assets/bplus-display/colors/iphone-17/black.webp",
+      "sha256": "a3cabc462db249f1d83a8efbc0766922b3b20179ba577de5437191e7b41252dc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 473,
+      "cropBox": [
+        207,
+        100,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17/lavender.webp": {
+      "source": "images/colors/iphone-17/lavender.webp",
+      "sourceSha256": "2ab993a59ded1d8a77519f86cd45fdad0beb899c5e648f6ca7a006ada6f204c1",
+      "display": "assets/bplus-display/colors/iphone-17/lavender.webp",
+      "sha256": "b296ecfad72bfa46cf7c949cbfd24e267932b3826dd071b92031f698de55625f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 472,
+      "cropBox": [
+        207,
+        100,
+        592,
+        572
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17/mist-blue.webp": {
+      "source": "images/colors/iphone-17/mist-blue.webp",
+      "sourceSha256": "c00c5716bec558ca5109237618008be74a577e667ea4ff76e1214f285b5898a3",
+      "display": "assets/bplus-display/colors/iphone-17/mist-blue.webp",
+      "sha256": "eccd005bab107ecf2ca519e5f4e7869c367fcd4069aae6d5f3143c543203434f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 472,
+      "cropBox": [
+        207,
+        100,
+        592,
+        572
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17/sage.webp": {
+      "source": "images/colors/iphone-17/sage.webp",
+      "sourceSha256": "bda1c15454cb03e5aacedfdb216c9134ddf4df647f9ee86d7bc69da8d364bd12",
+      "display": "assets/bplus-display/colors/iphone-17/sage.webp",
+      "sha256": "e81edf2754c5584f23d8fb6e0d268ad593f79edf616c1f993da428eed98723ae",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 474,
+      "cropBox": [
+        207,
+        98,
+        592,
+        572
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17/white.webp": {
+      "source": "images/colors/iphone-17/white.webp",
+      "sourceSha256": "1878b3055f46b012bde5d5a7bbdceecbb24a350797bb3e005727ea4044d2fd34",
+      "display": "assets/bplus-display/colors/iphone-17/white.webp",
+      "sha256": "c98a305b91ab62bc551cb11fb2a7146323ffb390c0ec02e8dbbf8e5651536060",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 472,
+      "cropBox": [
+        207,
+        100,
+        592,
+        572
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17e/black.webp": {
+      "source": "images/colors/iphone-17e/black.webp",
+      "sourceSha256": "388b3b8d3f14255c66f81ec0b7afeaf969e535f107b4233ee0b0e2ae5512bca0",
+      "display": "assets/bplus-display/colors/iphone-17e/black.webp",
+      "sha256": "f9427bcb9bcc16aad45bcf52e01a268d5afb8642a3d7013476fb0f895ae33ce0",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 466,
+      "cropBox": [
+        206,
+        107,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17e/pink.webp": {
+      "source": "images/colors/iphone-17e/pink.webp",
+      "sourceSha256": "5a4f3c285d36f894c9ae402d8940c3bddf2e700806448cde25aefb182e074ba9",
+      "display": "assets/bplus-display/colors/iphone-17e/pink.webp",
+      "sha256": "5c91522b530506fb7ebb606726e887be3f980e06d7efc612ec4cb655dee7a722",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 466,
+      "cropBox": [
+        207,
+        107,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-17e/white.webp": {
+      "source": "images/colors/iphone-17e/white.webp",
+      "sourceSha256": "2415ab762ebd30b668231a6bd04c009f8b5410a430400312c5b51f279fba19d1",
+      "display": "assets/bplus-display/colors/iphone-17e/white.webp",
+      "sha256": "e625016af7106ee5df1276d2e99459091e21872645b4d502d792b87aaa5b9f11",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 466,
+      "cropBox": [
+        207,
+        107,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-air/cloud-white.webp": {
+      "source": "images/colors/iphone-air/cloud-white.webp",
+      "sourceSha256": "8a367bf5647c7dd5b29e3159287fd10f0b881cb124fa4489567d0a482d1d62fd",
+      "display": "assets/bplus-display/colors/iphone-air/cloud-white.webp",
+      "sha256": "598fa6ccb73a1ec10225425c2bb0744b31bf65505eb721dd98ea4944e4bd364b",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 296,
+      "height": 350,
+      "cropBox": [
+        6,
+        30,
+        302,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-air/light-gold.webp": {
+      "source": "images/colors/iphone-air/light-gold.webp",
+      "sourceSha256": "6d3e5f2ce67a2adec202867ccf803e439e6f9de3a6be760ffdde33aa01da0ea2",
+      "display": "assets/bplus-display/colors/iphone-air/light-gold.webp",
+      "sha256": "3ba4019f302f1ff4eaa982da087a6f01b187257da6cd4726f924710cbdb429d4",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 295,
+      "height": 350,
+      "cropBox": [
+        6,
+        30,
+        301,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-air/sky-blue.webp": {
+      "source": "images/colors/iphone-air/sky-blue.webp",
+      "sourceSha256": "c4e822953d8e46790b7077cd85547f25a91a395d3d422c0eeba6c7a89f8a61ae",
+      "display": "assets/bplus-display/colors/iphone-air/sky-blue.webp",
+      "sha256": "7668617ff8cc7f6847f457d631a557068eeeebeaa839da0fd10dc4f8b14e3ff8",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 295,
+      "height": 350,
+      "cropBox": [
+        6,
+        30,
+        301,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/colors/iphone-air/space-black.webp": {
+      "source": "images/colors/iphone-air/space-black.webp",
+      "sourceSha256": "1c178017835a2c3579ce457d1d025cc6b409649f173bec21e161a60c66fa2c96",
+      "display": "assets/bplus-display/colors/iphone-air/space-black.webp",
+      "sha256": "9705f72691382442273afdc9eebd7ddc8560164470b4d7c5d32cc8bdef94794c",
+      "sourceWidth": 306,
+      "sourceHeight": 380,
+      "width": 295,
+      "height": 350,
+      "cropBox": [
+        6,
+        30,
+        301,
+        380
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-11-pro-max.webp": {
+      "source": "images/models/iphone-11-pro-max.webp",
+      "sourceSha256": "56460de7eadcb79321a41b3d56e80cd70c9842250c7aaf762295ccfe30fba28d",
+      "display": "assets/bplus-display/models/iphone-11-pro-max.webp",
+      "sha256": "c3c467652d27a9b2a450ec1a47c1631398bbc5648893f16fd00912ec5e80ba87",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 370,
+      "height": 503,
+      "cropBox": [
+        214,
+        70,
+        584,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-11-pro.webp": {
+      "source": "images/models/iphone-11-pro.webp",
+      "sourceSha256": "fe1fa337650f957cbefe911bc39bc0416cf4ad2439ba8be0f92c3ef541dca5f0",
+      "display": "assets/bplus-display/models/iphone-11-pro.webp",
+      "sha256": "dc81c3fc55c4b39471ec7212fc60b45977ed500e123167e354b361e0b35206a7",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 348,
+      "height": 459,
+      "cropBox": [
+        225,
+        114,
+        573,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-11.webp": {
+      "source": "images/models/iphone-11.webp",
+      "sourceSha256": "634b1916ddb8e7e8337af760383d3a90122d6febd444e540c6a82c4457164a51",
+      "display": "assets/bplus-display/models/iphone-11.webp",
+      "sha256": "704e34436fbbaaab8bca6b81752220628a7b51eba1875861c388fe0b5a2640bc",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 357,
+      "height": 481,
+      "cropBox": [
+        221,
+        92,
+        578,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-12-pro-max.webp": {
+      "source": "images/models/iphone-12-pro-max.webp",
+      "sourceSha256": "3a8eb3a2b9ec8da47b59ff68e0954761e7186465088560a62b00213a5d4a79de",
+      "display": "assets/bplus-display/models/iphone-12-pro-max.webp",
+      "sha256": "edbce6779e2d93b99331c47b93154250cb2ea95a0bae5f7cfe8e0fa7bd8584d0",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 511,
+      "cropBox": [
+        206,
+        62,
+        591,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-12-pro.webp": {
+      "source": "images/models/iphone-12-pro.webp",
+      "sourceSha256": "f9f18b7b56913ec562ff794af0b2ee635321c6ca75364b4bd739390f00eb5f6e",
+      "display": "assets/bplus-display/models/iphone-12-pro.webp",
+      "sha256": "b3fa2ece58a588b09b2d932de1b4b38aa4b138705d65b462bbc6871b32cda586",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        225,
+        105,
+        575,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-12.webp": {
+      "source": "images/models/iphone-12.webp",
+      "sourceSha256": "9f7a1b0da56f0d1b160b365e2a0607b1a2503b58dad7a4a2b3625af51eb0fb2f",
+      "display": "assets/bplus-display/models/iphone-12.webp",
+      "sha256": "fe8868259d92cfc20c76de22d0b5eb8432eb6f904895602d65200c4849518407",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-13-pro-max.webp": {
+      "source": "images/models/iphone-13-pro-max.webp",
+      "sourceSha256": "1396f0916998fbf26b9561a51d54571adb4f33f274f0b9f2a140c7e47d0e38f7",
+      "display": "assets/bplus-display/models/iphone-13-pro-max.webp",
+      "sha256": "fc5cfabdbc656e3f78b976cd37ea0d7c7050f52c66da3faaab43992c0d8a7638",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 393,
+      "height": 511,
+      "cropBox": [
+        203,
+        62,
+        596,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-13-pro.webp": {
+      "source": "images/models/iphone-13-pro.webp",
+      "sourceSha256": "ea3930b386939a60a62848036a780c38f772898e46660ac9cc79e105fe156072",
+      "display": "assets/bplus-display/models/iphone-13-pro.webp",
+      "sha256": "5de7cad524d33cc955f2a90e128ab15253284442ac6d97cae638c7c05c71f63f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 374,
+      "height": 470,
+      "cropBox": [
+        212,
+        103,
+        586,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-13.webp": {
+      "source": "images/models/iphone-13.webp",
+      "sourceSha256": "1a6f2f2124db850e2e8e9541340b79ca1ea438da4e4b06d36c54425b671becaf",
+      "display": "assets/bplus-display/models/iphone-13.webp",
+      "sha256": "956d9cd7d218103eb9d66299867470748c3b0f0cf46f434032c2d241cb92813b",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 350,
+      "height": 468,
+      "cropBox": [
+        224,
+        105,
+        574,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-14-plus.webp": {
+      "source": "images/models/iphone-14-plus.webp",
+      "sourceSha256": "7229377b3e5fd45278a578ffe0a97bc635d114d5cb1e4aa953bb39de5a37ba86",
+      "display": "assets/bplus-display/models/iphone-14-plus.webp",
+      "sha256": "90934980135a4975b8e740abdc9b24e330a57b4f6c8de774f84725b744a7a6bf",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 382,
+      "height": 513,
+      "cropBox": [
+        208,
+        60,
+        590,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-14-pro-max.webp": {
+      "source": "images/models/iphone-14-pro-max.webp",
+      "sourceSha256": "3216e4f134856f2b3b67d9ebdb5254f39caa2cbd8108720d0bac4f35048239ab",
+      "display": "assets/bplus-display/models/iphone-14-pro-max.webp",
+      "sha256": "81d928fb8f78d4258a3a26ee84aad68d7cfcbac2852ec8b77ee9d51658f1dd03",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 397,
+      "height": 514,
+      "cropBox": [
+        202,
+        59,
+        599,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-14-pro.webp": {
+      "source": "images/models/iphone-14-pro.webp",
+      "sourceSha256": "447e17ac28ef991b76070b26221f283e6d0016e0dcea521c49919b8662a27c2a",
+      "display": "assets/bplus-display/models/iphone-14-pro.webp",
+      "sha256": "841d703f5b0e8e8114fc84169f34b976f4e66e118ebcf7400e486cc0dcf18495",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-14.webp": {
+      "source": "images/models/iphone-14.webp",
+      "sourceSha256": "42fafd5c67645752b63b1de4cd29e7e3881f8169943b1a4da5f018a5e0ae14a8",
+      "display": "assets/bplus-display/models/iphone-14.webp",
+      "sha256": "f902e7560bb89bb56e61878f5a5dab6b697892b8ee2a2f96783156a0b8a03d67",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 360,
+      "height": 470,
+      "cropBox": [
+        220,
+        103,
+        580,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-15-plus.webp": {
+      "source": "images/models/iphone-15-plus.webp",
+      "sourceSha256": "8883f331887469bf4a4465de4653e0e9b22f86e2cc6b9c7bbd9104d42904141e",
+      "display": "assets/bplus-display/models/iphone-15-plus.webp",
+      "sha256": "a28af0986b805bd810ce3096dbc242be75602e01c13e40bfcd2e04f367025c46",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 391,
+      "height": 513,
+      "cropBox": [
+        204,
+        60,
+        595,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-15-pro-max.webp": {
+      "source": "images/models/iphone-15-pro-max.webp",
+      "sourceSha256": "dfcfc05addc244b0ef9cf6a099ffc43263cf568d4aad273060b4ca23eb390a5b",
+      "display": "assets/bplus-display/models/iphone-15-pro-max.webp",
+      "sha256": "c2e8ee5eea5bfa06aac1efb00069c556dac05a9c63aad67d0f91336099745b6f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 419,
+      "height": 514,
+      "cropBox": [
+        190,
+        59,
+        609,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-15-pro.webp": {
+      "source": "images/models/iphone-15-pro.webp",
+      "sourceSha256": "4f2a52717c9454ff94dd794b94cd11f16b2e3ecf26c9a509221e3afe1d52320d",
+      "display": "assets/bplus-display/models/iphone-15-pro.webp",
+      "sha256": "f9c724441a3deb941552e5666ff6862c57c8f33f91a91e1047d4484e09fd56cd",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 471,
+      "cropBox": [
+        207,
+        102,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-15.webp": {
+      "source": "images/models/iphone-15.webp",
+      "sourceSha256": "b4a7bdbc13f6c0737f2fee02c74108f3dc7c4e5dcd58a52aeec70de5112fab6c",
+      "display": "assets/bplus-display/models/iphone-15.webp",
+      "sha256": "f12cd1a8ba43204ca82f5ffe715c586bd5ad8728ffb333de1cdf3076f09cb6a9",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 367,
+      "height": 476,
+      "cropBox": [
+        215,
+        98,
+        582,
+        574
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-16-plus.webp": {
+      "source": "images/models/iphone-16-plus.webp",
+      "sourceSha256": "b0fc43b26a6c05437664c9e839814a48b29d4af769c1bf656f640bd4063a5532",
+      "display": "assets/bplus-display/models/iphone-16-plus.webp",
+      "sha256": "55cbcaf796b3f348e846d6367cbd1d1970ff8514aab8dd6883eec7d22c5da8b3",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 413,
+      "height": 507,
+      "cropBox": [
+        193,
+        66,
+        606,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-16-pro-max.webp": {
+      "source": "images/models/iphone-16-pro-max.webp",
+      "sourceSha256": "1380acce158418ed04c4f6093de8d2895b57af89efe3481520369dcd586d018a",
+      "display": "assets/bplus-display/models/iphone-16-pro-max.webp",
+      "sha256": "264498688480ea1676e4ff4407996bc3532d068ff75d0c599b2d3f007c90545f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 414,
+      "height": 514,
+      "cropBox": [
+        193,
+        59,
+        607,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-16-pro.webp": {
+      "source": "images/models/iphone-16-pro.webp",
+      "sourceSha256": "66b96f38a7e68b9a4d97f13a90461de979bcf3e7b9337a2bc91beb01c869f49d",
+      "display": "assets/bplus-display/models/iphone-16-pro.webp",
+      "sha256": "baf7b38bda121f7235986cc694f9eb3afdb151294a14a1febcd91acf3f3d7a5f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 473,
+      "cropBox": [
+        206,
+        100,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-16.webp": {
+      "source": "images/models/iphone-16.webp",
+      "sourceSha256": "93a878a3538783ee33eff460c4621d34f6a2597ae6967d04417e6fc30a2716e7",
+      "display": "assets/bplus-display/models/iphone-16.webp",
+      "sha256": "1eb0f528c7207fb71d324d090bd710396117d9c514b8f993d93c9ec4503c753c",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 467,
+      "cropBox": [
+        207,
+        106,
+        592,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-16e.webp": {
+      "source": "images/models/iphone-16e.webp",
+      "sourceSha256": "788af4373b6e95eec2811f643c9d1622c12fbcbb8864fe4cd8a0d49da9e71b8f",
+      "display": "assets/bplus-display/models/iphone-16e.webp",
+      "sha256": "72bec29529b62bfbe4bdfab56f0b3e9ffede1d35327c1855569e0e934be87e1e",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 466,
+      "cropBox": [
+        207,
+        109,
+        592,
+        575
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-17-pro-max.webp": {
+      "source": "images/models/iphone-17-pro-max.webp",
+      "sourceSha256": "4c59d7bd03053679325c23eb022639ef355d99536b126ce7bd3d2324c16a52cd",
+      "display": "assets/bplus-display/models/iphone-17-pro-max.webp",
+      "sha256": "0d3c269a9f90a60dd9718a9866a47285197462c63e2d89497d1f27ede0e13336",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 405,
+      "height": 515,
+      "cropBox": [
+        197,
+        58,
+        602,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-17-pro.webp": {
+      "source": "images/models/iphone-17-pro.webp",
+      "sourceSha256": "4137266996bf8f6bb77288d5b466feace67b887789beda30b6b53018f556ff61",
+      "display": "assets/bplus-display/models/iphone-17-pro.webp",
+      "sha256": "0776df9983747d42c74cee4de9c8b0088ea8fee0c56851c8ce701c3d367c56ab",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 387,
+      "height": 475,
+      "cropBox": [
+        206,
+        98,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-17.webp": {
+      "source": "images/models/iphone-17.webp",
+      "sourceSha256": "c00c5716bec558ca5109237618008be74a577e667ea4ff76e1214f285b5898a3",
+      "display": "assets/bplus-display/models/iphone-17.webp",
+      "sha256": "eccd005bab107ecf2ca519e5f4e7869c367fcd4069aae6d5f3143c543203434f",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 385,
+      "height": 472,
+      "cropBox": [
+        207,
+        100,
+        592,
+        572
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    },
+    "images/models/iphone-17e.webp": {
+      "source": "images/models/iphone-17e.webp",
+      "sourceSha256": "2415ab762ebd30b668231a6bd04c009f8b5410a430400312c5b51f279fba19d1",
+      "display": "assets/bplus-display/models/iphone-17e.webp",
+      "sha256": "e625016af7106ee5df1276d2e99459091e21872645b4d502d792b87aaa5b9f11",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 386,
+      "height": 466,
+      "cropBox": [
+        207,
+        107,
+        593,
+        573
+      ],
+      "method": "lossless border crop; 10 px margin; no rescale",
+      "rights": "INHERITS_SOURCE_PERMISSION_STATUS"
+    }
+  }
+}

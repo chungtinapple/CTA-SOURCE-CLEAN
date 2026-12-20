@@ -1,0 +1,13 @@
+/* RC3-E2.1: no font binary or third-party font request bundled.
+   Replaced only by tools/install-webfonts.py after explicit local owner action. */
+:root{--e-body:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--e-title:"CT Editorial",Georgia,"Times New Roman",serif}
+.ct-premium{font-kerning:normal}.ct-premium input,.ct-premium select,.ct-premium .product-price,.ct-premium .p-price-main{font-variant-numeric:tabular-nums}
+
+/* A24 SELF-HOSTED WEBFONTS */
+@font-face{font-family:CTInter;src:url("typefaces/inter.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--e-body:CTInter,Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+
+/* RC3-E HEADING WEBFONTS */
+@font-face{font-family:CTPlayfair;src:url("typefaces/playfair.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0000-031A,U+031C-20AA,U+20AC-10FFFF}
+@font-face{font-family:CTPlayfair;src:url("typefaces/playfair-italic.woff2") format("woff2");font-weight:400 900;font-style:italic;font-display:swap;unicode-range:U+0000-031A,U+031C-20AA,U+20AC-10FFFF}
+:root{--e-title:CTPlayfair,CTInter,"CT Editorial",Georgia,"Times New Roman",serif}

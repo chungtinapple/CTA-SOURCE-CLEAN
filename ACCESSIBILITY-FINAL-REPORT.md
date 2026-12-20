@@ -1,0 +1,4 @@
+# Accessibility — A22/A23 local resolved; native acceptance pending
+A22: 336/336 static PASS, 2/2 native main + ARIA/skip keyboard PASS. A23: 8/8 inherited CSS zoom stress PASS, 8/8 effective width check PASS, 24/24 reflow PASS, 44/44 A21 0/8 fixture PASS, 308/308 A21 static, 12/12 A21 interactions. 256/256 SEO PASS. Source fingerprint d0491abf4f94024be9bc7208afecd45f37575f53299aa43ed1bbc1546b43b450.
+
+Không tự tuyên bố WCAG 2.2 AA: các vùng scroll ngang chủ đích không được kiểm thao tác toàn bộ ở effective 195px; native zoom, VoiceOver/NVDA, Safari/iPhone vật lý, touch, toàn bộ contrast/state coverage cần nghiệm thu riêng. Font Inter actual rendered proof; Playfair blocked. Hai FAIL CDP trên node display:none được giữ nguyên; 2/2 visible-node follow-up xác nhận Inter. Các audit trước sửa vẫn nguyên byte. Xem A22/A23/A24 reports, `evidence/rc3e_closure/audits/`.

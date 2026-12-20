@@ -1,0 +1,10 @@
+'use strict';
+const path=require('node:path'),fs=require('node:fs');
+const root=process.argv[2],out=process.argv[3];
+const {fixture,rid}=require(path.join(root,'tests/bi-fixture.cjs'));
+const f=fixture(),o=f.create(),row=f.a.call('get_','Đơn_Hàng',o.id);row.revision++;f.a.call('put_','Đơn_Hàng',row);
+const rec=f.raw('business.cash.receive',{id:o.id,amount:200000,reference:'A18-LOCAL-CASH',purpose:'ADVANCE',counted:true,receivedFromCustomer:true,evidence:'LOCAL actual cash inspected by owner'});
+const entries=f.a.call('ledger_',f.a.call('get_','Đơn_Hàng',o.id),[]),r=entries.find(x=>x.kind==='RECEIPT');
+const before=JSON.stringify(f.a.db().sheets),lookup=f.raw('business.payment.lookup',{id:r.id}),after=JSON.stringify(f.a.db().sheets);
+const result={source:root,receiptRecorded:rec.ok,receiptId:r.id,amount:r.amount,reconciliation:r.reconciliation,eligibleAmount:r.eligibleAmount,lookup,readOnly:before===after};
+fs.writeFileSync(out,JSON.stringify(result,null,2));console.log(JSON.stringify({receiptRecorded:result.receiptRecorded,amount:r.amount,reconciliation:r.reconciliation,lookupOk:lookup.ok,code:lookup.code,readOnly:result.readOnly}));

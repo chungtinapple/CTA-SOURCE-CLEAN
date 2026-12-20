@@ -1,0 +1,147 @@
+{
+  "base": "CT-RC3-B.zip",
+  "baseSha256": "d6aafa44890b1b90259a9c89dc7a1797d0a0d7839351626ee0d830370b555c61",
+  "version": "2.0.0-rc.3.c",
+  "newCodeFiles": [
+    "tests/rebuild-rc3c.py",
+    "tests/tradein-rc3c.cjs",
+    "tests/trade-ui-bridge.cjs",
+    "tests/tradein-ui-rc3c.py",
+    "tests/trade-concurrency-rc3c.cjs",
+    "tests/trade-wizard-rc3c.py",
+    "tests/checkout-fixture-adapter.cjs",
+    "tests/portal_fixture_rc3c.py",
+    "tests/a11.py",
+    "tests/a10.cjs",
+    "integrations/TradeIn.gs",
+    "tools/checkpoint.py",
+    "tests/fixtures/legacy-order-rc3b.json",
+    "tests/fixtures/rc3b-protected.json",
+    "assets/css/tradein.css"
+  ],
+  "changedCodeFiles": [
+    {
+      "path": "index.html",
+      "oldSha256": "9807319438cb4ede13bc1ac6fd66a6eb1f002000c06b483e15496d8393d9c3a2",
+      "newSha256": "ae6d03774db30b48d8d922304c206a6b02f18e5f3bbdf9ba5712b0ca9f9cd9be"
+    },
+    {
+      "path": "release.json",
+      "oldSha256": "3fcc49e52f11ded13a16b3d2fde3ceedbd1267da5e5208c9f5a8fe2ec75c28ed",
+      "newSha256": "2c12a3acbcf1cd6efe5055a92c89dd04ea92b64076d50837978e003cf24d5ad1"
+    },
+    {
+      "path": "tests/financial-fixture.cjs",
+      "oldSha256": "22d2b12b3ed94a868f0f1ed8cb10af7a40b66ed399def6f1ace1d46b6ffcaf9d",
+      "newSha256": "6e02ecffa2e9b30db3da08bcf01fbb60eed14fa758710b99bf383d9522c5ae63"
+    },
+    {
+      "path": "tests/a08-concurrency.cjs",
+      "oldSha256": "70ee921cb6d501abb944fd4d4f4ceab8fa20006e98bdb89ae93038f4f3a40788",
+      "newSha256": "d0f85f4e7125daf2454ef9f2ffa65a727f6fe45fbb8b729353817b87ea9f8fb5"
+    },
+    {
+      "path": "tests/fixture-historical.cjs",
+      "oldSha256": "127544f6a48eff755c2615f1cb3c27da6c5e3d6358252bc4618a3523b6b88de8",
+      "newSha256": "8ab42ee9307b5f742412ed9f31e4979bccf1849e874d149978a1ecdf6144dd24"
+    },
+    {
+      "path": "tests/financial-concurrency-rc21.cjs",
+      "oldSha256": "be39aa7279526d7c376e91c3334649e8d4ef65420b4c207b270170f7241d76d1",
+      "newSha256": "b58f49df42c2497f3ec8f4217e5c00204792d6e9df3d8920cbe655e4696c85a2"
+    },
+    {
+      "path": "tests/business-integrated.cjs",
+      "oldSha256": "d99c5fdd518e4bbd3c1aa758b4847aa09aaaa3952f31e0cfbea1761127d67ace",
+      "newSha256": "422415519ac2022357a30fe0a420c92f5e99b2659a72b5b17b2f50d3186e07c5"
+    },
+    {
+      "path": "tests/accounting-rc21.cjs",
+      "oldSha256": "9bfd07d7353acdc5adaedba0acf2af67548e3701a1da7eb7386887220b4983c3",
+      "newSha256": "190cbc574ee8d9908003c4c0882a4281bf143285cc19448017e301f481b09822"
+    },
+    {
+      "path": "tests/a08.cjs",
+      "oldSha256": "e1deb50a44c94bd7b0932e8303afdbd51999ed3016f731ccbf20c9709b8d046e",
+      "newSha256": "fe8efca7791f0b2bb46baf1bb8d8194a6f73f2f3d3ee6f922942dc8bd6e324ce"
+    },
+    {
+      "path": "tests/run-release.py",
+      "oldSha256": "dfdbb3356ad40ad8fbeb6a9219774b87013d05cfa59e86f485a32bfbfa639aac",
+      "newSha256": "e0242451de0b27b4696079bd4357deb482be97b621d2243e1d1b92a65cc549d6"
+    },
+    {
+      "path": "tests/audit-probes.cjs",
+      "oldSha256": "1b71ed99160e4032c1f93f80d7cf484cb5aa2bee1e81a79c2a626ddfaaa8deac",
+      "newSha256": "ea2c50597cc9476782a52436df6886305ded8ba8be19352d2be013cc9ea4b0d7"
+    },
+    {
+      "path": "tests/backend.cjs",
+      "oldSha256": "48fc56fc9952134141ad36078af8044a0a9fe1482fc4098b626da8e6fdb1e6ad",
+      "newSha256": "c9a706674e55f744107a46374e871d3fd70d958ce5d888ae8e01c30b67351bdf"
+    },
+    {
+      "path": "tests/concurrency-rc212.cjs",
+      "oldSha256": "b198fbb9011a87db29c1e01ba1b83bb8c4cc563e4928120803ea30d4b24972fe",
+      "newSha256": "505bd42ad0ec1f6057735bc5127a6ba39fb7a549d1ae7975e1d94c5e736aca79"
+    },
+    {
+      "path": "tests/concurrency.cjs",
+      "oldSha256": "1fff17f5fd358a379664efe36f5eec63c7daacc2cdcf9553290c848226d99114",
+      "newSha256": "717591e184267d4c3f761a0b19c3e0743cb5197a87f3ea52efbceda6e77288a9"
+    },
+    {
+      "path": "tests/financial-rc212.cjs",
+      "oldSha256": "ebc9cbf88e480b59aee7ef82b672f006c36a5363a73aa930ef97dee170c62ae0",
+      "newSha256": "9de93c9c0565180110e40c4d8f63698a5d9aa7a11c53f678a3c2f6c647662693"
+    },
+    {
+      "path": "tests/fixture-final.cjs",
+      "oldSha256": "cfb821a6b8330b7b37db60e03902f09384df6d5a8f8a8aa271c01b3186773cd1",
+      "newSha256": "f469446d5aa1dcb8eaed62702278d42d83afcee71d1c53d7844ee53b2a13d8fd"
+    },
+    {
+      "path": "tests/financial-extra.cjs",
+      "oldSha256": "513b753555a994c1e26d2c015ce42216aa3dd5fbfe94b96fdf971119cda35961",
+      "newSha256": "ead8ccbe7804f10149a9129237874489ea3a7e7aa8a96ac9efd79a6690128850"
+    },
+    {
+      "path": "tests/financial-rc21.cjs",
+      "oldSha256": "8f342529a9c1178772ea1435be2a91d0a441d3757853b673b668dd58f5d7bde3",
+      "newSha256": "e31552a3b0aba856cf99b492abab090cbc9e206e122d8e1f11c71cb8179e99ea"
+    },
+    {
+      "path": "tests/refund-concurrency.cjs",
+      "oldSha256": "1575acd7cfe6e88a792f9a15d21c4adc508a3e661da4e911e528826297716804",
+      "newSha256": "2c81c3c0652a9f6efff634914e8d8801ba8c6cfd9303c3efee8a4b7a4263e820"
+    },
+    {
+      "path": "integrations/Business.gs",
+      "oldSha256": "46eac18fbc05084878753ba1b6fe0092fb8836101c548a9385494e9f245e2091",
+      "newSha256": "ac80810a64dadd3db9e477acfffa25c36d63db657dec63c785452489c9168112"
+    },
+    {
+      "path": "integrations/google-apps-script.gs",
+      "oldSha256": "8bdadb9efe605a13b257ed64f5f357901d958cf418b69d9cbacd14e01c829a03",
+      "newSha256": "2683305c32c288f0fbaf81144c7ef5ba7332a21bd319e621c95a00e7bb9a56d3"
+    },
+    {
+      "path": "integrations/Portal.html",
+      "oldSha256": "8048ca6552f34e8ea8da7e0c33479512271fed574abaabb95e75cfa5a73f7b35",
+      "newSha256": "d241d3f5a330e29f851a386ac1ec0f82b1f453c134882c85659e42587fa2a655"
+    },
+    {
+      "path": "integrations/Checkout.gs",
+      "oldSha256": "189ce7c2a3cca6046378b68bdc26d385efeff954b8c7ed3e42cd10c7549a2710",
+      "newSha256": "057e1499037975892ce27caf469f32263f24158045d75b2a18aff76804d8b221"
+    },
+    {
+      "path": "tests/fixtures/payment-view.json",
+      "oldSha256": "71964ddf69a6dd5c1a7018a61d07451abce3d390ec7d821e5f55e8a35e3a27a6",
+      "newSha256": "cf9c0569533559f1afab88389a8e0c86da30c470cd0d3ef883c6ea23b22cbcfd"
+    }
+  ],
+  "deletedCodeFiles": [],
+  "stagingRemoval": "evidence/rc3c/removed-staging.json",
+  "generatedPublicFiles": "ban-dang/BUILD-MANIFEST.json"
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "source": "User recovery execution A17/BI04/BI05, section VI",
+  "recordedDate": "2026-12-05",
+  "approvalOriginalUnchanged": true,
+  "requirements": [
+    {
+      "id": "OWNER-REQ-01",
+      "ownerVerbatim": "Quản lý bằng điện thoại và laptop.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-F",
+      "acceptanceCriteria": "Thao tác cốt lõi Admin đọc/ghi đúng ở 390px và 1366px, giữ quyền chủ shop, không chồng nút; kiểm thử trên thiết bị thật riêng.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-02",
+      "ownerVerbatim": "Khách mua hàng không cần tài khoản, nhưng phải bảo vệ quyền tra cứu đơn hàng và thông tin cá nhân.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC3-E3/RC3-E4/RC4-E",
+      "acceptanceCriteria": "Guest checkout giữ capability không đoán được; kiểm tra truy cập chéo, thu hồi, mất phản hồi; mã đơn/số điện thoại đơn lẻ không cấp quyền.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-03",
+      "ownerVerbatim": "Thông báo qua Zalo, email và Dashboard.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-D",
+      "acceptanceCriteria": "Ghi kết quả gửi và trạng thái chưa chắc; không gửi trùng khi retry; chỉ thử sandbox sau duyệt provider, quyền và chi phí.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-04",
+      "ownerVerbatim": "Đăng sản phẩm trực tiếp và nhập Excel hàng loạt.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B",
+      "acceptanceCriteria": "Biểu mẫu và import có preview, validate, quyền duyệt, rollback và nhật ký; giữ danh tính từng chiếc và không sửa giá trái phép.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-05",
+      "ownerVerbatim": "Tải ảnh và video sản phẩm.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-E",
+      "acceptanceCriteria": "Quyền riêng tư, dung lượng, MIME/nội dung, thời hạn lưu và thu hồi; ảnh thật gắn đúng chiếc. Video/storage/quota cần duyệt phương án.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-06",
+      "ownerVerbatim": "Hỗ trợ tính giá đề xuất và nhập giá thủ công.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-C",
+      "acceptanceCriteria": "Tách giá gợi ý với giá đã duyệt; nguồn, thời hạn, vốn và rủi ro có căn cứ; không thay công thức định giá gốc.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-07",
+      "ownerVerbatim": "Tạo đầy đủ phiếu bán hàng, phiếu bàn giao và phiếu bảo hành.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-B/RC4-D",
+      "acceptanceCriteria": "Mã đơn, chiếc, giá, điều khoản snapshot, phiên bản chứng từ và trạng thái thật; không tạo hóa đơn pháp định giả.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-08",
+      "ownerVerbatim": "Giao diện quản trị chuyên nghiệp, đầy đủ nhưng dễ sử dụng.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-A/RC4-F",
+      "acceptanceCriteria": "Hành trình một người vận hành bằng biểu mẫu có nhãn, tìm kiếm, filter, trạng thái loading/error và bảo vệ thao tác nguy hiểm.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-09",
+      "ownerVerbatim": "Chưa mua tên miền.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "PRE_RELEASE/RC3-E5",
+      "acceptanceCriteria": "Giữ domain UNKNOWN và noindex; không tự đăng ký hoặc tạo URL thật giả; canonical chỉ sau xác nhận tên miền.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-10",
+      "ownerVerbatim": "AI nghiên cứu và đề xuất chi phí vận hành; chưa được tự mua dịch vụ.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-F/PRE_RELEASE",
+      "acceptanceCriteria": "Nêu nguồn, ngày, quota và chi phí định kỳ/biến đổi; tách đề xuất khỏi quyết định; không gọi hành động mua.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-11",
+      "ownerVerbatim": "Tài liệu hướng dẫn chi tiết và video nếu công cụ thực sự hỗ trợ.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "RC4-F/FINAL",
+      "acceptanceCriteria": "Hướng dẫn thao tác và phục hồi có ảnh website thực; video chỉ bàn giao khi có tệp phát được, không hứa quay nếu không có công cụ.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    },
+    {
+      "id": "OWNER-REQ-12",
+      "ownerVerbatim": "AI phải hỏi chủ shop trước khi thực hiện thay đổi lớn.",
+      "status": "OWNER_CONFIRMED_FUNCTIONAL_DIRECTION",
+      "implementation": "NOT_IMPLEMENTED_IN_THIS_BI05",
+      "phase": "ALL_FUTURE_PHASES",
+      "acceptanceCriteria": "Thay kiến trúc, dịch vụ, chi phí, phạm vi hoặc cam kết lớn phải có bản đề xuất và xác nhận lưu; sửa lỗi đã giao không suy thành duyệt thay đổi lớn.",
+      "scope": "Recorded only; provider, pricing, technology and detailed design remain unapproved",
+      "commercialActivation": false
+    }
+  ],
+  "notApproved": [
+    "Email provider",
+    "Zalo API",
+    "Domain",
+    "Budget",
+    "Video storage",
+    "Detailed Admin design",
+    "Additional technology"
+  ],
+  "status": "DIRECTION_RECORDED_NOT_IMPLEMENTED"
+}

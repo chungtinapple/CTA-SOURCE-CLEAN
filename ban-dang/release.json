@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "version": "2.0.0-rc.3.e-bplus.nv04.pd02-pd03-r5r2",
+  "priceVersion": "P-affafd5ab9095771",
+  "ruleVersion": "R-02baf0584130eea1",
+  "dataHash": "affafd5ab90957711c9ed6ed1d2f09aa75bd5476d5fc95fb524deff525bb2278",
+  "publishedPriceAt": "2026-12-01T14:33:35+07:00",
+  "mode": "CONSULTATION_SAFE_DEFAULT",
+  "liveVerified": false,
+  "branch": "AI-PRO-INDEPENDENT",
+  "stage": "NV04_APPROVED_INTEGRATION_PARTIAL",
+  "checkpoint": "NV04-PD02-PD03-R5-R2",
+  "baseCheckpoint": "RECOVERED-CP07-CANDIDATE-R01",
+  "commercialActivation": false
+}
